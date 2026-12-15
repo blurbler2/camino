@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Camino · Spanisch für Ecuador</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fcfaf4">
+<style>@STYLE@</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#heute"><svg width="35" height="35" viewBox="0 0 36 36"><circle cx="18" cy="17" r="15" fill="#ffb535"/><path d="M1 27 13 10l5 8 4-6 13 15Z" fill="#123d38"/><path d="m9 17 4-7 4 7-4-2Z" fill="white"/><path d="M7 31h22" stroke="#15463d" stroke-width="2"/></svg>Camino</a>
+<nav id="nav" aria-label="Hauptmenü"></nav>
+<button id="prefs" class="icon" aria-label="Einstellungen" onclick="go('setup')"></button></div></header>
+<main id="root" class="wrap" tabindex="-1"></main>
+<div id="toast" role="status"></div>
+<template id="land">@ART@</template>
+<script>
+const DB=@DATA@;
+@APP@
+</script>
+</body></html>

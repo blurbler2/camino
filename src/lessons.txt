@@ -129,7 +129,7 @@ Mittagsmenü mit Rückfragen|Verneinung und Zutaten|No vor dem Verb verneint. Na
 Lleva pollo y papas.|Sie enthält Huhn und Kartoffeln.|No como carne. ¿Hay otra opción?|Ich esse kein Fleisch. Gibt es eine andere Möglichkeit?
 Tenemos arroz con verduras.|Wir haben Reis mit Gemüse.|Perfecto. Eso, por favor.|Perfekt. Das bitte.
 el almuerzo=das Mittagessen;el pollo=das Huhn;la carne=das Fleisch;las papas=die Kartoffeln;el arroz=der Reis;las verduras=das Gemüse
-No como ___ de carne.|nada|nadie|nunca de
+No como ___ de carne.|nada|nadie|ningunas
 Hoy tenemos sopa de pescado o ensalada. La ensalada viene con queso.|Heute gibt es Fischsuppe oder Salat. Zum Salat gibt es Käse.|Was ist beim Salat dabei?|Käse|Fisch|Huhn
 Frag nach Zutaten, schließe eine aus und bestelle eine Alternative. Wechsel danach die Rolle.
 
@@ -187,7 +187,7 @@ Nosotros ___ en Viena. (vivir)|vivimos|vivemos|viven
 Trabajo en una escuela. Mis compañeros y yo comemos juntos los viernes.|Ich arbeite an einer Schule. Freitags essen meine Kollegen und ich zusammen.|Wann essen alle zusammen?|Freitags|Jeden Tag|Montags
 Erkläre deinen Beruf ohne Fachbegriffe. Frag eine andere Person, was sie macht und was ihr daran gefällt.
 
-Ein ganz normaler Tag|Reflexive Verben|Wie frz. je me lève nutzt du me levanto. Für du wird es te levantas, für wir nos levantamos. Nach dem Aufstehen folgt después, vor dem Schlafengehen antes de dormir.
+Ein ganz normaler Tag|Reflexive Verben|Wie beim französischen je me lève verwendest du me levanto. Für du wird es te levantas, für wir nos levantamos. Nach dem Aufstehen folgt después, vor dem Schlafengehen antes de dormir.
 ¿A qué hora te levantas?|Wann stehst du auf?|Me levanto a las siete.|Ich stehe um sieben auf.
 ¿Qué haces después?|Was machst du danach?|Me ducho y preparo el desayuno.|Ich dusche und mache Frühstück.
 ¿Te acuestas temprano?|Gehst du früh ins Bett?|No, me acuesto bastante tarde.|Nein, ziemlich spät.
@@ -310,7 +310,7 @@ Warst du schon mal dort?|Erfahrungen mit haber|He, has, ha, hemos, han + Partizi
 ¿Ya has hecho una excursión nocturna?|Hast du schon eine Nachtwanderung gemacht?|Todavía no, pero me encantaría.|Noch nicht, aber ich würde sehr gern.
 ya=schon;todavía no=noch nicht;nunca=nie;alguna vez=jemals;la excursión=der Ausflug;ver=sehen
 Nunca he ___ un tucán. (ver)|visto|vido|vi
-Ya he probado el ceviche, pero todavía no he probado el locro de papa.|Ceviche habe ich schon probiert, aber die Kartoffelsuppe Locro de papa noch nicht.|Was möchte die Person vielleicht noch probieren?|Locro|Ceviche|Beides zum ersten Mal
+Ya he probado el ceviche, pero todavía no he probado el locro de papa.|Ceviche habe ich schon probiert, aber die Kartoffelsuppe Locro de papa noch nicht.|Was hat die Person noch nicht probiert?|Locro|Ceviche|Beides zum ersten Mal
 Frag dreimal „Hast du schon mal …?“. Antworte einmal mit nie, einmal mit schon und einmal mit noch nicht.
 
 Ein Abend voller Geschichten|Vorvergangenheit|Había + Partizip beschreibt, was vor einem anderen vergangenen Ereignis bereits geschehen war. Wie frz. plus-que-parfait. Als wir ankamen ist die Zeitmarke, davor war etwas passiert.

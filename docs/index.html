@@ -1,65 +1,858 @@
-<!doctype html><html lang=de><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Camino · Ecuador</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#173f37;font:16px/1.5 system-ui}main,header{width:min(940px,92%);margin:auto}header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:8px}header{height:80px}strong{font:bold 30px Georgia;letter-spacing:-1px}small,label{font:bold 12px system-ui;letter-spacing:1.4px;text-transform:uppercase}progress{accent-color:#28785e;width:90px}section{background:#ffdfa7;position:relative;overflow:hidden;padding:32px;border-radius:24px}svg.land{position:absolute;height:100%;right:0;top:0;width:58%}section div{position:relative}h1,h2{font:normal 44px/1.12 Georgia;margin:12px 0}h2{font-size:30px}button,select,input{font:inherit;border:1px solid #d5ded6;border-radius:12px;background:white;color:inherit;padding:12px;max-width:100%}button,select{cursor:pointer;font-weight:600}button:hover{border-color:#328369}nav{justify-content:start;margin:20px 0;gap:6px}nav button{background:transparent;border:0}button.on,.go{background:#154f43;color:white}article{background:white;border:1px solid #e6e5dc;border-radius:22px;padding:26px;margin-bottom:32px}.bubble{padding:18px;background:#edf5ee;border-radius:4px 20px 20px 20px;margin:15px 0}.me{background:#fff0d6;margin-left:12%}p{margin:8px 0 16px}summary{cursor:pointer;color:#357363}input{flex:1;min-width:0}details{margin:12px 0}button.audio{border:0;background:#ffffffa8;padding:8px;display:flex;flex-shrink:0}footer{margin-top:24px;color:#57746a;font-size:14px}#msg{color:#a24527}select{margin-top:12px}b{font-size:19px}form{margin:14px 0} @media(max-width:640px){section,article{padding:17px}svg.land{width:53%;opacity:.85}h1{font-size:32px}h2{font-size:24px}nav button{padding:10px 6px;font-size:14px}nav{justify-content:space-between}progress{width:55px}select{font-size:14px}header{height:66px}}
-</style>
-<header><strong>☀ Camino</strong><div id=count></div></header>
-<main><section><svg class=land viewBox="0 0 500 230" preserveAspectRatio="xMaxYMax slice" aria-hidden=true>
-<circle cx="364" cy="82" r="55" fill="#ff8758"/><path fill="#de976a" d="M0 205L140 137 190 150 265 100 450 140 500 110V230H0"/>
-<path fill="#657f83" d="M45 218L170 142 246 72 285 69 345 116 480 192V230H45"/>
-<path fill="#fff7df" d="M175 138L246 72 285 69 360 125 308 104 324 128 270 95 258 115 245 97 202 137 221 111Z"/>
-<path fill="#38786b" d="M0 230Q78 153 240 180T500 119V230"/>
-<path fill="#194e45" d="M90 230Q365 204 500 137V230"/>
-<g fill="#fff2c7"><path d="M330 188v-32h42v32M387 175v-43h15v43M402 175v-25h35v25"/></g><path fill="#c95438" d="M321 157l29-21 31 21M384 134l11-26 10 26M400 151l19-17 23 17"/><path stroke="#204a42" stroke-width="7" d="M348 188v-18M416 175v-14M395 147v-8"/><path fill="#123d36" d="M235 230Q382 205 500 154V230"/></svg>
-<div><small>Reisespanisch · A1–A2</small><h1>¡Hola, Ecuador!</h1><select id=topic aria-label="Reisesituation"></select></div></section>
-<div style="text-align:right;margin-top:12px"><a style="color:inherit" href="grammatik.html">Grammatik kompakt &amp; Spickzettel ↗</a></div><nav id=tabs></nav><article id=box></article></main>
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Camino · Spanisch für Ecuador</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fcfaf4">
+<style>:root{--ink:#143e38;--soft:#516961;--line:#dedfd6;--green:#11584c;--paper:#fcfaf4;--mint:#e4f2e9;--orange:#ab4825;--sun:#ffbf48}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.53 system-ui,-apple-system,sans-serif}
+.wrap{width:min(1100px,91%);margin:auto}
+header{border-bottom:1px solid var(--line);background:var(--paper)}
+.bar,nav,.row,.spread,.logo,button,.pair,.flex{display:flex;align-items:center;gap:12px}
+.bar,.spread{justify-content:space-between}
+.bar{height:80px}
+.logo{font:bold 31px/1 Georgia,serif;letter-spacing:-1.6px;gap:7px}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{background:white;border:1px solid #cad6ce;color:var(--ink);font:inherit;border-radius:13px;padding:12px 15px;max-width:100%;min-width:0}
+input,textarea,select{width:100%}
+textarea{resize:vertical;min-height:90px}
+button{font-size:15px;justify-content:center;cursor:pointer;font-weight:650;gap:9px;line-height:1.35;min-height:44px}
+button:hover,a:hover{filter:brightness(.94)}
+button:hover{border-color:var(--green)}
+button:disabled{opacity:.42;cursor:default}
+button:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d87c2a;outline-offset:3px}
+nav a,.icon,.plain{padding:10px 13px;border:none;background:transparent;display:inline-flex;gap:7px;align-items:center;border-radius:12px;font-size:15px;font-weight:600}
+nav .active,.icon,.badge{background:var(--mint);color:var(--green)}
+.icon{width:44px;height:44px;border-radius:50%;padding:0;flex-shrink:0}
+svg{display:block;flex-shrink:0}
+main.wrap{padding:30px 0 90px;outline:none}
+.hero{background:#ffdfaa;position:relative;overflow:hidden;border-radius:26px;isolation:isolate}
+.hero>svg{position:absolute;width:62%;bottom:0;right:0;z-index:-1}
+.heroText{padding:40px 4%;width:57%}
+h1,h2,h3,p{margin:0}
+h1,h2,.quote{font:normal clamp(35px,4.6vw,58px)/1.07 Georgia,serif;letter-spacing:-.04em;text-wrap:pretty}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.2;letter-spacing:-.025em}
+h3{font-size:18px;line-height:1.32}
+small,.eyebrow{font-size:12px;line-height:1.5;font-weight:750;letter-spacing:1.4px;text-transform:uppercase}
+.eyebrow{color:var(--orange)}
+.hero h1{margin:14px 0}
+.hero p{max-width:360px;font-size:17px}
+.primary{background:var(--green);color:white;border-color:transparent;padding:14px 20px}
+.hero .primary{margin-top:24px}
+.grid{display:grid;grid-template-columns:1.38fr 1fr;gap:22px;margin-top:24px;align-items:start}
+.grid>*{min-width:0}
+.card,details.group{border:1px solid var(--line);padding:24px;border-radius:22px;background:#fff;overflow-wrap:anywhere}
+.stack{display:grid;gap:17px;grid-template-columns:minmax(0,1fr);align-content:start}
+.list{display:grid;gap:0}
+.list>*+*{border-top:1px solid #e8ebe4}
+.entry{display:flex;align-items:center;gap:14px;width:100%;justify-content:start;padding:16px 0;text-align:left;background:none;border:none;border-radius:0}
+.entry:hover{background:#f7faf6;border-color:var(--line)}
+.grow{flex:1;min-width:0}
+.muted,.sub{color:var(--soft)}
+.sub{display:block;font-size:14px;font-weight:400;margin-top:3px}
+.dot{width:39px;height:39px;border-radius:13px;background:#f1f3eb;display:grid;place-items:center;flex-shrink:0;font-size:14px;font-weight:650}
+.dot.ok,.selected{background:var(--green);color:white}
+.dot.now,.sun{background:var(--sun);color:#163d34}
+.badge{font-size:13px;font-weight:700;border-radius:30px;padding:6px 11px;display:inline-flex;align-items:center;gap:7px}
+progress{width:100%;display:block;height:8px;appearance:none;border:0;border-radius:10px;overflow:hidden;background:#e9eee8}
+progress::-webkit-progress-bar{background:#e9eee8}
+progress::-webkit-progress-value{background:var(--green);border-radius:8px}
+progress::-moz-progress-bar{background:var(--green)}
+.quote{font-size:clamp(28px,3vw,36px);line-height:1.24}
+.forest{background:#124d43;color:white;border:0}
+.forest .muted,.forest small{color:#c3e0cf}
+.forest .icon{background:#f8df9c;color:#163d34}
+.note,.bubble,.answer,.warn{background:var(--mint);padding:17px;border-radius:16px}
+.bubble{border-bottom-left-radius:2px}
+.answer{background:#fff0d6;margin-left:9%;border-bottom-right-radius:2px}
+.warn{background:#fff0dc;color:#863c1d}
+.narrow{max-width:790px;margin:auto}
+.narrow h1{font-size:clamp(34px,4vw,47px)}
+.flex,.pair{flex-wrap:wrap}
+.pair>*{flex:1 1 170px}
+.center{text-align:center;justify-items:center}
+.big{font-size:21px;line-height:1.4}
+.dim{font-size:14px;color:var(--soft)}
+summary{cursor:pointer;font-weight:650}
+details[open] summary{margin-bottom:13px}
+.group summary{font-size:18px}
+details p{white-space:pre-line}
+#toast{display:none;position:fixed;bottom:95px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;border-radius:12px;padding:12px 18px;z-index:5;width:max-content;max-width:90%}
+.chips{display:flex;gap:7px;flex-wrap:wrap}
+.chips button{padding:9px 13px;min-height:41px}
+.chips .used{visibility:hidden}
+.build{min-height:68px;border:1px dashed #98b3aa;border-radius:13px;padding:12px}
+.practice{padding:26px;background:#f1f6ef;border-radius:20px}
+.stage{display:flex;gap:6px}
+.stage button{flex:1;min-height:30px;padding:5px;border:none;background:none;display:block}
+.stage button:after{content:'';display:block;height:6px;border-radius:8px;background:#dce1d7}
+.stage button.done:after{background:var(--green)}
+.stage button.current:after{background:#ef9c34}
+audio{max-width:100%}
+.label{font-size:14px;font-weight:650;margin-bottom:6px;display:block}
+.book p{margin-top:8px}
+.book b{color:#934423}
+[hidden]{display:none!important}
+#record{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#record:empty{display:none}
+@media(max-width:850px){
+ nav{gap:0}nav a{font-size:14px;padding:9px}
+ .grid{grid-template-columns:1.15fr 1fr;gap:15px}.card,details.group{padding:19px}
+ .hero>svg{width:64%}.heroText{padding:30px 4%;width:54%}.hero p{max-width:270px}
+}
+@media(max-width:720px){
+ .wrap{width:92%}.bar{height:65px}.logo{font-size:28px}
+ nav{position:fixed;left:0;bottom:0;width:100%;z-index:4;background:white;border-top:1px solid var(--line);padding:6px 4px calc(7px + env(safe-area-inset-bottom));justify-content:space-around}
+ nav a{font-size:11px;flex-direction:column;gap:4px;padding:8px 4px;flex:1}
+ main.wrap{padding:16px 0 120px}.grid{grid-template-columns:1fr;margin-top:16px}.heroText{width:100%;padding:24px 21px 31%}
+ .hero>svg{width:min(90%,420px)}.hero h1{font-size:37px;margin:9px 0}.hero p{font-size:15px;max-width:95%}
+ .hero .primary{margin-top:17px;padding:12px 15px}.hero{border-radius:21px}
+ .entry{gap:10px}.plain{padding:7px}.practice{padding:16px}.stack{gap:14px}.card{padding:18px}
+ .pair>*{flex-basis:135px}.row,.spread{gap:8px}small,.eyebrow{font-size:11px;letter-spacing:1px}.icon{width:42px;height:42px}
+ .quote{font-size:27px}.big{font-size:19px}.dim{font-size:13px}
+}
+@media print{
+ header,.noprint,button,#toast{display:none!important}
+ main.wrap{width:100%;padding:0}.card,details.group{padding:0;border:0;break-inside:avoid}
+ details:not([open]){display:none}body{font-size:11pt;background:white}h1{font-size:19pt!important}
+}</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#heute"><svg width="35" height="35" viewBox="0 0 36 36"><circle cx="18" cy="17" r="15" fill="#ffb535"/><path d="M1 27 13 10l5 8 4-6 13 15Z" fill="#123d38"/><path d="m9 17 4-7 4 7-4-2Z" fill="white"/><path d="M7 31h22" stroke="#15463d" stroke-width="2"/></svg>Camino</a>
+<nav id="nav" aria-label="Hauptmenü"></nav>
+<button id="prefs" class="icon" aria-label="Einstellungen" onclick="go('setup')"></button></div></header>
+<main id="root" class="wrap" tabindex="-1"></main>
+<div id="toast" role="status"></div>
+<template id="land"><svg viewBox="0 0 720 380" preserveAspectRatio="xMaxYMax meet" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffb239"/><stop offset="1" stop-color="#fa653b"/></linearGradient>
+ <g id="home"><path fill="#fdf0be" d="M0 0h62v50H0z"/><path d="M0 0h62v7H0z" fill="#eda354"/><path fill="#b44929" d="M-6 1 4-12h52L68 1Z"/><path stroke="#26534c" stroke-width="8" d="M12 14v10m18-10v10m18-10v10M12 34v10m18-10v16m18-16v10"/></g>
+ <g id="pine"><path d="M0 0Q-16-16-3-93Q0-110 4-92Q15-9 0 0" fill="#125853"/><path d="M0 6V-80" stroke="#143e38" stroke-width="2"/></g>
+ <g id="tower"><path fill="#fff5ce" d="M-19 0v-100h38V0z"/><path fill="#ffbe72" d="M-19 0v-99h9V0z"/><path fill="#124b49" d="M-20-100Q-20-119 0-127Q20-119 20-100M-7-70v-12a7 7 0 0 1 14 0v12"/><path stroke="#1b5248" stroke-width="3" d="M0-126v-17m-6 6H6M-21-99h42m-42 34h42"/></g>
+</defs>
+<circle fill="url(#sun)" cx="501" cy="122" r="83"/>
+<path fill="#fffae7" d="M185 133q1-12 30-12 16-32 48-15 24-5 32 12 30 0 40 15M566 83q7-11 38-11 28-43 59-10 26-4 30 10 24 0 27 11"/>
+<path fill="#eea278" d="M23 375L178 244l52-19 82-57 96 65 134-54 84-56 94 35v222H12"/>
+<path fill="#46747b" d="M131 325 206 277 317 204 377 146 419 92 438 94 459 90 483 102 521 144 601 203 694 260v99Z"/>
+<path fill="#275963" d="M450 101 423 190 422 151 360 232 413 120 263 263 420 92M482 105 534 201 492 163 517 220 467 135 454 160 458 97"/>
+<path fill="#fff7df" d="M329 193 375 145 419 92 438 94 459 90 483 102 521 144 545 162 498 140 511 162 466 125 481 167 451 133 424 175 433 137 405 167 419 123 387 162 384 151Z"/>
+<path fill="#83a689" d="M54 380Q215 208 282 233t189 17Q601 137 720 171v209"/>
+<path fill="#328478" d="M0 380Q104 328 236 270T478 268Q636 239 720 191V380"/>
+<path fill="#155956" d="M150 380Q285 246 389 273T720 198v182"/>
+<g transform="translate(190 315) scale(.5)"><use href="#home"/><use href="#home" x="60" y="-25"/><use href="#home" x="135" y="-57"/><use href="#home" x="210" y="-30"/><use href="#home" x="260" y="-60"/><use href="#home" x="335" y="-100"/><use href="#home" x="405" y="-87"/><use href="#home" x="475" y="-78"/><use href="#home" x="540" y="-113"/><use href="#home" x="610" y="-92"/><use href="#home" x="680" y="-112"/><use href="#home" x="750" y="-136"/><use href="#home" x="820" y="-159"/><use href="#home" x="885" y="-190"/></g>
+<path fill="#1b675d" d="M80 380q191-78 301-85t339-61v146"/>
+<use href="#pine" x="386" y="350"/><use href="#pine" x="401" y="370"/>
+<g transform="translate(473 339)"><use href="#tower" x="-54"/><use href="#tower" x="54"/><path fill="#fff3cd" d="M-39 0v-66l39-19 39 19V0"/><path d="M-42-66 0-86l42 20" fill="none" stroke="#dd6c3e" stroke-width="6"/><path fill="#21524f" d="M-11 0v-25a11 11 0 0 1 22 0V0"/><circle cy="-56" r="8" fill="#20716a"/></g>
+<use href="#home" x="256" y="338"/><use href="#home" x="323" y="316"/><use href="#home" x="363" y="350"/><use href="#home" x="538" y="304"/><use href="#home" x="598" y="284"/>
+<path d="M59 380Q202 321 316 353T577 301L720 236V380" fill="#143f3c"/>
+<path d="M375 380Q520 348 610 380" fill="#eaa359"/>
+<use href="#pine" x="653" y="286"/><use href="#pine" x="672" y="268"/>
+<path d="M577 380Q580 319 519 313Q546 351 577 380M589 380Q616 301 550 268Q555 322 589 380M602 380Q599 257 641 273Q651 335 602 380M618 380Q641 304 720 297V380" fill="#247265"/>
+<path d="M609 380Q671 324 720 333V380M307 380Q246 337 188 380" fill="#0c3332"/>
+<path d="M290 72q10-2 17 6 6-10 15-10m16-22q10-2 17 6 6-10 15-10m-3 43q7-1 12 5 5-7 10-7" stroke="#143f3c" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg></template>
 <script>
-const data=`Quito · Im Taxi|Taxifahrer|Ir und a|Mit „voy a“ sagst du, wohin du fährst. Vor el wird a zu al. Voy al centro. Voy a la terminal.|el centro histórico=die Altstadt;la carrera=die Taxifahrt;el taxímetro=das Taxameter;el efectivo=das Bargeld|Voy ___ centro.=al|Buenas tardes, ¿a dónde le llevo?=Guten Tag, wohin darf ich Sie fahren?=Sag, dass du in die Altstadt möchtest.=Al centro histórico, por favor.|¿A qué parte del centro?=Wohin genau im Zentrum?=Bitte darum, an der Plaza Grande auszusteigen.=¿Me puede dejar en la Plaza Grande?|Claro. Hay bastante tráfico. ¿Tiene prisa?=Klar. Es ist viel Verkehr. Haben Sie es eilig?=Du hast Zeit. Frag nach dem ungefähren Preis.=No tengo prisa. ¿Cuánto cuesta más o menos?|Unos treinta dólares. Le aviso cuando lleguemos.=Etwa dreißig Dollar. Ich sage Ihnen Bescheid, wenn wir da sind.
-Quito · Im Café|Kellnerin|Höflich bestellen|„Me da …, por favor“ ist eine übliche Bitte. Mit „me trae“ bittest du jemanden, etwas an den Tisch zu bringen.|el desayuno=das Frühstück;el jugo=der Saft;el panecillo=das Brötchen;la cuenta=die Rechnung|¿Me ___ un café, por favor? (dar, usted)=da|Buenos días, ¿qué le sirvo?=Guten Morgen, was darf es sein?=Bestell ein Frühstück mit Kaffee.=¿Me da un desayuno con café, por favor?|¿Cómo quiere los huevos, fritos o revueltos?=Wie möchten Sie die Eier, als Spiegelei oder Rührei?=Nimm Rührei und frag nach Saft.=Revueltos, por favor. ¿Hay jugo?|Sí, de mora o de tomate de árbol.=Ja, Brombeere oder Baumtomate.=Nimm den Brombeersaft ohne Zucker.=De mora, sin azúcar, por favor.|Enseguida le traigo todo.=Ich bringe Ihnen gleich alles.
-Otavalo · Am Markt|Verkäuferin|Einzahl und Mehrzahl|Eine Sache kostet „cuesta“, mehrere kosten „cuestan“. Bei „a cómo está el kilo“ bezieht sich das Verb auf das Kilo.|la libra=das Pfund;la fruta=das Obst;el vuelto=das Wechselgeld;la funda=die Tüte|¿Cuánto ___ estas frutas?=cuestan|¡Buenos días! ¿Qué busca?=Guten Morgen! Was suchen Sie?=Frag nach dem Preis für ein Pfund Brombeeren.=¿A cómo está la libra de mora?|A un dólar. ¿Cuánto le pongo?=Ein Dollar. Wie viel darf es sein?=Bitte um ein halbes Pfund.=Media libra, por favor.|¿Le doy una funda?=Soll ich Ihnen eine Tüte geben?=Bedanke dich und sag, dass du eine dabei hast.=No, gracias. Ya tengo una.|Listo, son cincuenta centavos.=Alles klar, das macht fünfzig Cent.
-Quito · Am Busbahnhof|Am Schalter|Abfahrtszeiten|Für ein Uhr sagst du „a la una“, für alle anderen vollen Stunden „a las“. „Sale“ kommt von salir, abfahren.|el pasaje=die Fahrkarte;la parada=die Haltestelle;el andén=der Bussteig;la mochila=der Rucksack|Sale a ___ dos.=las|¿Para dónde viaja?=Wohin reisen Sie?=Frag nach dem nächsten Bus nach Latacunga.=¿A qué hora sale el próximo bus a Latacunga?|A la una y media. ¿Cuántos pasajes necesita?=Um halb zwei. Wie viele Fahrkarten brauchen Sie?=Kauf zwei Fahrkarten und frag nach dem Bussteig.=Dos, por favor. ¿De qué andén sale?|Del cinco. ¿Lleva equipaje grande?=Von Nummer fünf. Haben Sie großes Gepäck dabei?=Du hast nur einen kleinen Rucksack.=Solo llevo una mochila pequeña.|Entonces puede llevarla con usted.=Dann können Sie ihn mitnehmen.
-Cotopaxi · Bei Freunden|Gastgeberin|Ser und estar|Mit ser beschreibst du deine Herkunft, mit estar deinen aktuellen Aufenthaltsort. Soy de Austria. Estoy en Ecuador.|la casa=das Haus;el viaje=die Reise;la familia=die Familie;el gusto=die Freude|Yo ___ de Austria.=soy|¡Qué gusto conocerte! ¿De dónde eres?=Schön, dich kennenzulernen! Woher kommst du?=Sag, dass du aus Österreich kommst und in Wien wohnst.=Soy de Austria y vivo en Viena.|¿Y cuánto tiempo te quedas en Ecuador?=Und wie lange bleibst du in Ecuador?=Du bleibst drei Wochen. Bedanke dich für die Einladung.=Me quedo tres semanas. ¡Gracias por invitarme!|¿Quieres un cafecito o prefieres descansar?=Magst du einen Kaffee oder möchtest du lieber ausruhen?=Nimm einen Kaffee und frag, ob du helfen kannst.=Un cafecito, gracias. ¿Te ayudo en algo?|¡Claro! ¿Me pasas esas tazas?=Gerne! Reichst du mir die Tassen?
-Cotopaxi · Wandern|Guide|Pläne mit ir a|„Vamos a“ plus Grundform beschreibt einen Plan. Vamos a caminar heißt „Wir werden wandern“. Für dich allein sagst du „voy a“.|el sendero=der Wanderweg;la laguna=der Bergsee;la lluvia=der Regen;el descanso=die Pause|Nosotros ___ a caminar.=vamos|¿Qué les gustaría hacer mañana?=Was würdet ihr morgen gerne machen?=Ihr möchtet zur Lagune wandern.=Nos gustaría caminar hasta la laguna.|¿Prefieren salir temprano o después del desayuno?=Geht ihr lieber früh oder nach dem Frühstück los?=Nach dem Frühstück. Frag nach der Dauer.=Después del desayuno. ¿Cuánto dura la caminata?|Unas dos horas. ¿A qué ritmo suelen caminar?=Etwa zwei Stunden. In welchem Tempo geht ihr normalerweise?=Ihr geht langsam und macht gern Pausen.=Caminamos despacio y nos gusta hacer pausas.|Perfecto, vamos a ir con calma.=Perfekt, wir lassen es ruhig angehen.
-Baños · Fahrradverleih|Verleiher|Können und dürfen|Poder plus Grundform drückt eine Möglichkeit aus. ¿Puedo probarla? bedeutet „Darf ich es ausprobieren?“. La steht hier für la bicicleta.|la bicicleta=das Fahrrad;el casco=der Helm;la talla=die Größe;los frenos=die Bremsen|¿___ probarla? (poder, yo)=puedo|¿Para cuánto tiempo quiere alquilar la bici?=Für wie lange wollen Sie das Rad mieten?=Für einen Tag. Frag nach einem Mountainbike.=Por un día. ¿Tiene una bicicleta de montaña?|Sí, ¿qué talla usa?=Ja, welche Größe haben Sie?=Meistens M. Frag, ob du sie ausprobieren darfst.=Normalmente uso la M. ¿Puedo probarla?|Claro. El casco está incluido.=Klar. Der Helm ist inklusive.=Frag, bis wann du das Rad zurückbringen musst.=¿Hasta qué hora tengo que devolver la bici?|Hasta las cinco de la tarde.=Bis fünf Uhr nachmittags.
-Tena · In der Lodge|Rezeptionistin|Hay und está|„Hay“ fragt, ob etwas vorhanden ist. „Dónde está“ fragt nach dem Ort einer konkreten Sache. ¿Hay una tienda? ¿Dónde está la tienda?|la reserva=die Reservierung;la habitación=das Zimmer;la llave=der Schlüssel;el agua potable=das Trinkwasser|¿Dónde ___ la habitación?=está|Buenas tardes, ¿tiene una reserva?=Guten Tag, haben Sie reserviert?=Du hast für zwei Nächte reserviert.=Sí, tengo una reserva para dos noches.|¿A nombre de quién?=Auf welchen Namen?=Nenne deinen Vornamen und frag nach Trinkwasser.=A nombre de Ana. ¿Hay agua potable?|Sí, junto a la recepción. ¿Algo más?=Ja, neben der Rezeption. Sonst noch etwas?=Bitte darum, das langsamer zu wiederholen.=¿Puede repetirlo más despacio, por favor?|Claro. El agua está aquí, al lado de la recepción.=Natürlich. Das Wasser ist hier, neben der Rezeption.`.split('\n').map(l=>l.split('|'))
-const $=id=>document.getElementById(id),topic=$('topic'),box=$('box'),esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;')
-let state=JSON.parse(localStorage.camino||'{"i":0,"answers":{},"known":{}}'),mode=0,n=0,sounds=[]
-topic.innerHTML=data.map((d,i)=>'<option value="'+i+'">'+d[0]+'</option>').join('')
-topic.value=state.i
-topic.onchange=()=>{state.i=+topic.value;n=0;render()}
-function sound(s){return `<button class=audio aria-label="Spanisch anhören" onclick="play(${sounds.push(s)-1})"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9h4l5-4v14l-5-4H3Z M16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button>`}
-function play(i){try{speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(sounds[i]);u.lang='es-EC';let v=speechSynthesis.getVoices();u.voice=['es-EC','es-MX','es'].map(l=>v.find(x=>x.lang.startsWith(l))).find(Boolean)||null;u.rate=.85;u.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))warn()};speechSynthesis.speak(u)}catch{warn()}}
-function warn(){$('msg').textContent='Keine Sprachausgabe verfügbar. Prüfe, ob eine spanische Stimme installiert ist.'}
-function field(label){return `<form class=row><input required aria-label="${label}" placeholder="${label}" autocomplete=off><button class=go>Prüfen</button></form><div id=result role=status></div>`}
-function norm(s){return s.trim().toLowerCase().replace(/[¿?¡!.,]/g,'')}
+const DB={"lessons":[{"title":"Ein erstes Hallo","theme":"Sich vorstellen","rule":"Soy heißt „ich bin“, eres „du bist“. Wie im Albanischen zeigt das Verb die Person. Yo darf wegfallen. In hola bleibt das h stumm, die fünf Vokale klingen klar und kurz.","dialog":[["Hola, ¿cómo te llamas?","Hallo, wie heißt du?","Me llamo Blerta.","Ich heiße Blerta."],["Mucho gusto. ¿De dónde eres?","Freut mich. Woher kommst du?","Soy de Austria.","Ich komme aus Österreich."],["¿Y dónde vives?","Und wo wohnst du?","Vivo en Viena. ¿Y tú?","Ich wohne in Wien. Und du?"]],"words":[["hola","hallo"],["mucho gusto","freut mich"],["de","aus / von"],["en","in"],["¿dónde?","wo?"]],"test":["Yo ___ de Austria.","soy","eres","es"],"ear":["Hola, me llamo Ana. Soy de Ecuador y vivo en Quito.","Hallo, ich heiße Ana. Ich komme aus Ecuador und wohne in Quito.","Wo wohnt Ana?","Quito","Wien","Cuenca"],"task":"Sprich drei Sätze über dich und frag zurück. Wiederhole alles mit einer erfundenen Identität."},{"title":"Wenn du den Faden verlierst","theme":"Verstehen und nachfragen","rule":"No steht direkt vor der Verbgruppe. No entiendo heißt „ich verstehe nicht“. Wie frz. pouvez-vous leitet ¿Puede …? eine höfliche Bitte ein. Nach puede steht die Grundform.","dialog":[["¿Habla español?","Sprechen Sie Spanisch?","Un poco. Estoy aprendiendo.","Ein bisschen. Ich lerne gerade."],["¿Entiende lo que digo?","Verstehen Sie, was ich sage?","No entiendo. ¿Puede repetirlo?","Ich verstehe nicht. Können Sie es wiederholen?"],["¿Así está bien?","Ist es so gut?","Más despacio, por favor.","Langsamer, bitte."]],"words":[["sí","ja"],["no","nein"],["gracias","danke"],["perdón","Entschuldigung"],["otra vez","noch einmal"]],"test":["Yo no ___ lo que dice.","entiendo","entender","entiende"],"ear":["Hablo un poco de inglés. ¿Puede hablar más despacio, por favor?","Ich spreche ein bisschen Englisch. Können Sie bitte langsamer sprechen?","Was sollst du ändern?","Tempo","Lautstärke","Thema"],"task":"Unterbrich ein Gespräch höflich. Bitte erst um Wiederholung und dann um langsameres Sprechen."},{"title":"Sprachen am Frühstückstisch","theme":"Regelmäßige Verben","rule":"Bei hablar fällt -ar weg. Setze -o für ich, -as für du, -a für er oder sie. Französisch parler hat ein stummes Ende. Hier hört man die Endungen deutlich.","dialog":[["¿Qué idiomas hablas?","Welche Sprachen sprichst du?","Hablo alemán, albanés, inglés y francés.","Ich spreche Deutsch, Albanisch, Englisch und Französisch."],["¿Estudias español?","Lernst du Spanisch?","Sí, estudio todos los días.","Ja, ich lerne jeden Tag."],["¿Con quién practicas?","Mit wem übst du?","Practico con una amiga.","Ich übe mit einer Freundin."]],"words":[["el idioma","die Sprache"],["hablar","sprechen"],["estudiar","lernen / studieren"],["con","mit"],["cada día","jeden Tag"]],"test":["¿Tú ___ francés?","hablas","hablo","habla"],"ear":["Me llamo Luis. Hablo español y estudio alemán con mi hermano.","Ich heiße Luis. Ich spreche Spanisch und lerne Deutsch mit meinem Bruder.","Welche Sprache lernt Luis?","Deutsch","Spanisch","Englisch"],"task":"Nenne deine Sprachen. Frag dein Gegenüber, was es lernt und mit wem es übt."},{"title":"Eins, zwei, drei …","theme":"Zahlen und Alter","rule":"Wie frz. avoir steht tener beim Alter. Tengo heißt ich habe, tienes du hast. Übe 0–10 einzeln. Für 21–29 verbindest du veinti mit der Einerzahl, ab 31 mit y.","dialog":[["¿Cuántos años tienes?","Wie alt bist du?","Tengo treinta y dos años.","Ich bin zweiunddreißig."],["¿Cuál es tu número?","Wie lautet deine Nummer?","Es el cero nueve ocho, dos tres uno.","Es ist null neun acht, zwei drei eins."],["¿Me lo repites?","Wiederholst du es mir?","Claro, cero nueve ocho, dos tres uno.","Klar, null neun acht, zwei drei eins."]],"words":[["cero","null"],["uno","eins"],["dos","zwei"],["tres","drei"],["cuatro","vier"],["cinco","fünf"],["seis","sechs"],["siete","sieben"],["ocho","acht"],["nueve","neun"],["diez","zehn"]],"test":["Yo ___ treinta años.","tengo","soy","estoy"],"ear":["Mi habitación es la doscientos cinco. Repito, dos cero cinco.","Mein Zimmer ist die 205. Ich wiederhole, zwei null fünf.","Welche Zimmernummer hörst du?","205","250","225"],"task":"Lies eine beliebige sechsstellige Zahl vor. Nenne dein tatsächliches Alter und frage nach dem Alter einer Freundin."},{"title":"Was steckt im Rucksack?","theme":"Artikel und Dinge","rule":"Un und una entsprechen ungefähr frz. un und une. Für bekannte Dinge sagst du el oder la. Im Plural los oder las. Das Geschlecht immer mitlernen, auch wenn Französisch abweicht.","dialog":[["¿Qué llevas en la mochila?","Was hast du im Rucksack?","Llevo una botella y un libro.","Ich habe eine Flasche und ein Buch dabei."],["¿Tienes el pasaporte?","Hast du den Reisepass?","Sí, aquí está.","Ja, hier ist er."],["¿Y las llaves?","Und die Schlüssel?","Están en el bolsillo.","Sie sind in der Tasche."]],"words":[["la mochila","der Rucksack"],["la botella","die Flasche"],["el libro","das Buch"],["la llave","der Schlüssel"],["el bolsillo","die Kleidertasche"],["el pasaporte","der Reisepass"]],"test":["Llevo ___ mochila.","una","un","unos"],"ear":["Tengo el libro y las llaves, pero no tengo el pasaporte.","Ich habe das Buch und die Schlüssel, aber nicht den Reisepass.","Was fehlt?","Pass","Buch","Schlüssel"],"task":"Zeige auf fünf Dinge. Nenne jedes mit Artikel und sage, welche zwei du mitnimmst."},{"title":"Am Flughafen","theme":"Erstes Gespräch ohne Skript","rule":"¿Cuánto tiempo? fragt nach der Dauer. Para + Infinitiv nennt den Zweck. Lerne vengo als Ganzes, es ist die unregelmäßige Ich-Form von venir. Sprechen Sie Fremde zunächst mit usted an.","dialog":[["Buenos días. ¿De dónde viene?","Guten Tag. Woher kommen Sie?","Vengo de Viena.","Ich komme aus Wien."],["¿Cuál es el motivo de su viaje?","Was ist der Grund Ihrer Reise?","Vengo de vacaciones.","Ich bin im Urlaub hier."],["¿Cuánto tiempo se queda?","Wie lange bleiben Sie?","Me quedo tres semanas.","Ich bleibe drei Wochen."]],"words":[["el viaje","die Reise"],["las vacaciones","der Urlaub"],["la semana","die Woche"],["venir","kommen"],["quedarse","bleiben"]],"test":["___ de vacaciones. (venir, yo)","Vengo","Vienes","Venir"],"ear":["Buenas tardes. Su vuelo a Quito sale de la puerta siete, no de la cinco.","Guten Tag. Ihr Flug nach Quito geht von Gate sieben, nicht fünf.","Zu welchem Gate gehst du?","7","5","2"],"task":"Stell dich 45 Sekunden lang vor. Nenne Herkunft, Sprachen, Reisegrund und Dauer. Bitte einmal um Wiederholung."},{"title":"Das Taxi nach Quito","theme":"Richtung und Ziel","rule":"A zeigt die Richtung. A + el verschmilzt zu al, wie französisch à + le zu au. Vor la bleibt a stehen. Voy a la plaza, aber voy al hotel. Ir ist unregelmäßig.","dialog":[["Buenas tardes, ¿a dónde le llevo?","Guten Tag, wohin darf ich Sie fahren?","Al centro histórico, por favor.","In die Altstadt, bitte."],["¿A qué parte del centro?","Wohin genau im Zentrum?","Voy a la Plaza Grande.","Ich fahre zur Plaza Grande."],["¿Tiene prisa?","Haben Sie es eilig?","No, ¿cuánto cuesta más o menos?","Nein, wie viel kostet es ungefähr?"]],"words":[["el centro","das Zentrum"],["la plaza","der Platz"],["la calle","die Straße"],["la carrera","die Taxifahrt"],["la prisa","die Eile"]],"test":["Voy ___ hotel.","al","a el","a la"],"ear":["Hay mucho tráfico. Vamos por otra calle y llegamos en veinte minutos.","Es ist viel Verkehr. Wir nehmen eine andere Straße und kommen in zwanzig Minuten an.","Wann kommt ihr an?","In 20 Minuten","In 12 Minuten","In 30 Minuten"],"task":"Bestelle ein Taxi für zwei Personen. Ändere das Ziel von einem Hotel zu einem Platz und frage nach dem Preis."},{"title":"Ein Zimmer finden","theme":"Hay oder está","rule":"Hay wie frz. il y a führt etwas ein. Mit está suchst du etwas Bestimmtes, mit están mehrere Dinge. Es geht darum, ob etwas existiert oder wo es liegt.","dialog":[["¿Tiene una reserva?","Haben Sie reserviert?","No, ¿hay una habitación libre?","Nein, ist ein Zimmer frei?"],["¿Para cuántas noches?","Für wie viele Nächte?","Para dos noches, por favor.","Für zwei Nächte, bitte."],["Aquí tiene la llave.","Hier ist der Schlüssel.","Gracias. ¿Dónde está el ascensor?","Danke. Wo ist der Aufzug?"]],"words":[["la habitación","das Zimmer"],["la reserva","die Reservierung"],["la noche","die Nacht"],["libre","frei"],["el ascensor","der Aufzug"]],"test":["¿Dónde ___ las habitaciones?","están","está","hay"],"ear":["Hay una habitación en el primer piso, pero el ascensor no funciona.","Es gibt ein Zimmer im ersten Stock, aber der Aufzug funktioniert nicht.","Was funktioniert nicht?","Aufzug","Tür","Dusche"],"task":"Frag nach einem Zimmer für drei Nächte, dann nach der Lage des Zimmers und dem Aufzug."},{"title":"Einmal um den Block","theme":"Wegbeschreibungen","rule":"Lerne ganze Ortsgruppen. Al lado de heißt neben, enfrente de gegenüber. De + el wird zu del. Siga und gire sind höfliche Anweisungen. Hör zuerst auf die Richtung.","dialog":[["¿Qué busca?","Was suchen Sie?","Busco una farmacia.","Ich suche eine Apotheke."],["¿Ve la iglesia?","Sehen Sie die Kirche?","Sí, ¿sigo todo recto?","Ja, gehe ich geradeaus weiter?"],["Gire a la derecha ahí.","Biegen Sie dort rechts ab.","¿Está al lado del banco?","Ist sie neben der Bank?"]],"words":[["a la izquierda","nach links"],["a la derecha","nach rechts"],["la esquina","die Ecke"],["la cuadra","der Straßenblock"],["la farmacia","die Apotheke"],["el banco","die Bank"]],"test":["Está al lado ___ banco.","del","de el","al"],"ear":["Siga dos cuadras y gire a la izquierda. La farmacia está enfrente de la iglesia.","Gehen Sie zwei Blocks weiter und biegen Sie links ab. Die Apotheke liegt gegenüber der Kirche.","Wohin nach zwei Blocks?","Links","Rechts","Geradeaus"],"task":"Beschreibe den Weg vom Hotel zur Apotheke in drei Schritten. Lass dir die letzte Richtung bestätigen."},{"title":"Wie spät ist es?","theme":"Uhrzeiten","rule":"Es la una, aber son las dos. Ein Termin beginnt a la una oder a las dos. Y media bedeutet eine halbe Stunde nach der vollen Stunde. Las ocho y media ist also halb neun.","dialog":[["¿Qué hora es?","Wie spät ist es?","Son las ocho y media.","Es ist halb neun."],["¿A qué hora abre el museo?","Wann öffnet das Museum?","Abre a las nueve.","Es öffnet um neun."],["¿Vamos ahora o más tarde?","Gehen wir jetzt oder später?","Mejor en quince minutos.","Lieber in fünfzehn Minuten."]],"words":[["ahora","jetzt"],["luego","später"],["temprano","früh"],["tarde","spät"],["el cuarto","das Viertel"],["el minuto","die Minute"]],"test":["El museo abre a ___ una.","la","las","los"],"ear":["Son las diez menos cuarto. La visita empieza a las diez y cuarto.","Es ist Viertel vor zehn. Die Besichtigung beginnt um Viertel nach zehn.","Wann beginnt die Besichtigung?","10 Uhr 15","9 Uhr 45","10 Uhr 45"],"task":"Sag die aktuelle Uhrzeit. Schlage drei Treffzeiten vor, darunter eine mit Viertel nach und eine mit halb."},{"title":"Am Busbahnhof","theme":"Fragewörter","rule":"Qué fragt nach einer Sache, cuándo nach Zeit, dónde nach Ort und cuánto nach Menge. Cuántos und cuántas passen sich an. Fragewörter tragen auch in indirekten Fragen einen Akzent.","dialog":[["¿Para dónde viaja?","Wohin reisen Sie?","A Latacunga. ¿A qué hora sale el bus?","Nach Latacunga. Wann fährt der Bus?"],["¿Cuántos pasajes necesita?","Wie viele Fahrkarten brauchen Sie?","Dos, por favor. ¿De qué andén sale?","Zwei, bitte. Von welchem Bussteig fährt er ab?"],["Del cinco. ¿Lleva equipaje?","Von Nummer fünf. Haben Sie Gepäck?","Solo llevo una mochila pequeña.","Ich habe nur einen kleinen Rucksack dabei."]],"words":[["el pasaje","die Fahrkarte"],["el andén","der Bussteig"],["el equipaje","das Gepäck"],["salir","abfahren"],["la parada","die Haltestelle"]],"test":["¿Cuántos ___ necesita?","pasajes","pasaje","mochilas"],"ear":["El bus de las once está lleno. Hay puestos en el de las doce y media.","Der Bus um elf ist voll. Um halb eins gibt es Plätze.","Wann kannst du fahren?","12 Uhr 30","11 Uhr","12 Uhr"],"task":"Kauf eine Fahrkarte für morgen. Erkundige dich nach Abfahrtszeit, Bussteig und Gepäck."},{"title":"Eine Haltestelle zu weit","theme":"Höflich um Hilfe bitten","rule":"Poder ändert den Stamm. Puedo für ich, puede für Sie, podemos für wir. Die zweite Tätigkeit bleibt in der Grundform. Me vor puede zeigt, wem geholfen wird.","dialog":[["¿Necesita ayuda?","Brauchen Sie Hilfe?","Sí, ¿me puede ayudar?","Ja, können Sie mir helfen?"],["¿Dónde quiere bajarse?","Wo möchten Sie aussteigen?","En el mercado. ¿Ya pasamos por ahí?","Am Markt. Sind wir schon daran vorbeigefahren?"],["Sí, hace un momento.","Ja, gerade eben.","¿Puedo bajar en la próxima parada?","Kann ich an der nächsten Haltestelle aussteigen?"]],"words":[["bajar","aussteigen"],["subir","einsteigen"],["la ayuda","die Hilfe"],["el mercado","der Markt"],["la próxima parada","die nächste Haltestelle"]],"test":["¿Me puede ___?","ayudar","ayuda","ayudo"],"ear":["Bájese en la próxima parada. Para volver, tome el bus al otro lado de la calle.","Steigen Sie an der nächsten Haltestelle aus. Für die Rückfahrt nehmen Sie den Bus auf der anderen Straßenseite.","Wo fährt der Bus zurück?","Gegenüber","An derselben Stelle","Im Zentrum"],"task":"Du bist im falschen Bus. Erkläre dein Ziel, frage nach dem Ausstieg und wiederhole die Wegbeschreibung in eigenen Worten."},{"title":"Frühstück in der Altstadt","theme":"Bestellen mit dar","rule":"Dar bedeutet geben. Doy heißt ich gebe, da bedeutet er oder sie gibt bzw. Sie geben. ¿Me da …, por favor? ist eine nützliche Bestellform. Steigere von einem Getränk zur ganzen Bestellung.","dialog":[["¿Qué le sirvo?","Was darf es sein?","¿Me da un café con leche, por favor?","Einen Milchkaffee, bitte."],["¿Cómo quiere los huevos?","Wie möchten Sie die Eier?","Revueltos, por favor.","Als Rührei, bitte."],["¿Algo más?","Sonst noch etwas?","Sí, un jugo de mora sin azúcar.","Ja, einen Brombeersaft ohne Zucker."]],"words":[["el desayuno","das Frühstück"],["el pan","das Brot"],["el huevo","das Ei"],["la leche","die Milch"],["el jugo","der Saft"],["sin","ohne"]],"test":["¿Me ___ un café? (dar, usted)","da","das","doy"],"ear":["El desayuno incluye pan, fruta y café. El jugo se paga aparte.","Zum Frühstück gehören Brot, Obst und Kaffee. Der Saft kostet extra.","Was kostet extra?","Saft","Obst","Kaffee"],"task":"Bestelle für zwei Personen. Eine möchte Kaffee ohne Milch, die andere Saft ohne Zucker."},{"title":"Was schmeckt dir?","theme":"Gustar","rule":"Gustar funktioniert wie deutsches gefallen und frz. plaire. Das, was gefällt, bestimmt die Verbform. Me gusta el café, me gustan las frutas. Bei einer Tätigkeit bleibt gusta.","dialog":[["¿Te gusta la comida ecuatoriana?","Magst du das ecuadorianische Essen?","Sí, me gusta mucho.","Ja, sehr."],["¿Y qué te gusta más?","Und was magst du am liebsten?","Me encantan las empanadas.","Ich liebe Empanadas."],["¿Quieres probar el ají?","Möchtest du die Chilisauce probieren?","Solo un poquito, gracias.","Nur ein bisschen, danke."]],"words":[["la comida","das Essen"],["el ají","die Chili / Chilisauce"],["probar","probieren"],["picante","scharf"],["dulce","süß"],["salado","salzig"]],"test":["Me ___ las empanadas.","gustan","gusta","gusto"],"ear":["A mí me gusta el ají, pero a mi hermana no le gusta nada picante.","Ich mag Chili, aber meine Schwester mag gar nichts Scharfes.","Wer mag kein scharfes Essen?","Die Schwester","Die Sprecherin","Beide"],"task":"Nenne ein Gericht und zwei Zutaten, die dir schmecken, und eine Tätigkeit, die du magst. Frage zurück."},{"title":"Mittagsmenü mit Rückfragen","theme":"Verneinung und Zutaten","rule":"No vor dem Verb verneint. Nach no kannst du nada und ningún ergänzen. No como nada de carne heißt ich esse überhaupt kein Fleisch. Lleva fragt hier nach Zutaten.","dialog":[["¿Ya sabe qué va a pedir?","Wissen Sie schon, was Sie bestellen werden?","¿Qué lleva la sopa?","Was ist in der Suppe?"],["Lleva pollo y papas.","Sie enthält Huhn und Kartoffeln.","No como carne. ¿Hay otra opción?","Ich esse kein Fleisch. Gibt es eine andere Möglichkeit?"],["Tenemos arroz con verduras.","Wir haben Reis mit Gemüse.","Perfecto. Eso, por favor.","Perfekt. Das bitte."]],"words":[["el almuerzo","das Mittagessen"],["el pollo","das Huhn"],["la carne","das Fleisch"],["las papas","die Kartoffeln"],["el arroz","der Reis"],["las verduras","das Gemüse"]],"test":["No como ___ de carne.","nada","nadie","ningunas"],"ear":["Hoy tenemos sopa de pescado o ensalada. La ensalada viene con queso.","Heute gibt es Fischsuppe oder Salat. Zum Salat gibt es Käse.","Was ist beim Salat dabei?","Käse","Fisch","Huhn"],"task":"Frag nach Zutaten, schließe eine aus und bestelle eine Alternative. Wechsel danach die Rolle."},{"title":"Am Obststand","theme":"Mengen und Preise","rule":"Cuesta für eine Einheit, cuestan für mehrere. Bei una libra de moras zählt die Einheit. Medio oder media stimmt mit dem Nomen überein. In Ecuador hörst du oft ¿A cómo está …?","dialog":[["¿Qué le doy?","Was darf ich Ihnen geben?","¿A cómo está la libra de mora?","Was kostet das Pfund Brombeeren?"],["A dos dólares. ¿Cuánto le pongo?","Zwei Dollar. Wie viel darf es sein?","Media libra, por favor.","Ein halbes Pfund, bitte."],["¿Le doy una funda?","Soll ich Ihnen eine Tüte geben?","No, gracias. Ya tengo una.","Nein, danke. Ich habe schon eine."]],"words":[["la libra","das Pfund"],["la mora","die Brombeere"],["la funda","die Tüte"],["el kilo","das Kilo"],["la fruta","das Obst"],["el precio","der Preis"]],"test":["¿Cuánto ___ dos kilos?","cuestan","cuesta","cuesto"],"ear":["Un kilo cuesta tres dólares. Dos kilos se los dejo en cinco.","Ein Kilo kostet drei Dollar. Zwei Kilo gebe ich Ihnen für fünf.","Was zahlst du für zwei Kilo?","5 Dollar","3 Dollar","6 Dollar"],"task":"Kaufe drei Obstsorten in verschiedenen Mengen. Frag nach einem anderen Preis und dem Gesamtbetrag."},{"title":"Das passt mir gut","theme":"Farben und Größen","rule":"Viele Adjektive passen ihre Endung an. Rojo, roja, rojos, rojas. Verde bleibt im Singular für beide Geschlechter gleich. Anders als im Deutschen steht die Farbe meist hinter dem Nomen.","dialog":[["¿Busca algo en especial?","Suchen Sie etwas Bestimmtes?","Busco una chaqueta negra.","Ich suche eine schwarze Jacke."],["¿Qué talla usa?","Welche Größe tragen Sie?","La mediana. ¿Me la puedo probar?","Medium. Kann ich sie anprobieren?"],["¿Cómo le queda?","Wie passt sie Ihnen?","Me queda un poco grande.","Sie ist mir ein bisschen zu groß."]],"words":[["la chaqueta","die Jacke"],["la talla","die Größe"],["pequeño","klein"],["grande","groß"],["negro","schwarz"],["rojo","rot"],["verde","grün"]],"test":["Quiero dos chaquetas ___. (rot)","rojas","rojos","roja"],"ear":["La azul solo queda en talla grande. La negra sí la tenemos en mediana.","Die blaue gibt es nur noch in groß. Die schwarze haben wir in Medium.","Welche Jacke gibt es in Medium?","Schwarz","Blau","Beide"],"task":"Beschreibe deine Kleidung mit Farbe und Größe. Bitte um eine andere Größe und begründe warum."},{"title":"Die Rechnung stimmt nicht","theme":"Vergleichen und korrigieren","rule":"Más … que heißt mehr als. Für eine korrigierte Alternative nutzt du no … sino …, ähnlich dem deutschen sondern. Para mí und para usted unterscheiden die Rechnungen.","dialog":[["¿Todo bien con la cuenta?","Stimmt alles mit der Rechnung?","Creo que hay un error.","Ich glaube, es gibt einen Fehler."],["¿Qué pasó?","Was ist passiert?","Pedí un café, no dos.","Ich habe einen Kaffee bestellt, nicht zwei."],["Tiene razón. ¿Cómo desea pagar?","Sie haben recht. Wie möchten Sie bezahlen?","En efectivo. ¿Tiene cambio para veinte?","Bar. Können Sie auf zwanzig herausgeben?"]],"words":[["la cuenta","die Rechnung"],["el vuelto","das Wechselgeld"],["la tarjeta","die Karte"],["el efectivo","das Bargeld"],["el error","der Fehler"],["pagar","bezahlen"]],"test":["No son dos cafés, ___ uno.","sino","pero que","porque"],"ear":["Disculpe, ya corregí la cuenta. Son catorce dólares y aquí tiene seis de vuelto.","Entschuldigung, ich habe die Rechnung korrigiert. Es sind vierzehn Dollar und hier sind sechs zurück.","Wie viel bekommst du zurück?","6 Dollar","14 Dollar","20 Dollar"],"task":"Spiele den ganzen Restaurantbesuch in 90 Sekunden. Bestelle, stelle eine Rückfrage, korrigiere einen Fehler und bezahle."},{"title":"Bei Freunden ankommen","theme":"Ser und estar","rule":"Ser beschreibt unter anderem Herkunft und Identität, estar den aktuellen Zustand oder Standort. Soy tranquila – ich bin ein ruhiger Mensch. Estoy tranquila – ich bin gerade gelassen. Wie frz. être kann beides „sein“ heißen.","dialog":[["¡Qué gusto verte! ¿Cómo estás?","Schön, dich zu sehen! Wie geht’s?","Estoy un poco cansada, pero feliz.","Ich bin etwas müde, aber glücklich."],["¿Es tu primera vez aquí?","Bist du zum ersten Mal hier?","Sí, es mi primera vez en Ecuador.","Ja, zum ersten Mal in Ecuador."],["¿Quieres descansar?","Möchtest du dich ausruhen?","Luego, gracias. ¿Te ayudo en algo?","Später, danke. Kann ich dir helfen?"]],"words":[["cansada","müde (weiblich)"],["feliz","glücklich"],["descansar","sich ausruhen"],["la primera vez","das erste Mal"],["la casa","das Haus"]],"test":["Hoy ___ cansada.","estoy","soy","tengo"],"ear":["Soy de Cuenca, pero esta semana estoy en casa de mis abuelos en Quito.","Ich komme aus Cuenca, aber diese Woche bin ich bei meinen Großeltern in Quito.","Wo ist die Person gerade?","Quito","Cuenca","Wien"],"task":"Beschreibe, wie du normalerweise bist, wie du dich heute fühlst und wo du gerade bist. Biete Hilfe an."},{"title":"Fotos aus Wien","theme":"Familie und Besitz","rule":"Mi und tu werden vor mehreren Dingen zu mis und tus. Su kann Ihr, sein oder ihr bedeuten. Mit de + Name machst du es eindeutig. Anders als bei frz. mon und ma spielt das Geschlecht bei mi keine Rolle.","dialog":[["¿Quiénes son los de la foto?","Wer sind die Leute auf dem Foto?","Son mis padres y mi hermana.","Das sind meine Eltern und meine Schwester."],["¿Viven cerca de ti?","Wohnen sie in deiner Nähe?","Mi hermana sí. Mis padres viven lejos.","Meine Schwester schon. Meine Eltern wohnen weit weg."],["¿Y este perro de quién es?","Und wem gehört dieser Hund?","Es de una amiga mía.","Er gehört einer Freundin von mir."]],"words":[["los padres","die Eltern"],["la hermana","die Schwester"],["el hermano","der Bruder"],["la pareja","der Partner / die Partnerin"],["cerca","nah"],["lejos","weit weg"]],"test":["Son ___ padres. (meine)","mis","mi","míos"],"ear":["Mi hermano vive lejos. Mi prima y yo vivimos en la misma calle.","Mein Bruder wohnt weit weg. Meine Cousine und ich wohnen in derselben Straße.","Wer wohnt in der Nähe?","Die Cousine","Der Bruder","Niemand"],"task":"Nimm ein Foto und stell drei Menschen vor. Sag, wo sie wohnen und wie du sie kennst."},{"title":"Wovon lebst du?","theme":"Verben auf -er und -ir","rule":"Wie bei vivir und comer ist die Ich-Form auf -o, die Du-Form auf -es. Bei wir hörst du den Unterschied. Vivimos, comemos. Trabajar en nennt die Branche, de den Beruf.","dialog":[["¿A qué te dedicas?","Was machst du beruflich?","Trabajo en informática.","Ich arbeite in der IT."],["¿Y qué haces exactamente?","Und was machst du genau?","Desarrollo aplicaciones y escribo código.","Ich entwickle Apps und schreibe Code."],["¿Trabajas desde casa?","Arbeitest du von zu Hause?","A veces. También voy a la oficina.","Manchmal. Ich fahre auch ins Büro."]],"words":[["el trabajo","die Arbeit"],["la oficina","das Büro"],["escribir","schreiben"],["aprender","lernen"],["el equipo","das Team"],["a veces","manchmal"]],"test":["Nosotros ___ en Viena. (vivir)","vivimos","vivemos","viven"],"ear":["Trabajo en una escuela. Mis compañeros y yo comemos juntos los viernes.","Ich arbeite an einer Schule. Freitags essen meine Kollegen und ich zusammen.","Wann essen alle zusammen?","Freitags","Jeden Tag","Montags"],"task":"Erkläre deinen Beruf ohne Fachbegriffe. Frag eine andere Person, was sie macht und was ihr daran gefällt."},{"title":"Ein ganz normaler Tag","theme":"Reflexive Verben","rule":"Wie beim französischen je me lève verwendest du me levanto. Für du wird es te levantas, für wir nos levantamos. Nach dem Aufstehen folgt después, vor dem Schlafengehen antes de dormir.","dialog":[["¿A qué hora te levantas?","Wann stehst du auf?","Me levanto a las siete.","Ich stehe um sieben auf."],["¿Qué haces después?","Was machst du danach?","Me ducho y preparo el desayuno.","Ich dusche und mache Frühstück."],["¿Te acuestas temprano?","Gehst du früh ins Bett?","No, me acuesto bastante tarde.","Nein, ziemlich spät."]],"words":[["levantarse","aufstehen"],["ducharse","duschen"],["acostarse","ins Bett gehen"],["después","danach"],["antes","vorher"],["siempre","immer"]],"test":["¿A qué hora ___ levantas?","te","me","se"],"ear":["Los domingos me levanto tarde. Antes de desayunar, salgo a caminar.","Sonntags stehe ich spät auf. Vor dem Frühstück gehe ich spazieren.","Was passiert vor dem Frühstück?","Spazieren gehen","Kochen","Arbeiten"],"task":"Beschreibe deinen Alltag in fünf Schritten. Ändere ihn für einen Sonntag im Urlaub."},{"title":"Ein freier Nachmittag","theme":"Stammwechsel","rule":"Bei querer wird e zu ie, bei poder o zu ue. Die wir-Form behält oft den ursprünglichen Vokal. Quiero, quieres, queremos. Puedo, puedes, podemos. Nach beiden folgt die Grundform.","dialog":[["¿Quieres salir esta tarde?","Willst du heute Nachmittag ausgehen?","Sí, ¿qué podemos hacer?","Ja, was können wir machen?"],["¿Prefieres ir al cine o al parque?","Willst du lieber ins Kino oder in den Park?","Prefiero ir al parque.","Ich gehe lieber in den Park."],["¿Puedes a las cuatro?","Kannst du um vier?","A las cuatro no puedo. ¿A las cinco?","Um vier kann ich nicht. Um fünf?"]],"words":[["querer","wollen"],["poder","können"],["preferir","bevorzugen"],["el parque","der Park"],["el cine","das Kino"],["esta tarde","heute Nachmittag"]],"test":["Nosotros ___ ir al parque. (querer)","queremos","quieremos","quieren"],"ear":["No puedo el sábado por la mañana. ¿Qué tal el domingo después de almorzar?","Samstagvormittag kann ich nicht. Wie wäre Sonntag nach dem Mittagessen?","Welcher Ersatztermin wird vorgeschlagen?","Sonntagnachmittag","Samstagvormittag","Sonntagmorgen"],"task":"Lehne einen Vorschlag freundlich ab. Biete zwei Alternativen an und einige dich mit deinem Gegenüber auf eine Zeit."},{"title":"Am Familientisch","theme":"Gespräche weiterführen","rule":"Porque leitet eine Begründung ein. ¿Por qué? fragt nach ihr. Verbinde einen Gedanken mit pero und stell eine echte Anschlussfrage. Kurze Reaktionen wie ¿En serio? geben dir Zeit.","dialog":[["¿Qué te gusta hacer en tu tiempo libre?","Was machst du gern in deiner Freizeit?","Me gusta salir en bici porque me relaja.","Ich fahre gern Rad, weil es mich entspannt."],["¿Sales incluso cuando llueve?","Fährst du sogar, wenn es regnet?","A veces, pero prefiero el sol.","Manchmal, aber ich mag Sonne lieber."],["Aquí salimos los domingos.","Hier fahren wir sonntags.","¡Qué chévere! ¿Por dónde van?","Wie cool! Wo fahrt ihr entlang?"]],"words":[["el tiempo libre","die Freizeit"],["la bici","das Fahrrad"],["la lluvia","der Regen"],["el sol","die Sonne"],["¿en serio?","wirklich"],["¿por qué?","warum"]],"test":["Voy en bici ___ me gusta.","porque","por qué","pero que"],"ear":["A mi padre le encanta caminar, pero yo prefiero nadar porque me relaja.","Mein Vater wandert sehr gern, aber ich schwimme lieber, weil es mich entspannt.","Was bevorzugt die sprechende Person?","Schwimmen","Wandern","Radfahren"],"task":"Sprich zwei Minuten über Alltag, Beruf und Hobbys. Stell drei Rückfragen. Reagiere auf eine unerwartete Gemeinsamkeit."},{"title":"Morgen zum Cotopaxi","theme":"Pläne mit ir a","rule":"Wie frz. aller + Infinitiv, aber mit a dazwischen. Voy a salir, vas a salir, vamos a salir. Im Gespräch meint vamos a oft auch einen Vorschlag.","dialog":[["¿Qué van a hacer mañana?","Was macht ihr morgen?","Vamos a caminar hasta la laguna.","Wir wollen bis zur Lagune wandern."],["¿Van a salir temprano?","Geht ihr früh los?","Sí, vamos a salir a las seis.","Ja, um sechs."],["¿Y tú qué vas a llevar?","Und was nimmst du mit?","Voy a llevar agua y algo de comer.","Ich nehme Wasser und etwas zu essen mit."]],"words":[["mañana","morgen"],["la mañana","der Vormittag"],["la laguna","der Bergsee"],["el sendero","der Wanderweg"],["hasta","bis"],["caminar","gehen / wandern"]],"test":["Vamos ___ salir temprano.","a","en","de"],"ear":["Mañana vamos a visitar la laguna, pero primero vamos a pasar por la casa de Ana.","Morgen besuchen wir die Lagune, aber zuerst fahren wir bei Ana vorbei.","Wohin geht es zuerst?","Zu Ana","Zur Lagune","Ins Dorf"],"task":"Plane eine kleine Wanderung. Sag, wann ihr startet, wohin ihr geht und was jede Person mitnimmt."},{"title":"Nebel über den Anden","theme":"Wetter und Bedingungen","rule":"Hace frío, hay niebla, está nublado und llueve sind verschiedene Muster. Nach si für eine realistische Bedingung steht Präsens. Si llueve, volvemos. Si ohne Akzent heißt falls, sí heißt ja.","dialog":[["¿Qué tiempo hace arriba?","Wie ist das Wetter oben?","Hace frío y hay mucha niebla.","Es ist kalt und sehr neblig."],["¿Qué hacemos si llueve?","Was machen wir, wenn es regnet?","Si llueve, volvemos al pueblo.","Wenn es regnet, kehren wir ins Dorf zurück."],["¿Y si sale el sol?","Und wenn die Sonne herauskommt?","Entonces seguimos un poco más.","Dann gehen wir noch ein Stück weiter."]],"words":[["la niebla","der Nebel"],["el viento","der Wind"],["el pueblo","das Dorf"],["nublado","bewölkt"],["llover","regnen"],["volver","zurückkehren"]],"test":["Si ___, volvemos. (llover)","llueve","lloverá","llover"],"ear":["Por la mañana hace sol, pero por la tarde puede llover. Mejor salimos temprano.","Vormittags scheint die Sonne, aber nachmittags kann es regnen. Wir starten besser früh.","Wann könnte es regnen?","Nachmittags","Vormittags","Nur nachts"],"task":"Beschreibe das Wetter vor deinem Fenster. Gib einen Plan für Sonne und einen für Regen an."},{"title":"Ein Rad in Baños","theme":"Direkte Objektpronomen","rule":"Wie frz. je la prends steht la vor dem konjugierten Verb. Bei zwei Verben hast du oft die Wahl zwischen la puedo probar und puedo probarla. La ersetzt hier la bicicleta, lo wäre etwa el casco.","dialog":[["¿Qué tipo de bicicleta busca?","Was für ein Fahrrad suchen Sie?","Busco una bicicleta de montaña.","Ich suche ein Mountainbike."],["¿Quiere probar esta?","Möchten Sie dieses ausprobieren?","Sí, ¿puedo probarla aquí?","Ja, kann ich es hier ausprobieren?"],["¿Necesita un casco?","Brauchen Sie einen Helm?","Sí, ¿lo tienen en otra talla?","Ja, haben Sie ihn in einer anderen Größe?"]],"words":[["el casco","der Helm"],["la bicicleta","das Fahrrad"],["los frenos","die Bremsen"],["alquilar","mieten"],["devolver","zurückgeben"],["la montaña","der Berg"]],"test":["La bici es roja. Quiero probar___.","la","lo","le"],"ear":["La bicicleta cuesta doce dólares al día. El casco está incluido, pero el candado cuesta dos dólares más.","Das Rad kostet zwölf Dollar täglich. Der Helm ist dabei, das Schloss kostet zwei Dollar extra.","Was kostet extra?","Schloss","Helm","Probefahrt"],"task":"Miete ein Rad. Frage nach Helm, Schloss und Rückgabe. Ersetze zwei Gegenstände durch Pronomen."},{"title":"Wie lange noch?","theme":"Dauer und Verpflichtung","rule":"Tener que + Infinitiv bindet die Pflicht an eine Person. Hay que + Infinitiv meint man muss. Desde hace beschreibt eine andauernde Zeitspanne, wie frz. depuis. Hace dos horas allein kann vor zwei Stunden heißen.","dialog":[["¿Cuánto falta para llegar?","Wie lange dauert es noch bis zum Ziel?","Tenemos que caminar media hora más.","Wir müssen noch eine halbe Stunde gehen."],["¿Hay que cruzar el río?","Muss man den Fluss überqueren?","Sí, hay que pasar por el puente.","Ja, man muss über die Brücke."],["¿Desde cuándo están aquí?","Seit wann seid ihr hier?","Estamos aquí desde hace dos días.","Wir sind seit zwei Tagen hier."]],"words":[["el puente","die Brücke"],["el río","der Fluss"],["cruzar","überqueren"],["faltar","fehlen"],["desde","seit"],["la hora","die Stunde"]],"test":["Tenemos ___ cruzar el río.","que","a","de que"],"ear":["Llevamos dos horas caminando y todavía falta una hora para llegar al puente.","Wir gehen seit zwei Stunden und bis zur Brücke dauert es noch eine Stunde.","Wie lange noch bis zur Brücke?","Eine Stunde","Zwei Stunden","Drei Stunden"],"task":"Sag, wie lange du schon unterwegs bist, wie lange du noch brauchst und was du vor der Rückfahrt erledigen musst."},{"title":"Anruf aus Tena","theme":"Gerade im Gange","rule":"Estar + Gerundium entspricht oft englisch be doing. -ar wird zu -ando, -er und -ir zu -iendo. Estoy comiendo. Einige ändern den Stamm, etwa dormir → durmiendo. Für Gewohnheiten reicht Präsens.","dialog":[["¿Dónde estás ahora?","Wo bist du gerade?","Estoy esperando el bus.","Ich warte auf den Bus."],["¿Estás viajando sola?","Reist du allein?","No, estoy con unos amigos.","Nein, ich bin mit Freunden unterwegs."],["¿Me estás escuchando?","Hörst du mir zu?","Sí, pero se corta la llamada.","Ja, aber die Verbindung bricht immer wieder ab."]],"words":[["esperar","warten"],["escuchar","zuhören"],["la llamada","der Anruf"],["la señal","der Empfang"],["el celular","das Handy"],["ahora mismo","jetzt gerade"]],"test":["Estoy ___ el bus. (esperar)","esperando","esperar","espero"],"ear":["Estamos llegando a Tena. No te escucho bien, así que te mando un mensaje.","Wir kommen gerade in Tena an. Ich höre dich schlecht, deshalb schreibe ich dir eine Nachricht.","Wie geht es weiter?","Per Nachricht","Per Video","Per Brief"],"task":"Hinterlasse eine Sprachnachricht. Erkläre, wo du bist, was gerade passiert und wann du dich wieder meldest."},{"title":"Treffen neu organisieren","theme":"Por und para","rule":"Por kann Grund oder Weg ausdrücken, para Zweck, Ziel oder Empfänger. Por la lluvia – wegen des Regens. Para ver el río – um den Fluss zu sehen. Anders als frz. pour deckt keines allein alle Fälle ab.","dialog":[["¿Por qué cambiamos de plan?","Warum ändern wir den Plan?","Por la lluvia. El camino está cerrado.","Wegen des Regens. Der Weg ist gesperrt."],["¿Para cuándo es la reserva?","Für wann ist die Reservierung?","Para mañana a las diez.","Für morgen um zehn."],["¿Por dónde vamos entonces?","Wo gehen wir dann entlang?","Por el centro, para tomar un café.","Durchs Zentrum, um Kaffee zu trinken."]],"words":[["el camino","der Weg"],["cerrado","geschlossen"],["abierto","offen"],["cambiar","ändern"],["el plan","der Plan"],["entonces","dann"]],"test":["Cambiamos de plan ___ la lluvia. (wegen)","por","para","desde"],"ear":["La salida para mañana sigue en pie. Hoy no salimos por el mal tiempo.","Der Ausflug für morgen findet weiterhin statt. Heute gehen wir wegen des schlechten Wetters nicht los.","Was bleibt bestehen?","Der Ausflug morgen","Der Ausflug heute","Beide Ausflüge"],"task":"Erkläre eine Planänderung, begründe sie und vereinbare ein neues Treffen. Nenne Ort, Zeit und einen Plan B."},{"title":"Was gestern geschah","theme":"Abgeschlossene Vergangenheit","rule":"Für abgeschlossene Ereignisse lernst du zuerst die Ich-Form. Hablar → hablé, comer → comí, salir → salí. Betone die letzte Silbe. Anders als frz. passé composé brauchst du hier kein Hilfsverb.","dialog":[["¿Qué hiciste ayer?","Was hast du gestern gemacht?","Visité el mercado y compré fruta.","Ich besuchte den Markt und kaufte Obst."],["¿Dónde almorzaste?","Wo hast du zu Mittag gegessen?","Comí en un restaurante pequeño.","Ich aß in einem kleinen Restaurant."],["¿A qué hora regresaste?","Um wie viel Uhr bist du zurückgekommen?","Regresé a casa a las ocho.","Ich kam um acht nach Hause."]],"words":[["ayer","gestern"],["anoche","gestern Abend"],["comprar","kaufen"],["visitar","besuchen"],["regresar","zurückkommen"],["comer","essen"]],"test":["Ayer ___ fruta. (comprar, yo)","compré","compro","compró"],"ear":["Ayer compré un regalo y después llamé a mi madre. Por la noche descansé.","Gestern kaufte ich ein Geschenk und rief danach meine Mutter an. Abends ruhte ich mich aus.","Was folgte direkt auf den Einkauf?","Ein Anruf","Eine Pause","Ein Besuch"],"task":"Erzähle von gestern in fünf abgeschlossenen Handlungen. Verknüpfe sie mit primero, después und al final."},{"title":"Ein Ausflug mit Umwegen","theme":"Unregelmäßiges Indefinido","rule":"Fui heißt ich ging oder ich war. Das Ziel nach a verrät Bewegung. Lerne in Paaren: fui / fuimos, hice / hicimos, tuve / tuvimos, pude / pudimos. Diese Formen haben keinen Akzent.","dialog":[["¿Adónde fueron el domingo?","Wo wart ihr am Sonntag?","Fuimos a Quilotoa.","Wir fuhren nach Quilotoa."],["¿Pudieron bajar a la laguna?","Konntet ihr zur Lagune hinuntergehen?","No, no tuvimos tiempo.","Nein, wir hatten keine Zeit."],["¿Qué hicieron entonces?","Was habt ihr dann gemacht?","Hicimos fotos desde arriba.","Wir machten von oben Fotos."]],"words":[["ir","gehen / fahren"],["hacer","machen"],["tener","haben"],["arriba","oben"],["abajo","unten"],["el domingo","der Sonntag"]],"test":["Ayer ___ a Quilotoa. (ir, nosotros)","fuimos","vamos","fueron"],"ear":["El sábado fui al mercado sola. El domingo fuimos todos juntos a la laguna.","Samstag war ich allein am Markt. Sonntag fuhren wir alle gemeinsam zur Lagune.","Wann war die Gruppe zusammen?","Sonntag","Samstag","An beiden Tagen"],"task":"Erzähle einmal aus deiner Sicht und einmal für die ganze Gruppe. Verwende ir, hacer und tener in der Vergangenheit."},{"title":"Als ich klein war","theme":"Imperfecto für Gewohnheiten","rule":"Wie im frz. imparfait steht der Hintergrund im Vordergrund. Bei -ar nimm -aba, sonst -ía. Hablaba, comía, vivía. Ser wird era, ir wird iba und ver wird veía. Yo und die dritte Person sind gleich.","dialog":[["¿Dónde vivías de niña?","Wo hast du als Kind gewohnt?","Vivía en una ciudad pequeña.","Ich wohnte in einer kleinen Stadt."],["¿Cómo ibas a la escuela?","Wie kamst du zur Schule?","Iba en bici casi todos los días.","Ich fuhr fast jeden Tag mit dem Rad."],["¿Y qué hacías en verano?","Und was hast du im Sommer gemacht?","Jugaba con mis amigos.","Ich spielte mit meinen Freunden."]],"words":[["de niña","als Mädchen"],["la escuela","die Schule"],["el verano","der Sommer"],["jugar","spielen"],["antes","früher"],["casi","fast"]],"test":["Cuando era niña, ___ en bici. (ir, yo)","iba","voy","iré"],"ear":["Antes vivía al lado de la escuela y siempre iba a pie. Ahora vivo lejos.","Früher wohnte ich neben der Schule und ging immer zu Fuß. Jetzt wohne ich weit weg.","Wie kam die Person früher zur Schule?","Zu Fuß","Mit dem Rad","Mit dem Bus"],"task":"Beschreibe eine frühere Gewohnheit und vergleiche sie mit heute. Frag jemanden nach einer Kindheitserinnerung."},{"title":"Plötzlich war alles anders","theme":"Zwei Vergangenheiten","rule":"Imperfecto setzt die Szene, Indefinido erzählt das Ereignis. Caminaba cuando empezó a llover. Frag dich wie im Französischen, ob du den Hintergrund beschreibst oder die Geschichte voranbringst.","dialog":[["¿Qué pasó en el camino?","Was ist unterwegs passiert?","Caminábamos cuando empezó a llover.","Wir waren unterwegs, als es zu regnen anfing."],["¿Llevaban paraguas?","Hattet ihr Regenschirme dabei?","No, pero encontramos una cafetería.","Nein, aber wir fanden ein Café."],["¿Qué hicieron allí?","Was habt ihr dort gemacht?","Tomamos café mientras llovía.","Wir tranken Kaffee, während es regnete."]],"words":[["mientras","während"],["cuando","als / wenn"],["de repente","plötzlich"],["empezar","anfangen"],["encontrar","finden"],["el paraguas","der Regenschirm"]],"test":["Mientras dormía, ___ el teléfono. (sonar, einmal)","sonó","sonaba siempre","suena"],"ear":["Estaba leyendo en el bus cuando vi un volcán. Saqué el celular para tomar una foto.","Ich las gerade im Bus, als ich einen Vulkan sah. Ich holte das Handy für ein Foto heraus.","Was tat die Person vor dem Blick auf den Vulkan?","Lesen","Telefonieren","Schlafen"],"task":"Erfinde eine kleine Panne. Beschreibe zuerst das Wetter und deine Tätigkeit, dann zwei Ereignisse und das Ende."},{"title":"Warst du schon mal dort?","theme":"Erfahrungen mit haber","rule":"He, has, ha, hemos, han + Partizip. -ar wird -ado, -er und -ir werden -ido. Ver → visto, hacer → hecho. Anders als frz. je suis allée steht auch bei Bewegung haber. In Ecuador hörst du für Erfahrungen auch Indefinido.","dialog":[["¿Has estado en la Amazonía?","Warst du schon im Amazonasgebiet?","No, nunca he estado allí.","Nein, ich war noch nie dort."],["¿Has visto algún tucán?","Hast du schon einen Tukan gesehen?","Sí, he visto uno en Mindo.","Ja, ich habe in Mindo einen gesehen."],["¿Ya has hecho una excursión nocturna?","Hast du schon eine Nachtwanderung gemacht?","Todavía no, pero me encantaría.","Noch nicht, aber ich würde sehr gern."]],"words":[["ya","schon"],["todavía no","noch nicht"],["nunca","nie"],["alguna vez","jemals"],["la excursión","der Ausflug"],["ver","sehen"]],"test":["Nunca he ___ un tucán. (ver)","visto","vido","vi"],"ear":["Ya he probado el ceviche, pero todavía no he probado el locro de papa.","Ceviche habe ich schon probiert, aber die Kartoffelsuppe Locro de papa noch nicht.","Was hat die Person noch nicht probiert?","Locro","Ceviche","Beides zum ersten Mal"],"task":"Frag dreimal „Hast du schon mal …?“. Antworte einmal mit nie, einmal mit schon und einmal mit noch nicht."},{"title":"Ein Abend voller Geschichten","theme":"Vorvergangenheit","rule":"Había + Partizip beschreibt, was vor einem anderen vergangenen Ereignis bereits geschehen war. Wie frz. plus-que-parfait. Als wir ankamen ist die Zeitmarke, davor war etwas passiert.","dialog":[["¿Por qué llegaron tarde?","Warum seid ihr spät gekommen?","Cuando llegamos, el bus ya había salido.","Als wir ankamen, war der Bus schon abgefahren."],["¿Ya habían comprado los pasajes?","Hattet ihr die Fahrkarten schon gekauft?","Sí, los habíamos comprado el día anterior.","Ja, wir hatten sie am Vortag gekauft."],["¿Y cómo volvieron?","Und wie kamt ihr zurück?","Al final, un amigo nos llevó.","Am Ende nahm uns ein Freund mit."]],"words":[["llegar","ankommen"],["el día anterior","der Vortag"],["al final","am Ende"],["tarde","zu spät"],["llevar","mitnehmen"],["por suerte","zum Glück"]],"test":["El bus ya ___ salido. (Pluscuamperfecto)","había","habían","he"],"ear":["Cuando llegué, Ana ya había pedido la comida. Comimos juntas y luego fuimos al cine.","Als ich ankam, hatte Ana schon Essen bestellt. Wir aßen zusammen und gingen danach ins Kino.","Was geschah zuerst?","Ana bestellte","Ich kam an","Wir gingen ins Kino"],"task":"Erzähle zwei Minuten lang eine Reisegeschichte. Verwende Hintergrund, ein plötzliches Ereignis, einen Rückblick und eine Pointe."},{"title":"Mein Handy ist weg","theme":"Unbeabsichtigte Ereignisse","rule":"Se me perdió el celular heißt sinngemäß „mir ist das Handy abhandengekommen“. Me zeigt die betroffene Person, das verlorene Ding bestimmt das Verb. Se me perdieron las llaves.","dialog":[["¿En qué puedo ayudarle?","Womit kann ich Ihnen helfen?","Se me perdió el celular.","Ich habe mein Handy verloren."],["¿Cómo es?","Wie sieht es aus?","Es negro y tiene una funda azul.","Es ist schwarz und hat eine blaue Hülle."],["¿Dónde lo vio por última vez?","Wo haben Sie es zuletzt gesehen?","Creo que lo dejé en el taxi.","Ich glaube, ich habe es im Taxi liegen lassen."]],"words":[["perder","verlieren"],["dejar","liegen lassen"],["la funda","die Hülle"],["la última vez","das letzte Mal"],["azul","blau"],["buscar","suchen"]],"test":["Se me ___ las llaves.","perdieron","perdió","perdí"],"ear":["Encontramos una mochila verde debajo de la mesa. Dentro había un libro, pero ningún teléfono.","Wir fanden einen grünen Rucksack unter dem Tisch. Darin war ein Buch, aber kein Telefon.","Wo lag der Rucksack?","Unter dem Tisch","Im Taxi","Auf dem Tisch"],"task":"Melde einen verlorenen Gegenstand. Beschreibe Farbe, Größe, Inhalt und den Ort, an dem du ihn zuletzt gesehen hast."},{"title":"In der Apotheke","theme":"Schmerzen beschreiben","rule":"Wie bei gustar bestimmt der betroffene Körperteil die Verbform. Me duele la cabeza, me duelen los pies. Spanisch nimmt hier den Artikel statt eines Possessivworts. Für Dauer nutze desde oder desde hace.","dialog":[["¿Qué le pasa?","Was fehlt Ihnen?","Me duele la cabeza.","Ich habe Kopfschmerzen."],["¿Desde cuándo?","Seit wann?","Desde ayer por la tarde.","Seit gestern Nachmittag."],["¿Necesita que llame a alguien?","Soll ich jemanden anrufen?","Sí, ¿puede llamar a un médico?","Ja, können Sie einen Arzt rufen?"]],"words":[["la cabeza","der Kopf"],["el estómago","der Magen"],["el pie","der Fuß"],["la mano","die Hand"],["el médico","der Arzt"],["la alergia","die Allergie"]],"test":["Me ___ los pies.","duelen","duele","duelo"],"ear":["Me duele la mano desde esta mañana. Necesito hablar con una médica.","Seit heute Morgen tut mir die Hand weh. Ich muss mit einer Ärztin sprechen.","Seit wann bestehen die Beschwerden?","Heute Morgen","Gestern Abend","Vor einer Woche"],"task":"Beschreibe in einem Rollenspiel zwei Beschwerden und ihre Dauer. Bitte jemanden, dir eine Arztpraxis zu zeigen."},{"title":"An der Rezeption reklamieren","theme":"Konditional für Bitten","rule":"Infinitiv + ía, ías, ía, íamos, ían. Me gustaría bedeutet ich hätte gern. Poder hat den verkürzten Stamm podr-. ¿Podría …? funktioniert ähnlich wie frz. pourriez-vous.","dialog":[["¿Cómo le va con la habitación?","Wie kommen Sie mit dem Zimmer zurecht?","La ducha no funciona.","Die Dusche funktioniert nicht."],["¿Quiere que mandemos a alguien?","Sollen wir jemanden schicken?","Sí, ¿podrían venir ahora?","Ja, könnten Sie jetzt kommen?"],["¿Y si no se puede arreglar hoy?","Und wenn man es heute nicht reparieren kann?","Me gustaría cambiar de habitación.","Ich würde gern das Zimmer wechseln."]],"words":[["la ducha","die Dusche"],["el baño","das Badezimmer"],["arreglar","reparieren"],["el ruido","der Lärm"],["la toalla","das Handtuch"],["funcionar","funktionieren"]],"test":["¿___ ayudarme? (poder, usted, Konditional)","Podría","Puede","Podrías"],"ear":["Hoy no podemos arreglar la ducha. Si quiere, le ofrecemos otra habitación sin costo adicional.","Heute können wir die Dusche nicht reparieren. Auf Wunsch bieten wir Ihnen kostenlos ein anderes Zimmer an.","Was wird angeboten?","Ein kostenloser Zimmerwechsel","Ein Preisnachlass","Eine Reparatur heute"],"task":"Reklamiere ein Problem ruhig, bitte um eine konkrete Lösung und verhandle eine Alternative für den Fall, dass es nicht klappt."},{"title":"Ein Paket für Ana","theme":"Zwei Objektpronomen","rule":"Empfänger vor Gegenstand, anders als frz. je le lui donne. Le oder les wird vor lo, la, los, las zu se. Doy el paquete a Ana → Se lo doy. Zur Verdeutlichung ergänze a Ana.","dialog":[["¿Para quién es este paquete?","Für wen ist dieses Paket?","Es para Ana. ¿Se lo puede dar?","Es ist für Ana. Können Sie es ihr geben?"],["¿Le dejo también una nota?","Soll ich ihr auch eine Notiz hinterlassen?","Sí, se la dejo aquí.","Ja, ich lasse sie Ihnen hier."],["¿Quiere una copia?","Möchten Sie eine Kopie?","Sí, ¿me la puede enviar por correo?","Ja, können Sie sie mir per E-Mail schicken?"]],"words":[["el paquete","das Paket"],["la nota","die Notiz"],["la copia","die Kopie"],["enviar","schicken"],["el correo","die Post / E-Mail"],["dar","geben"]],"test":["Doy las llaves a Ana. Se ___ doy.","las","los","la"],"ear":["Te mando la foto ahora. A Pablo se la voy a mandar mañana porque hoy no tiene señal.","Dir schicke ich das Foto jetzt. Pablo schicke ich es morgen, weil er heute keinen Empfang hat.","Wann bekommt Pablo das Foto?","Morgen","Jetzt","Gestern"],"task":"Bitte darum, eine Nachricht und einen Schlüssel weiterzugeben. Ersetze anschließend die beiden Dinge durch Pronomen."},{"title":"Zeig mir, wie das geht","theme":"Imperativ","rule":"Bei tú meist dritte Person Singular, etwa mira. Negativ no mires. Höflich mire oder no mire. Pronomen hinten bei positiver Aufforderung, davor bei negativer. Dime und no me digas.","dialog":[["¿Te enseño a preparar el café?","Soll ich dir zeigen, wie man den Kaffee macht?","Sí, explícame el primer paso.","Ja, erklär mir den ersten Schritt."],["Pon el agua aquí.","Gib das Wasser hier hinein.","¿Cuánta agua pongo?","Wie viel Wasser gebe ich hinein?"],["Una taza. No pongas más.","Eine Tasse. Gib nicht mehr hinein.","Listo. Dime qué hago ahora.","Erledigt. Sag mir, was ich jetzt mache."]],"words":[["poner","stellen / geben"],["explicar","erklären"],["el paso","der Schritt"],["la taza","die Tasse"],["el agua","das Wasser"],["listo","fertig"]],"test":["No ___ más agua. (poner, tú)","pongas","pon","pones"],"ear":["Primero lava la fruta, después córtala y al final añade un poco de limón.","Wasche zuerst das Obst, schneide es dann und füge am Ende etwas Limette hinzu.","Was kommt zuletzt?","Limette dazugeben","Obst waschen","Obst schneiden"],"task":"Erkläre ein einfaches Rezept mit drei Aufforderungen und einem Hinweis, was man vermeiden soll."},{"title":"Was hat sie gesagt?","theme":"Indirekte Rede","rule":"Mit dijo que gibst du eine Aussage wieder, mit preguntó si eine Ja-Nein-Frage. Häufig wird Präsens zu Imperfecto. Für eine weiterhin gültige Aussage kann auch Präsens stehen. Fragewörter behalten ihren Akzent.","dialog":[["¿Qué dijo la guía?","Was hat die Reiseleiterin gesagt?","Dijo que la entrada estaba cerrada.","Sie sagte, der Eingang sei geschlossen."],["¿Preguntaste si había otra entrada?","Hast du gefragt, ob es einen anderen Eingang gibt?","Sí, me dijo que había una al norte.","Ja, sie sagte, es gebe einen im Norden."],["¿Y a qué hora abre?","Und um wie viel Uhr öffnet er?","No sé. Voy a preguntarle.","Ich weiß es nicht. Ich werde sie fragen."]],"words":[["decir","sagen"],["preguntar","fragen"],["contestar","antworten"],["la entrada","der Eingang"],["el norte","der Norden"],["la guía","die Reiseleiterin"]],"test":["Me preguntó ___ tenía tiempo. (ob)","si","sí","que"],"ear":["El conductor dijo que el bus salía a las dos. Luego llamó para decir que salía a las tres.","Der Fahrer sagte, der Bus fahre um zwei. Dann rief er an und sagte, er fahre um drei.","Welche Zeit gilt jetzt?","Drei Uhr","Zwei Uhr","Halb drei"],"task":"Hör die Nachricht erneut. Gib sie einer Freundin weiter, erinnere an die Änderung und kläre eine offene Frage."},{"title":"Ich hoffe, du kommst","theme":"Subjuntivo für Wünsche","rule":"Wie frz. je veux que tu viennes. Bei gleichem Subjekt quiero ir, bei Wechsel quiero que vengas. Von der yo-Form ohne -o geht es bei -ar auf -e und sonst auf -a. Vengo → venga, vengas. Tener → tenga.","dialog":[["¿Qué quieres hacer el sábado?","Was willst du am Samstag machen?","Quiero que vengas a cenar.","Ich möchte, dass du zum Abendessen kommst."],["¿Quieres que lleve algo?","Soll ich etwas mitbringen?","Sí, trae algo de tomar.","Ja, bring etwas zu trinken mit."],["¿Puedo invitar a mi hermana?","Kann ich meine Schwester einladen?","¡Claro! Espero que pueda venir.","Klar! Ich hoffe, sie kann kommen."]],"words":[["esperar","hoffen"],["invitar","einladen"],["cenar","zu Abend essen"],["traer","bringen"],["algo","etwas"],["la cena","das Abendessen"]],"test":["Quiero que tú ___ a cenar. (venir)","vengas","vienes","venir"],"ear":["Espero que no llueva el sábado. Quiero que todos podamos comer en el jardín.","Ich hoffe, dass es am Samstag nicht regnet. Ich möchte, dass wir alle im Garten essen können.","Was ist der Wunsch?","Draußen essen","Im Haus bleiben","Den Termin ändern"],"task":"Lade zwei Personen ein. Sag, was du selbst tun willst, was sie mitbringen sollen und was du dir erhoffst."},{"title":"Wenn du ankommst","theme":"Zeit und Zukunft","rule":"Cuando + Subjuntivo für etwas, das noch bevorsteht. Cuando llegues, avísame. Für Routinen cuando llegas. Futur mit Grundform + é, ás, á, emos, án. Im Gespräch funktioniert oft auch Präsens.","dialog":[["¿Cuándo me vas a llamar?","Wann wirst du mich anrufen?","Te llamaré cuando llegue.","Ich rufe dich an, wenn ich ankomme."],["¿Y si no hay señal?","Und wenn es keinen Empfang gibt?","Te escribo en cuanto tenga internet.","Ich schreibe dir, sobald ich Internet habe."],["¿Vas a volver pronto?","Kommst du bald zurück?","Sí, volveré la próxima semana.","Ja, ich werde nächste Woche zurückkommen."]],"words":[["pronto","bald"],["en cuanto","sobald"],["avisar","Bescheid geben"],["llamar","anrufen"],["la próxima semana","nächste Woche"],["el futuro","die Zukunft"]],"test":["Te llamaré cuando ___. (llegar, yo)","llegue","llego","llegaré"],"ear":["Cuando llegues a la terminal, mándame un mensaje. Iré a buscarte en diez minutos.","Schick mir eine Nachricht, wenn du am Terminal ankommst. Ich hole dich in zehn Minuten ab.","Was sollst du zuerst tun?","Schreiben","Ein Taxi nehmen","Anrufen"],"task":"Vereinbare eine Abholung. Was machst du nach der Ankunft? Was passiert, falls die andere Person zu spät kommt?"},{"title":"Eine andere Meinung","theme":"Zustimmen und zweifeln","rule":"Creo que + Indikativ zeigt deine Einschätzung. No creo que und dudo que leiten meist Subjuntivo ein. Es → sea, hay → haya. Nutze entiendo, pero … für einen freundlichen Einwand.","dialog":[["¿Crees que vale la pena ir hoy?","Glaubst du, dass es sich heute lohnt?","Creo que mañana es mejor.","Ich glaube, morgen ist besser."],["¿Por qué? Hoy hay menos gente.","Warum? Heute sind weniger Leute da.","Puede ser, pero no creo que haya tiempo.","Mag sein, aber ich glaube nicht, dass die Zeit reicht."],["Entonces, ¿lo dejamos para mañana?","Also verschieben wir es auf morgen?","Sí, me parece bien.","Ja, das finde ich gut."]],"words":[["creer","glauben"],["opinar","meinen"],["estar de acuerdo","einverstanden sein"],["valer la pena","sich lohnen"],["la gente","die Leute"],["quizás","vielleicht"]],"test":["No creo que ___ tiempo. (haber)","haya","hay","haber"],"ear":["Entiendo tu punto, pero prefiero viajar de día porque quiero ver el paisaje.","Ich verstehe deinen Standpunkt, aber ich reise lieber tagsüber, weil ich die Landschaft sehen will.","Warum tagsüber reisen?","Wegen der Aussicht","Wegen des Preises","Wegen der Dauer"],"task":"Vergleiche Bus und Mietwagen. Verteidige erst die eine, dann die andere Option. Formuliere einen höflichen Einwand."},{"title":"Wenn ich mehr Zeit hätte","theme":"Hypothesen","rule":"Si tuviera tiempo, viajaría más. Nach si steht im hypothetischen Satz der Imperfecto de subjuntivo, im Ergebnis das Konditional. Nimm die ellos-Form im Indefinido und ersetze -ron durch -ra. Tuvieron → tuviera.","dialog":[["¿Qué harías si tuvieras otra semana?","Was würdest du mit einer weiteren Woche machen?","Si tuviera más tiempo, iría a la costa.","Hätte ich mehr Zeit, würde ich an die Küste fahren."],["¿Y si pudieras vivir aquí?","Und wenn du hier leben könntest?","Viviría en una ciudad pequeña.","Ich würde in einer kleinen Stadt leben."],["¿Por qué allí?","Warum dort?","Porque me gustaría estar cerca del mar.","Weil ich gern am Meer wäre."]],"words":[["la costa","die Küste"],["el mar","das Meer"],["el sueño","der Traum"],["elegir","wählen"],["quedarse","bleiben"],["viajar","reisen"]],"test":["Si ___ más tiempo, viajaría. (tener, yo)","tuviera","tendría","tendré"],"ear":["Si pudiera elegir, pasaría un mes en Cuenca. Me encanta caminar por sus calles.","Wenn ich wählen könnte, würde ich einen Monat in Cuenca verbringen. Ich liebe Spaziergänge durch die Straßen.","Wie lange würde die Person bleiben?","Einen Monat","Eine Woche","Ein Jahr"],"task":"Erkläre deine ideale Reise mit zwei hypothetischen Bedingungen. Stell die Frage zurück und reagiere spontan."},{"title":"Das Wort fehlt mir","theme":"Umschreiben mit Relativsätzen","rule":"Mit que verbindest du ein bekanntes Nomen mit einer Beschreibung. Für einen unbekannten gesuchten Gegenstand steht oft Subjuntivo. Busco algo que sirva para … Mit donde beschreibst du Orte. Lerne es una cosa que … als Rettung.","dialog":[["¿Qué estás buscando?","Was suchst du gerade?","No sé cómo se dice en español.","Ich weiß nicht, wie das auf Spanisch heißt."],["¿Para qué sirve?","Wozu dient es?","Es una cosa que sirve para cargar el celular.","Es ist etwas, womit man das Handy auflädt."],["¿Un cargador?","Ein Ladegerät?","¡Eso! ¿Sabes dónde puedo comprar uno?","Genau! Weißt du, wo ich eines kaufen kann?"]],"words":[["la cosa","die Sache"],["servir para","dienen zu"],["cargar","aufladen"],["el cargador","das Ladegerät"],["parecerse a","ähneln"],["la palabra","das Wort"]],"test":["Es una cosa ___ sirve para escribir.","que","donde","quién"],"ear":["Es un lugar donde la gente compra fruta y verduras. Hay muchos puestos y se puede preguntar el precio.","Es ist ein Ort, an dem man Obst und Gemüse kauft. Es gibt viele Stände und man kann nach Preisen fragen.","Welcher Ort ist gemeint?","Markt","Apotheke","Bushaltestelle"],"task":"Umschreibe Regenschirm, Schlüssel und Apotheke, ohne die Wörter selbst zu sagen. Lass dir anschließend den spanischen Namen bestätigen."},{"title":"Hasta pronto, Ecuador","theme":"Freies Abschlussgespräch","rule":"Verbinde Zeiten nach Funktion. Antes für den Hintergrund, un día fürs Ereignis, ahora für heute und la próxima vez für später. Zum Abschluss passt gracias por + Infinitiv. Plane nur Stichwörter und lass Gesprächspausen zu.","dialog":[["¿Qué fue lo que más te gustó del viaje?","Was hat dir an der Reise am besten gefallen?","Lo mejor fue conocer a tu familia.","Am schönsten war es, deine Familie kennenzulernen."],["¿Hubo algún momento difícil?","Gab es einen schwierigen Moment?","Al principio me costaba hablar, pero seguí practicando.","Am Anfang fiel mir das Sprechen schwer, aber ich übte weiter."],["¿Cuándo vuelves?","Wann kommst du wieder?","Ojalá pueda volver pronto. Gracias por recibirme.","Hoffentlich komme ich bald wieder. Danke für die Gastfreundschaft."]],"words":[["lo mejor","das Beste"],["al principio","am Anfang"],["seguir","weitermachen"],["ojalá","hoffentlich"],["recibir","empfangen"],["hasta pronto","bis bald"]],"test":["Gracias por ___ en tu casa. (recibir + me)","recibirme","me recibir","recibí"],"ear":["Me encantó tenerte aquí. Cuando vuelvas, avísame con tiempo para que podamos viajar juntas.","Es war schön, dich hier zu haben. Gib mir vor deiner Rückkehr rechtzeitig Bescheid, damit wir zusammen reisen können.","Warum sollst du früh Bescheid geben?","Um zusammen zu verreisen","Um ein Paket zu holen","Um einen Kurs zu buchen"],"task":"Sprich fünf Minuten frei. Stell dich vor, erzähle eine Panne, vergleiche zwei Orte und mache einen Zukunftsplan. Beantworte drei spontane Rückfragen."}],"words":[["Zahlen bis 1.000",[["once","elf"],["doce","zwölf"],["trece","dreizehn"],["catorce","vierzehn"],["quince","fünfzehn"],["dieciséis","sechzehn"],["diecisiete","siebzehn"],["dieciocho","achtzehn"],["diecinueve","neunzehn"],["veinte","zwanzig"],["veintiuno","einundzwanzig"],["veintidós","zweiundzwanzig"],["veintitrés","dreiundzwanzig"],["veinticuatro","vierundzwanzig"],["veinticinco","fünfundzwanzig"],["veintiséis","sechsundzwanzig"],["veintisiete","siebenundzwanzig"],["veintiocho","achtundzwanzig"],["veintinueve","neunundzwanzig"],["treinta","dreißig"],["treinta y uno","einunddreißig"],["cuarenta","vierzig"],["cincuenta","fünfzig"],["sesenta","sechzig"],["setenta","siebzig"],["ochenta","achtzig"],["noventa","neunzig"],["cien","hundert"],["ciento uno","hunderteins"],["doscientos","zweihundert"],["quinientos","fünfhundert"],["mil","tausend"]]],["Kalender",[["lunes","Montag"],["martes","Dienstag"],["miércoles","Mittwoch"],["jueves","Donnerstag"],["viernes","Freitag"],["sábado","Samstag"],["domingo","Sonntag"],["enero","Januar"],["febrero","Februar"],["marzo","März"],["abril","April"],["mayo","Mai"],["junio","Juni"],["julio","Juli"],["agosto","August"],["septiembre","September"],["octubre","Oktober"],["noviembre","November"],["diciembre","Dezember"],["hoy","heute"],["anteayer","vorgestern"],["pasado mañana","übermorgen"],["el fin de semana","das Wochenende"],["el mes","der Monat"],["el año","das Jahr"],["la fecha","das Datum"],["el mediodía","der Mittag"],["la medianoche","Mitternacht"]]],["Kleine Wörter",[["y","und"],["o","oder"],["pero","aber"],["aunque","obwohl / auch wenn"],["por eso","deswegen"],["así que","also / deshalb"],["además","außerdem"],["tampoco","auch nicht"],["también","auch"],["sin embargo","allerdings"],["si","falls"],["que","dass"],["cada","jede / jeder"],["todo","alles"],["nada","nichts"],["nadie","niemand"],["alguien","jemand"],["ninguna","keine"],["otro","ein anderer"],["muy","sehr"],["mucho","viel"],["poco","wenig"],["demasiado","zu viel"],["bastante","ziemlich / genug"],["tan","so"],["solo","nur"],["juntos","gemeinsam"],["tal vez","vielleicht"],["por ejemplo","zum Beispiel"]]],["Im Gespräch",[["buenos días","guten Morgen"],["buenas tardes","guten Tag (nachmittags)"],["buenas noches","guten Abend / gute Nacht"],["¿qué tal?","wie geht’s"],["¿cómo le va?","wie geht es Ihnen"],["bien, gracias","gut, danke"],["¿y usted?","und Sie"],["de nada","gern geschehen"],["con mucho gusto","sehr gerne"],["con permiso","gestatten Sie"],["disculpe","entschuldigen Sie"],["lo siento","das tut mir leid"],["no se preocupe","machen Sie sich keine Sorgen"],["no pasa nada","kein Problem"],["por supuesto","selbstverständlich"],["claro que sí","na klar"],["ya veo","ich verstehe"],["¡qué pena!","wie schade"],["¡qué lindo!","wie schön"],["¡qué rico!","wie lecker"],["¡qué chévere!","wie cool"],["nos vemos","wir sehen uns"],["hasta luego","bis später"],["cuídate","pass auf dich auf"],["que le vaya bien","alles Gute"]]],["Wenn es stockt",[["a ver","mal sehen"],["bueno","also"],["pues","nun ja"],["o sea","das heißt"],["es decir","anders gesagt"],["déjame pensar","lass mich nachdenken"],["un momento","Einen Moment"],["no estoy segura","ich bin nicht sicher"],["no me acuerdo","ich erinnere mich nicht"],["¿cómo se dice …?","wie sagt man …"],["¿qué significa …?","was bedeutet …"],["¿me puede mostrar?","können Sie es mir zeigen"],["¿puede escribirlo?","können Sie es aufschreiben"],["¿entendí bien?","habe ich richtig verstanden"],["¿me explico?","verstehst du, was ich meine"],["¿te refieres a …?","meinst du …"],["¿cómo se escribe?","wie schreibt man das"],["¿me da un ejemplo?","geben Sie mir ein Beispiel"],["¿y luego qué pasó?","und was passierte dann"]]],["Am Tisch",[["el queso","der Käse"],["la sopa","die Suppe"],["la ensalada","der Salat"],["el pescado","der Fisch"],["los mariscos","die Meeresfrüchte"],["el camarón","die Garnele"],["el cerdo","das Schwein"],["la carne de res","das Rindfleisch"],["el maní","die Erdnuss"],["la cebolla","die Zwiebel"],["el tomate","die Tomate"],["el ajo","der Knoblauch"],["el plátano verde","die grüne Kochbanane"],["el aguacate","die Avocado"],["la piña","die Ananas"],["el limón","die Limette / Zitrone"],["la sal","das Salz"],["el azúcar","der Zucker"],["el agua sin gas","stilles Wasser"],["la bebida","das Getränk"],["el postre","der Nachtisch"],["el plato","der Teller / das Gericht"],["el vaso","das Glas"],["la cuchara","der Löffel"],["el tenedor","die Gabel"],["la servilleta","die Serviette"],["para llevar","zum Mitnehmen"],["tengo hambre","ich habe Hunger"],["tengo sed","ich habe Durst"]]],["Stadt und Land",[["el aeropuerto","der Flughafen"],["el vuelo","der Flug"],["la maleta","der Koffer"],["el asiento","der Sitzplatz"],["la terminal","der Busbahnhof"],["la salida","der Ausgang / die Abfahrt"],["la estación","der Bahnhof"],["el carro","das Auto"],["la camioneta","der Pick-up"],["el mapa","die Karte"],["la dirección","die Adresse / Richtung"],["el barrio","das Viertel"],["el edificio","das Gebäude"],["la tienda","der Laden"],["el cajero automático","der Geldautomat"],["el hospital","das Krankenhaus"],["el sur","der Süden"],["el este","der Osten"],["el oeste","der Westen"],["la playa","der Strand"],["la selva","der Regenwald"],["el bosque","der Wald"],["el volcán","der Vulkan"],["el lago","der See"],["la cascada","der Wasserfall"],["la altura","die Höhe"],["la vista","die Aussicht"],["el paisaje","die Landschaft"],["la isla","die Insel"],["el campo","das Land / die ländliche Gegend"]]],["Unterkunft und Gepäck",[["la cama","das Bett"],["la sábana","das Bettlaken"],["la almohada","das Kissen"],["la cobija","die Decke"],["el piso","das Stockwerk / der Boden"],["la ventana","das Fenster"],["la puerta","die Tür"],["la cocina","die Küche"],["la mesa","der Tisch"],["la silla","der Stuhl"],["la contraseña","das Passwort"],["el enchufe","die Steckdose"],["el jabón","die Seife"],["el papel higiénico","das Toilettenpapier"],["la ropa","die Kleidung"],["la camiseta","das T-Shirt"],["los zapatos","die Schuhe"],["las medias","die Socken"],["el pantalón","die Hose"],["el sombrero","der Hut"],["las gafas","die Brille"],["el impermeable","der Regenmantel"],["el candado","das Schloss"],["la billetera","die Geldbörse"],["el dinero","das Geld"],["el billete","der Geldschein"],["la moneda","die Münze"]]],["Menschen und Gefühle",[["la madre","die Mutter"],["el padre","der Vater"],["la abuela","die Großmutter"],["el abuelo","der Großvater"],["el hijo","der Sohn"],["la hija","die Tochter"],["la prima","die Cousine"],["el tío","der Onkel"],["la niña","das Mädchen"],["el niño","der Junge"],["el amigo","der Freund"],["la amiga","die Freundin"],["el vecino","der Nachbar"],["la familia","die Familie"],["la persona","die Person"],["amable","freundlich"],["tranquilo","ruhig"],["nervioso","nervös"],["triste","traurig"],["contento","zufrieden"],["preocupado","besorgt"],["ocupado","beschäftigt"],["tengo miedo","ich habe Angst"],["tengo sueño","ich bin schläfrig"],["me da vergüenza","es ist mir peinlich"],["te extraño","du fehlst mir"]]],["Gegensätze",[["rápido","schnell"],["lento","langsam"],["barato","preiswert"],["caro","teuer"],["frío","kalt"],["caliente","heiß"],["limpio","sauber"],["sucio","schmutzig"],["fácil","einfach"],["difícil","schwierig"],["seguro","sicher"],["peligroso","gefährlich"],["nuevo","neu"],["viejo","alt"],["largo","lang"],["corto","kurz"],["alto","hoch / groß"],["bajo","niedrig"],["bueno","gut"],["malo","schlecht"],["lleno","voll"],["vacío","leer"],["mejor","besser"],["peor","schlechter"],["igual","gleich"],["diferente","anders"],["blanco","weiß"],["amarillo","gelb"],["marrón","braun"],["gris","grau"]]],["Orientierung und Hilfe",[["aquí","hier"],["ahí","da"],["allí","dort"],["delante de","vor"],["detrás de","hinter"],["debajo de","unter"],["encima de","auf / über"],["entre","zwischen"],["dentro de","in / innerhalb von"],["fuera de","außerhalb von"],["al lado de","neben"],["enfrente de","gegenüber"],["al fondo","ganz hinten"],["todo recto","immer geradeaus"],["estoy perdida","ich habe mich verlaufen"],["necesito ayuda","ich brauche Hilfe"],["llame a una ambulancia","rufen Sie einen Krankenwagen"],["me siento mal","mir geht es schlecht"],["tengo alergia a …","ich bin allergisch gegen …"],["¿dónde está el baño?","wo ist die Toilette"],["es urgente","es ist dringend"],["¿puedo usar su teléfono?","kann ich Ihr Telefon benutzen"]]],["Verben für jeden Tag",[["ser","sein (Identität)"],["estar","sein (Zustand)"],["saber","wissen / können"],["conocer","kennen / kennenlernen"],["necesitar","brauchen"],["entender","verstehen"],["comprender","begreifen"],["pensar","denken"],["recordar","sich erinnern"],["olvidar","vergessen"],["pedir","bitten / bestellen"],["pasar","vorbeigehen / geschehen"],["tomar","nehmen / trinken"],["entrar","hereinkommen"],["quedar","sich verabreden / übrig bleiben"],["vivir","leben"],["trabajar","arbeiten"],["ayudar","helfen"],["dormir","schlafen"],["leer","lesen"],["abrir","öffnen"],["cerrar","schließen"],["usar","benutzen"],["sentir","fühlen"],["mirar","anschauen"],["oír","hören"],["contar","erzählen / zählen"],["terminar","beenden"],["gustar","gefallen"],["beber","trinken"],["desayunar","frühstücken"],["almorzar","zu Mittag essen"],["preparar","vorbereiten"],["recoger","abholen"],["mandar","schicken"],["mostrar","zeigen"],["repetir","wiederholen"]]]],"extra":[["Quito · Im Taxi","Taxifahrer","Ir und a","Mit „voy a“ sagst du, wohin du fährst. Vor el wird a zu al. Voy al centro. Voy a la terminal.","el centro histórico=die Altstadt;la carrera=die Taxifahrt;el taxímetro=das Taxameter;el efectivo=das Bargeld","Voy ___ centro.=al","Buenas tardes, ¿a dónde le llevo?=Guten Tag, wohin darf ich Sie fahren?=Sag, dass du in die Altstadt möchtest.=Al centro histórico, por favor.","¿A qué parte del centro?=Wohin genau im Zentrum?=Bitte darum, an der Plaza Grande auszusteigen.=¿Me puede dejar en la Plaza Grande?","Claro. Hay bastante tráfico. ¿Tiene prisa?=Klar. Es ist viel Verkehr. Haben Sie es eilig?=Du hast Zeit. Frag nach dem ungefähren Preis.=No tengo prisa. ¿Cuánto cuesta más o menos?","Unos treinta dólares. Le aviso cuando lleguemos.=Etwa dreißig Dollar. Ich sage Ihnen Bescheid, wenn wir da sind."],["Quito · Im Café","Kellnerin","Höflich bestellen","„Me da …, por favor“ ist eine übliche Bitte. Mit „me trae“ bittest du jemanden, etwas an den Tisch zu bringen.","el desayuno=das Frühstück;el jugo=der Saft;el panecillo=das Brötchen;la cuenta=die Rechnung","¿Me ___ un café, por favor? (dar, usted)=da","Buenos días, ¿qué le sirvo?=Guten Morgen, was darf es sein?=Bestell ein Frühstück mit Kaffee.=¿Me da un desayuno con café, por favor?","¿Cómo quiere los huevos, fritos o revueltos?=Wie möchten Sie die Eier, als Spiegelei oder Rührei?=Nimm Rührei und frag nach Saft.=Revueltos, por favor. ¿Hay jugo?","Sí, de mora o de tomate de árbol.=Ja, Brombeere oder Baumtomate.=Nimm den Brombeersaft ohne Zucker.=De mora, sin azúcar, por favor.","Enseguida le traigo todo.=Ich bringe Ihnen gleich alles."],["Otavalo · Am Markt","Verkäuferin","Einzahl und Mehrzahl","Eine Sache kostet „cuesta“, mehrere kosten „cuestan“. Bei „a cómo está el kilo“ bezieht sich das Verb auf das Kilo.","la libra=das Pfund;la fruta=das Obst;el vuelto=das Wechselgeld;la funda=die Tüte","¿Cuánto ___ estas frutas?=cuestan","¡Buenos días! ¿Qué busca?=Guten Morgen! Was suchen Sie?=Frag nach dem Preis für ein Pfund Brombeeren.=¿A cómo está la libra de mora?","A un dólar. ¿Cuánto le pongo?=Ein Dollar. Wie viel darf es sein?=Bitte um ein halbes Pfund.=Media libra, por favor.","¿Le doy una funda?=Soll ich Ihnen eine Tüte geben?=Bedanke dich und sag, dass du eine dabei hast.=No, gracias. Ya tengo una.","Listo, son cincuenta centavos.=Alles klar, das macht fünfzig Cent."],["Quito · Am Busbahnhof","Am Schalter","Abfahrtszeiten","Für ein Uhr sagst du „a la una“, für alle anderen vollen Stunden „a las“. „Sale“ kommt von salir, abfahren.","el pasaje=die Fahrkarte;la parada=die Haltestelle;el andén=der Bussteig;la mochila=der Rucksack","Sale a ___ dos.=las","¿Para dónde viaja?=Wohin reisen Sie?=Frag nach dem nächsten Bus nach Latacunga.=¿A qué hora sale el próximo bus a Latacunga?","A la una y media. ¿Cuántos pasajes necesita?=Um halb zwei. Wie viele Fahrkarten brauchen Sie?=Kauf zwei Fahrkarten und frag nach dem Bussteig.=Dos, por favor. ¿De qué andén sale?","Del cinco. ¿Lleva equipaje grande?=Von Nummer fünf. Haben Sie großes Gepäck dabei?=Du hast nur einen kleinen Rucksack.=Solo llevo una mochila pequeña.","Entonces puede llevarla con usted.=Dann können Sie ihn mitnehmen."],["Cotopaxi · Bei Freunden","Gastgeberin","Ser und estar","Mit ser beschreibst du deine Herkunft, mit estar deinen aktuellen Aufenthaltsort. Soy de Austria. Estoy en Ecuador.","la casa=das Haus;el viaje=die Reise;la familia=die Familie;el gusto=die Freude","Yo ___ de Austria.=soy","¡Qué gusto conocerte! ¿De dónde eres?=Schön, dich kennenzulernen! Woher kommst du?=Sag, dass du aus Österreich kommst und in Wien wohnst.=Soy de Austria y vivo en Viena.","¿Y cuánto tiempo te quedas en Ecuador?=Und wie lange bleibst du in Ecuador?=Du bleibst drei Wochen. Bedanke dich für die Einladung.=Me quedo tres semanas. ¡Gracias por invitarme!","¿Quieres un cafecito o prefieres descansar?=Magst du einen Kaffee oder möchtest du lieber ausruhen?=Nimm einen Kaffee und frag, ob du helfen kannst.=Un cafecito, gracias. ¿Te ayudo en algo?","¡Claro! ¿Me pasas esas tazas?=Gerne! Reichst du mir die Tassen?"],["Cotopaxi · Wandern","Guide","Pläne mit ir a","„Vamos a“ plus Grundform beschreibt einen Plan. Vamos a caminar heißt „Wir werden wandern“. Für dich allein sagst du „voy a“.","el sendero=der Wanderweg;la laguna=der Bergsee;la lluvia=der Regen;el descanso=die Pause","Nosotros ___ a caminar.=vamos","¿Qué les gustaría hacer mañana?=Was würdet ihr morgen gerne machen?=Ihr möchtet zur Lagune wandern.=Nos gustaría caminar hasta la laguna.","¿Prefieren salir temprano o después del desayuno?=Geht ihr lieber früh oder nach dem Frühstück los?=Nach dem Frühstück. Frag nach der Dauer.=Después del desayuno. ¿Cuánto dura la caminata?","Unas dos horas. ¿A qué ritmo suelen caminar?=Etwa zwei Stunden. In welchem Tempo geht ihr normalerweise?=Ihr geht langsam und macht gern Pausen.=Caminamos despacio y nos gusta hacer pausas.","Perfecto, vamos a ir con calma.=Perfekt, wir lassen es ruhig angehen."],["Baños · Fahrradverleih","Verleiher","Können und dürfen","Poder plus Grundform drückt eine Möglichkeit aus. ¿Puedo probarla? bedeutet „Darf ich es ausprobieren?“. La steht hier für la bicicleta.","la bicicleta=das Fahrrad;el casco=der Helm;la talla=die Größe;los frenos=die Bremsen","¿___ probarla? (poder, yo)=puedo","¿Para cuánto tiempo quiere alquilar la bici?=Für wie lange wollen Sie das Rad mieten?=Für einen Tag. Frag nach einem Mountainbike.=Por un día. ¿Tiene una bicicleta de montaña?","Sí, ¿qué talla usa?=Ja, welche Größe haben Sie?=Meistens M. Frag, ob du sie ausprobieren darfst.=Normalmente uso la M. ¿Puedo probarla?","Claro. El casco está incluido.=Klar. Der Helm ist inklusive.=Frag, bis wann du das Rad zurückbringen musst.=¿Hasta qué hora tengo que devolver la bici?","Hasta las cinco de la tarde.=Bis fünf Uhr nachmittags."],["Tena · In der Lodge","Rezeptionistin","Hay und está","„Hay“ fragt, ob etwas vorhanden ist. „Dónde está“ fragt nach dem Ort einer konkreten Sache. ¿Hay una tienda? ¿Dónde está la tienda?","la reserva=die Reservierung;la habitación=das Zimmer;la llave=der Schlüssel;el agua potable=das Trinkwasser","¿Dónde ___ la habitación?=está","Buenas tardes, ¿tiene una reserva?=Guten Tag, haben Sie reserviert?=Du hast für zwei Nächte reserviert.=Sí, tengo una reserva para dos noches.","¿A nombre de quién?=Auf welchen Namen?=Nenne deinen Vornamen und frag nach Trinkwasser.=A nombre de Ana. ¿Hay agua potable?","Sí, junto a la recepción. ¿Algo más?=Ja, neben der Rezeption. Sonst noch etwas?=Bitte darum, das langsamer zu wiederholen.=¿Puede repetirlo más despacio, por favor?","Claro. El agua está aquí, al lado de la recepción.=Natürlich. Das Wasser ist hier, neben der Rezeption."]],"field":[["Sin inglés","Preséntate. ¿Qué te trae a Ecuador?","Stell dich vor und erkläre, was dich nach Ecuador führt.","¿Y por qué elegiste este país?","Warum gerade dieses Land?"],["La maleta","¿De qué color es su maleta y qué lleva dentro?","Ein Koffer fehlt. Beschreibe Farbe und Inhalt.","Hay dos maletas parecidas. ¿Cómo reconozco la suya?","Woran erkennt man deinen Koffer?"],["Una noche más","Lo siento, no hay habitaciones libres.","Du brauchst noch eine Nacht. Handle eine Alternative aus.","¿Le sirve una habitación en otro edificio?","Wäre ein anderes Gebäude in Ordnung?"],["Cambio de andén","El bus sale de otra terminal. ¿Necesita indicaciones?","Frag nach dem Weg zum neuen Busbahnhof.","Solo quedan veinte minutos. ¿Qué quiere hacer?","Nur noch zwanzig Minuten. Wie entscheidest du dich?"],["El menú","Se acabó el plato del día. ¿Qué le traigo?","Das Tagesgericht ist aus. Frag nach Zutaten und Preis einer Alternative.","¿Lo quiere para llevar o para comer aquí?","Zum Mitnehmen oder hier essen?"],["Un favor","¿Me ayudas a preparar la cena?","Bitte beim Kochen um Anweisungen und wiederhole sie.","No tenemos tomates. ¿Qué podemos usar en su lugar?","Was nehmt ihr statt Tomaten?"],["Un día entero","Cuéntame cómo fue tu primer día aquí.","Berichte vom Anreisetag mit mindestens fünf Ereignissen.","¿Y qué fue lo más difícil?","Was war am schwierigsten?"],["La feria","¿Le doy tres por cinco dólares?","Verhandle Anzahl und Preis, rechne den Gesamtbetrag nach.","Solo aceptamos efectivo. ¿Tiene sencillo?","Hast du Kleingeld?"],["Una sorpresa","¿Cómo celebran los cumpleaños en tu familia?","Beschreibe eine Familienfeier und stelle eine Gegenfrage.","¿Qué te gustaría hacer en tu próximo cumpleaños?","Was würdest du beim nächsten Geburtstag gern tun?"],["Entre montañas","¿Qué hacemos si empieza a llover?","Plane eine Wanderung mit zwei Wettervarianten.","El sendero está cerrado. ¿Qué propones?","Der Weg ist gesperrt. Was schlägst du vor?"],["En dos ruedas","¿Qué tipo de ruta prefieres y por qué?","Vergleiche eine lange und eine kurze Radtour.","Tu amiga está cansada. ¿Cómo cambias el plan?","Eine Freundin ist müde. Ändere den Plan."],["Una llamada","Se corta la llamada. ¿Puedes repetir la dirección?","Diktiere Adresse und Treffzeit in kurzen Gruppen.","Entendí quince, ¿es correcto?","Stimmt die Zahl fünfzehn?"],["La invitación","¿Vienes a almorzar el domingo?","Lehne höflich ab und biete einen anderen Termin an.","¿A quién más invitamos?","Wen laden wir noch ein?"],["Dos ciudades","¿En qué se parecen Quito y Viena?","Vergleiche zwei Städte anhand von drei Merkmalen.","¿Dónde preferirías vivir un año?","Wo würdest du lieber ein Jahr leben?"],["De pequeña","¿Qué hacías de niña durante las vacaciones?","Erzähle von einem typischen Ferientag früher.","¿Recuerdas algo que pasó una sola vez?","Erinnerst du dich an ein einmaliges Ereignis?"],["La receta","¿Me enseñas a cocinar algo de tu país?","Erkläre ein Gericht mit Mengen und Reihenfolge.","No tengo horno. ¿Hay otra forma de hacerlo?","Wie geht es ohne Backofen?"],["En el trabajo","Explícame tu trabajo sin usar palabras técnicas.","Erkläre deinen Beruf an einem konkreten Beispiel.","¿Qué te gustaría cambiar de tu trabajo?","Was würdest du gern ändern?"],["Un malentendido","Pensé que nos veíamos mañana, ¿no era así?","Kläre, wie ein Missverständnis über den Termin entstand.","¿Cómo lo resolvemos ahora?","Was ist jetzt die Lösung?"],["La noticia","¿Qué te contó la guía sobre la excursión?","Gib in indirekter Rede Auskunft über eine Änderung.","¿Le preguntaste si nos devuelven el dinero?","Hast du nach der Erstattung gefragt?"],["La palabra perdida","Describe algo que usas todos los días sin decir su nombre.","Umschreibe einen Gegenstand. Nenne Form, Material und Zweck.","¿Qué harías si lo perdieras?","Was würdest du bei Verlust tun?"],["Un recuerdo","¿Qué lugar de este viaje recomendarías?","Empfiehl einen Ort mit Begründung und einem Nachteil.","¿Y si solo tuviera medio día?","Was, wenn ich nur einen halben Tag hätte?"],["Una conversación difícil","Hay un problema con su reserva. ¿Cuándo la hizo?","Reklamiere sachlich und schlage zwei Lösungen vor.","Solo puedo ofrecerle un descuento. ¿Le parece bien?","Reicht dir ein Preisnachlass?"],["Historias de viaje","Cuéntame algo que no salió como esperabas.","Erzähle eine Panne mit Rückblick und überraschendem Ende.","¿Qué harías de otra manera ahora?","Was würdest du heute anders machen?"],["Tus idiomas","¿Qué te resulta más fácil en español y qué te cuesta?","Vergleiche zwei deiner Sprachen mit Spanisch.","¿Qué consejo me darías para aprender alemán?","Welchen Tipp gibst du mir fürs Deutschlernen?"],["El debate","¿Es mejor planificar todo o improvisar un viaje?","Vertritt zwei Minuten lang eine Meinung mit Beispielen.","No estoy de acuerdo. ¿Puedes defender la otra posición?","Kannst du auch die andere Position vertreten?"],["La despedida","¿Qué te llevas de nuestra amistad?","Bedanke dich und schlage ein Wiedersehen vor.","Si voy a Viena, ¿qué vamos a hacer juntos?","Was machen wir bei meinem Wienbesuch?"],["Sin guion","Cuéntame quién eras antes del viaje y qué ha cambiado.","Erzähle frei über dich, die Reise und was sich verändert hat.","¿Qué sueño te queda por cumplir y cómo lo vas a hacer realidad?","Welchen Traum möchtest du dir noch erfüllen und wie?"]],"ref":["Spickzettel · Unterwegs in Ecuador\n**Wenn du etwas nicht verstehst**\n¿Me lo puede repetir más despacio? – Können Sie das langsamer wiederholen?\n¿Qué quiere decir …? – Was bedeutet …?\n¿Me lo puede escribir? – Können Sie es mir aufschreiben?\n**Unterwegs**\n¿Este bus pasa por …? – Fährt der Bus über …?\n¿Me avisa cuando lleguemos? – Sagen Sie mir Bescheid, wenn wir da sind?\n¿Dónde me bajo? – Wo steige ich aus?\n**Einkaufen und Essen**\n¿Cuánto es en total? – Wie viel macht das zusammen?\n¿Tiene cambio para veinte? – Können Sie auf zwanzig herausgeben?\nPara llevar, por favor. – Zum Mitnehmen, bitte.\n**Lokal hören**\n¡Qué chévere! – Wie cool! • Ahorita – je nach Kontext gleich oder jetzt. Frag nach mit ¿Ahora mismo? – Sofort?\nLa funda – Tüte • el celular – Handy • el bus – Bus","Spickzettel · Satzbau\n**Aussage** (Person) + Verb + Ergänzung. Busco una habitación. – Ich suche ein Zimmer.\n**Frage** ¿Tiene …? ¿Hay …? ¿Dónde está …? ¿Cuánto cuesta …? ¿A qué hora sale …?\n**Bitte** ¿Me puede + Infinitiv? → ¿Me puede ayudar? – Können Sie mir helfen?\n**Wunsch** Quisiera + Nomen oder Infinitiv. Quisiera reservar. – Ich würde gern reservieren.\n**Plan** Voy a + Infinitiv. Voy a volver mañana. – Ich komme morgen wieder.\n**Pflicht** Tengo que salir. – Ich muss los. Hay que pagar. – Man muss bezahlen.\n**Grund** No voy porque llueve. – Ich gehe nicht, weil es regnet.\n**Bedingung** Si llueve, me quedo. – Wenn es regnet, bleibe ich.\n**Zeit** Cuando llegue, te llamo. – Sobald ich ankomme, rufe ich dich an.","Spickzettel · Verbformen\nReihenfolge hier und im ganzen Heft: yo, tú, él/ella/usted, nosotros, vosotros, ellos/ellas/ustedes. In Ecuador nutzt du für „ihr“ normalerweise ustedes mit der letzten Form.\n**Präsens**\nhablar → hablo, hablas, habla, hablamos, habláis, hablan\ncomer → como, comes, come, comemos, coméis, comen\nvivir → vivo, vives, vive, vivimos, vivís, viven\n**Die wichtigsten unregelmäßigen Verben**\nser → soy, eres, es, somos, sois, son\nestar → estoy, estás, está, estamos, estáis, están\nir → voy, vas, va, vamos, vais, van\ntener → tengo, tienes, tiene, tenemos, tenéis, tienen\npoder → puedo, puedes, puede, podemos, podéis, pueden\nquerer → quiero, quieres, quiere, queremos, queréis, quieren\nhacer → hago, haces, hace, hacemos, hacéis, hacen\ndecir → digo, dices, dice, decimos, decís, dicen\n**Zeiten mit yo**\nhablo – ich spreche • hablé – ich sprach (abgeschlossen) • hablaba – ich sprach damals regelmäßig • he hablado – ich habe gesprochen • hablaré – ich werde sprechen • hablaría – ich würde sprechen.","Aussprache und Akzente\nVokale bleiben deutlich. h ist stumm, j und g vor e/i klingen ähnlich wie deutsches ch in Bach. gue/gui haben meist ein stummes u, güe/güi ein hörbares. ñ wie nj. In Ecuador meist s-Laut für z und c vor e/i. Einfaches r zwischen Vokalen kurz antippen, rr rollen.\nEndet ein Wort auf Vokal, n oder s, liegt die Betonung meist auf der vorletzten Silbe, sonst auf der letzten. Ein Akzent überschreibt die Regel: café, teléfono. Er kann auch Vokale trennen (día) oder Bedeutungen unterscheiden (sí ja, si falls).\nFragen und Ausrufe bekommen ein öffnendes und schließendes Zeichen. ¡Qué bonito!","Nomen, Artikel und Adjektive\nel / la / los / las – bestimmt. un / una / unos / unas – unbestimmt. Oft -o männlich und -a weiblich, aber el día und la mano. Vor betontem a im Singular el agua fría, Plural las aguas frías.\nPlural meist Vokal + s, Konsonant + es, z → ces: luz → luces. Adjektive passen sich an: casas blancas, coches blancos, calles grandes. Meist stehen sie dahinter. Un viejo amigo ist ein langjähriger Freund, un amigo viejo ein alter Freund.\nVerkürzung vor männlichem Nomen: buen viaje, primer día. Gran vor beiden Geschlechtern: una gran ciudad. Lo + Adjektiv macht einen Begriff daraus: lo importante – das Wichtige.","Begleiter, Mengen und Zahlen\nmi(s), tu(s), su(s), nuestro/a(s), vuestro/a(s), su(s) richten sich nach dem Besitz. Su kann sein, ihr oder Ihr bedeuten. Dazu passend: la mía – meine. Este/esta hier, ese/esa da, aquel/aquella dort drüben. Neutrales esto, eso, aquello für Sachverhalte.\nAlgo etwas, nada nichts, alguien jemand, nadie niemand, cada jeder, todo alles. Mucha agua, muchos días, aber muy caro und viajo mucho.\nUno wird zu un oder una: veintiún dólares, treinta y una noches. Cien genau 100, ciento uno 101, doscientas personas 200 Personen, mil 1000.\nHoy es el tres de mayo. Es la una. Son las dos y cuarto / y media / menos cuarto – 2:15 / 2:30 / 1:45.","Anrede, Fragen und Verneinung\nDas Subjekt fällt oft weg. Tú mit Vertrauten, usted als höflicher Einstieg, regional auch vos mit variierenden Formen. Nach Präpositionen mí, ti, él, ella, usted, nosotros … Sonderformen conmigo, contigo.\nQué was, cuál welche Auswahl, quién wer, cuándo wann, dónde wo, adónde wohin, cómo wie, cuánto wie viel, por qué warum. Auch indirekt mit Akzent: No sé dónde está. Antwort mit porque.\nNo vor dem Verb und den Objektpronomen: No lo sé. No veo a nadie. Steht das negative Wort vorne, entfällt no: Nadie viene. Tampoco – auch nicht. Ni … ni – weder … noch.","Objekte, Reflexivverben und se\nDirekt me, te, lo/la, nos, os, los/las. Indirekt me, te, le, nos, os, les. Bestimmte Personen als direktes Objekt meist mit a: Veo a Ana → La veo.\nIndirekt vor direkt. Le/les wird vor lo/la/los/las zu se. Doy el mapa a Ana → Se lo doy. Vor konjugiertem Verb, angehängt an Infinitiv, Gerundium und positiven Imperativ: Lo voy a comprar = Voy a comprarlo. Dímelo. No me lo digas.\nReflexiv me, te, se, nos, os, se: Me levanto. Gegenseitig: Nos vemos. Unbeabsichtigt: Se me perdió la llave. – Mir ist der Schlüssel abhandengekommen.","Ser, estar, haber und gustar\nSer für Identität, Herkunft, Eigenschaften, Uhrzeit und Veranstaltungsort: La fiesta es aquí. Estar für Lage und Zustand: El hotel está aquí. Está cansada. Ser listo – schlau sein, estar listo – bereit sein.\nHay führt etwas ein: Hay dos camas. Unpersönliches haber bleibt im Singular: Había dos camas. Hubo problemas.\nGustar richtet sich nach dem, was gefällt: Me gusta caminar. Me gustan las montañas. A ella le encanta Quito. Gleiches Muster bei doler: Me duelen los pies. Alter und Empfindungen oft mit tener: Tengo frío. Tengo treinta años.","Präsens und Verbgruppen\nEndungen siehe Verbformen. Präsens für aktuelle Tatsachen, Gewohnheiten und feste Pläne: Mañana salimos. Stammwechsel meist bei betonter Stammsilbe: pensar → pienso, pensamos. dormir → duermo, dormimos. pedir → pido, pedimos.\nUnregelmäßiges yo: salgo, vengo, pongo, conozco, sé, veo, doy, traigo. Orthografie erhält den Laut: escoger → escojo, dirigir → dirijo.\nSeit: Vivo aquí desde enero. Vivo aquí desde hace dos años. Hace dos años que vivo aquí.","Vergangenheit · Indefinido und Imperfecto\n**Indefinido** für abgeschlossene Ereignisse und Abfolgen.\n-ar: é, aste, ó, amos, asteis, aron\n-er/-ir: í, iste, ió, imos, isteis, ieron\nSer und ir: fui, fuiste, fue, fuimos, fuisteis, fueron.\nStämme tuv-, estuv-, pud-, pus-, quis-, vin-, sup-, hic- (hizo) mit e, iste, o, imos, isteis, ieron. Dij- und traj- mit -eron statt -ieron. Dormir → durmió, durmieron. Buscar → busqué.\n**Imperfecto** für Gewohnheiten, laufende Vorgänge und Hintergrund.\n-ar: aba, abas, aba, ábamos, abais, aban\n-er/-ir: ía, ías, ía, íamos, íais, ían\nAusnahmen ser → era, ir → iba, ver → veía.\nLlovía cuando llegué. – Es regnete, als ich ankam.","Perfekt und zusammengesetzte Zeiten\nHaber + unveränderliches Partizip. -ar → -ado, -er/-ir → -ido. Unregelmäßig hecho, dicho, visto, puesto, escrito, abierto, vuelto, roto, muerto.\n**Perfecto** he, has, ha, hemos, habéis, han + Partizip. Nunca he estado allí. – Ich war noch nie dort. Die Wahl zwischen Perfecto und Indefinido variiert regional.\n**Pluscuamperfecto** había, habías, había, habíamos, habíais, habían + Partizip. El bus ya había salido. – Der Bus war schon abgefahren.\nSelten literarisch: Apenas hubo terminado, salió. – Kaum war er fertig, ging er hinaus.","Zukunft und Konditional\nInfinitiv + é, ás, á, emos, éis, án für Futur. Infinitiv + ía, ías, ía, íamos, íais, ían für Konditional. Gemeinsame Sonderstämme: tendr-, podr-, querr-, saldr-, vendr-, pondr-, sabr-, habr-, har-, dir-, cabr-, valdr-.\nIré mañana. – Ich gehe morgen. Estará en casa. – Vermutlich ist sie zu Hause. ¿Podría ayudarme? – Könnten Sie mir helfen?\nHabré llegado – ich werde angekommen sein. Habría ido – ich wäre gegangen. Auch Zukunft aus vergangener Sicht: Dijo que vendría.","Subjuntivo · Gegenwart\nNach Wunsch, Zweifel, Gefühl oder Bewertung oft que + Subjuntivo: Quiero que vengas. Dudo que sea verdad. Me alegra que estés aquí. Es importante que descanses. Bei gleichem Subjekt oft Infinitiv: Quiero descansar.\nAus der yo-Form ohne -o: -ar → e, es, e, emos, éis, en. -er/-ir → a, as, a, amos, áis, an. Tengo → tenga. Sonderformen sea, esté, vaya, haya, sepa, dé. Dormir → duerma, durmamos. Pedir → pida, pidamos.\nCreo que viene gegenüber No creo que venga. Busco un guía que hable alemán – noch unbestimmt. Cuando llegue – sobald ich ankomme. Cuando llego – immer wenn ich ankomme.","Subjuntivo · Vergangenheit und Bedingungen\nPretérito imperfecto aus der 3. Person Plural Indefinido ohne -ron plus ra, ras, ra, ramos, rais, ran. Hablaron → hablara, habláramos. Fueron → fuera. Gleichwertige Reihe mit -se: hablase. Quería que vinieras. – Ich wollte, dass du kommst.\nPerfecto: Espero que hayas llegado. Pluscuamperfecto: Dudaba que hubiera llegado. Seltenes Futur in Rechtstexten: fuere, hubiere sido.\n**Real** Si tengo tiempo, voy / iré. – Wenn ich Zeit habe, gehe ich.\n**Hypothetisch** Si tuviera tiempo, iría. – Hätte ich Zeit, würde ich gehen.\n**Vergangenheit** Si hubiera tenido tiempo, habría ido. – Hätte ich Zeit gehabt, wäre ich gegangen.","Imperativ und Bitten\nTú positiv wie él im Präsens: habla, come, vive. Sonderformen di, haz, ve, pon, sal, sé, ten, ven. Negativ mit Subjuntivo: no hables, no comas, no vayas.\nUsted und ustedes mit Subjuntivo: pase, pasen, no pasen. Gemeinsam: vamos oder hablemos. In Spanien vosotros positiv meist -r durch -d ersetzen: hablad. Negativ no habléis.\nPronomen: Dígame. – Sagen Sie mir. No me diga. – Sagen Sie mir nicht. Höflich abschwächen: ¿Me podría indicar el camino?","Infinitiv, Gerundium und Umschreibungen\nInfinitiv als Subjekt: Viajar cuesta dinero. Nach Präposition: antes de salir, al llegar, sin pagar. Nach Modalverb: puedo ir, debo salir.\nGerundium -ando, -iendo, Sonderformen leyendo, yendo, durmiendo, pidiendo. Estoy esperando. – Ich warte gerade. Sigo buscando. – Ich suche weiter. Llevo una hora esperando. – Ich warte seit einer Stunde.\nAcabo de llegar – gerade angekommen. Vuelvo a llamar – erneut anrufen. Dejo de fumar – aufhören. Suelo caminar – normalerweise zu Fuß gehen. Empezar a und terminar de – anfangen und fertig werden.","Präpositionen und Vergleiche\nA für Ziel, en für Ort oder Verkehrsmittel, de für Herkunft und Besitz, desde für Ausgangspunkt, hasta für Endpunkt. A + el → al, de + el → del. Voy a pie, en bus, con amigos, sin equipaje.\nPor für Grund, Weg, Austausch: por la lluvia, por el parque, por dos dólares. Para für Zweck, Empfänger, Ziel oder Frist: para comer, para ti, para Quito, para mañana.\nMás/menos … que, tan … como, tanto dinero como. Más de tres horas. Mejor, peor, mayor, menor. El más alto – der höchste. Altísimo – sehr hoch. Adverb oft aus weiblicher Form + mente: lentamente.","Rechtschreibung und Verbindungen\nWochentage, Monate, Sprachen und Nationalitäten schreibt man normalerweise klein: el lunes, en febrero, hablo español, una amiga ecuatoriana.\nY wird vor i-Laut meist e: madre e hija. Vor Diphthong bleibt y: agua y hielo. O wird vor o-Laut zu u: siete u ocho.\nTú bist du, tu bedeutet dein. Él heißt er, el ist der Artikel. Más bedeutet mehr, mas ist ein seltenes Wort für aber. Aún bedeutet noch, aun oft sogar.","Nebensätze, Passiv und indirekte Rede\nQue verbindet und ersetzt im Relativsatz: la casa que vimos. Mit Präposition: la casa en la que vivo. Quien für Personen, cuyo passt sich dem Besitz an: la mujer cuyo hijo vive aquí.\nPara que und antes de que mit Subjuntivo. Aunque llueve – obwohl es regnet. Aunque llueva – selbst wenn es regnet. Pero nach Gegensatz, sino nach Verneinung zur Korrektur: No es lunes, sino martes.\nPassiv ser + angepasstes Partizip: La puerta fue abierta. Ergebnis: Está abierta. Se venden entradas – Karten werden verkauft. Unpersönlich: Aquí se vive bien.\nDirekt „Estoy aquí“. Indirekt Dijo que estaba allí. Fragen: Preguntó si tenía tiempo. Aufforderung: Me pidió que esperara."]};
+// Each turn has two intents. The chosen intent sets the spoken reply before the next question.
+const scenes=[
+ ['Un taxi en Quito','Taxista','Gib ein Ziel an, reagiere auf eine Sperre und kläre die Bezahlung.',[
+ ['Buenas tardes, ¿a dónde le llevo?','Wohin darf ich Sie fahren?',
+ ['centro|plaza|hotel','Al centro histórico, por favor.','La calle del centro está cerrada.'],
+ ['aeropuerto|terminal','A la terminal, por favor.','Hay mucho tráfico en la vía.']],
+ ['¿Quiere que tome otra ruta o prefiere bajarse aquí?','Andere Route oder hier aussteigen?',
+ ['otra|ruta|siga|sigamos|continue','Mejor tome otra ruta.','Listo, por el otro lado llegamos en diez minutos.'],
+ ['aqui|bajar|bajo|bajarme|quedo','Me bajo aquí, gracias.','De acuerdo, le dejo aquí en la esquina.']],
+ ['¿Va a pagar en efectivo o por transferencia?','Bar oder per Überweisung?',
+ ['efectivo|cambio|billete','En efectivo. ¿Tiene cambio?','Sí, tengo cambio. ¡Que tenga un buen día!'],
+ ['transferencia|transferir','Por transferencia, si se puede.','Perfecto, ya le paso los datos. Muchas gracias.']]]],
+ ['Un desayuno','Camarera','Bestelle ein Getränk, wähle eine Beilage und bitte um die Rechnung.',[
+ ['Buenos días, ¿qué le traigo para tomar?','Was möchten Sie trinken?',
+ ['cafe|cafecito|capuchino','Quisiera un café, por favor.','El café es de Loja. ¡Es muy rico!'],
+ ['jugo|agua|te','Un jugo de mora, por favor.','Enseguida le traigo su bebida.']],
+ ['Para comer tenemos huevos o fruta. ¿Qué prefiere?','Eier oder Obst?',
+ ['huevo|huevos|revueltos','Me da dos huevos revueltos, por favor.','Los huevos vienen con pan.'],
+ ['fruta|frutas|papaya','Para mí, fruta.','Hoy hay piña y papaya.']],
+ ['¿Le traigo la cuenta o quiere pedir algo más?','Rechnung oder noch etwas bestellen?',
+ ['cuenta|pagar|nada','La cuenta, por favor.','¡Claro! Le dejo la cuenta aquí.'],
+ ['otro|otra|pan|algo mas','Un poco más de pan, por favor.','Con mucho gusto, enseguida vuelvo.']]]],
+ ['Últimos pasajes','Vendedor','Kaufe Fahrkarten. Entscheide, ob du auf einen anderen Bus wartest.',[
+ ['¿Viaja a Latacunga o a Baños?','Geht es nach Latacunga oder Baños?',
+ ['latacunga','Voy a Latacunga.','Para Latacunga hay un bus a las tres.'],
+ ['banos','Quiero ir a Baños.','El de Baños sale a las cuatro.']],
+ ['¿Cuántos pasajes quiere?','Wie viele Fahrkarten möchten Sie?',
+ ['uno|un|una|1','Solo uno, por favor.','Solo queda un puesto al fondo.'],
+ ['dos|2|pareja','Dos pasajes, por favor.','Solo quedan dos puestos separados.']],
+ ['¿Le sirve o quiere esperar al siguiente bus?','Geht das oder warten Sie auf den nächsten Bus?',
+ ['esperar|espero|siguiente|proximo','Prefiero esperar al siguiente.','Perfecto, sale una hora después. Aquí tiene.'],
+ ['sirve|bien|vale|perfecto|acepto','Está bien así, gracias.','Aquí tiene. El bus sale del andén tres.']]]],
+ ['En casa de amigos','Lucía','Reagiere auf eine Einladung und vereinbare ein Treffen.',[
+ ['Este finde vamos a cocinar. ¿Puedes venir el sábado o el domingo?','Kannst du Samstag oder Sonntag kommen?',
+ ['sabado','El sábado me va bien.','Genial, el sábado vienen también mis primos.'],
+ ['domingo','Solo puedo el domingo.','El domingo está bien, estaremos en casa.']],
+ ['¿Prefieres venir a almorzar o a cenar?','Lieber mittags oder abends?',
+ ['almorzar|almuerzo|mediodia|medio dia','Me gustaría ir a almorzar.','Entonces te esperamos a la una.'],
+ ['cenar|cena|noche','Mejor a cenar.','Perfecto, ven a las siete.']],
+ ['¿Puedes traer algo de tomar o un postre?','Kannst du ein Getränk oder einen Nachtisch mitbringen?',
+ ['postre|pastel|torta|helado','Traigo un postre.','¡Qué rico! Yo pongo las bebidas.'],
+ ['tomar|vino|agua|bebida|bebidas|jugo','Puedo llevar algo de tomar.','¡Gracias! Yo preparo el postre.']]]],
+ ['Cambio de planes','Guía','Wähle ein Ziel und finde einen Plan B für schlechtes Wetter.',[
+ ['Mañana podemos ir al volcán o a la laguna. ¿Qué prefieren?','Zum Vulkan oder zur Lagune?',
+ ['volcan|cotopaxi','Queremos ir al volcán.','Para el volcán hay que salir muy temprano.'],
+ ['laguna|quilotoa','Preferimos la laguna.','La laguna queda a dos horas de aquí.']],
+ ['Parece que va a llover. ¿Cambiamos de día o salimos igual?','Tag ändern oder trotzdem los?',
+ ['cambiar|cambiamos|otro|pasado','¿Podemos ir otro día?','Sí, podemos ir el viernes.'],
+ ['igual|salimos|vamos|manana','Salgamos igual si se puede.','Muy bien. Si cierran el camino, visitamos el pueblo.']],
+ ['¿Dónde les recojo, en el hotel o en la plaza?','Abholung am Hotel oder am Platz?',
+ ['hotel|hostal','En el hotel, por favor.','Perfecto, les espero en la recepción.'],
+ ['plaza|centro','En la plaza del centro.','De acuerdo, nos vemos delante de la iglesia.']]]],
+ ['El último día','Mateo','Erzähle, was dir gefallen hat. Plane ein Wiedersehen und halte Kontakt.',[
+ ['¿Qué disfrutaste más, la comida o los paisajes?','Essen oder Landschaften?',
+ ['comida|platos|ceviche|cocina','Me encantó la comida, sobre todo el ceviche.','La próxima vez cocinamos juntos.'],
+ ['paisajes|paisaje|montanas|andes','Los paisajes, especialmente los Andes.','Todavía hay muchos sitios que no conoces.']],
+ ['¿Crees que volverás pronto o falta mucho?','Kommst du bald wieder oder dauert es noch?',
+ ['pronto|mes|verano|este ano','Espero volver pronto.','¡Qué alegría! Te guardo una habitación.'],
+ ['mucho|anos|falta|no se|proximo ano','Todavía no sé, creo que falta mucho.','Entonces quizás te visite yo en Viena.']],
+ ['¿Seguimos en contacto por mensajes o prefieres que te llame?','Nachrichten oder anrufen?',
+ ['mensajes|mensaje|escribeme|whatsapp','Mándame mensajes, por favor.','Te escribo esta noche. ¡Buen viaje!'],
+ ['llames|llamame|llamada|llamar','Prefiero que me llames.','Te llamo el domingo. ¡Hasta pronto!']]]]
+]
+let stageIndex=0,sceneID=0
+function scene(i){
+ stageIndex=0;sceneID=i
+ const [title,who,task]=scenes[i]
+ return `<div class="narrow stack">${back('Sprechen','reden')}<small class="eyebrow">${who} · Verzweigter Dialog</small><h1>${title}</h1>
+ <p>${task}</p><p class="dim">Antworte auf Spanisch per Tastatur oder Gerätediktat. Schlüsselwörter wählen den nächsten Satz. Verneinungen und Grammatik werden nicht zuverlässig erkannt. Probiere bei Bedarf die Beispiele.</p>
+ <div id="chat" class="stack">${promptLine('')}</div></div>`
+}
+function promptLine(lead){
+ const [q,de,a,b]=scenes[sceneID][3][stageIndex]
+ return `<div class="bubble stack"><div class="spread"><b>${lead} ${q}</b>${listen(lead+' '+q)}</div>${hint('Frage auf Deutsch','<p>'+de+'</p>')}</div>
+ <div id="reply" class="stack"><form class="row" onsubmit="respond();return false"><input required id="say" aria-label="Dein Satz" lang="es" placeholder="Tu respuesta …" autocomplete="off"><button class="primary" aria-label="Senden">${icon('right')}</button></form>
+ <div id="clarify" role="status"></div>
+ <details id="options"><summary>Antwortideen</summary><div class="stack">${[a,b].map((x,j)=>btn(x[1],`useOption(${j+2})`)).join('')}</div></details></div>`
+}
+function useOption(j){
+ $('say').value=scenes[sceneID][3][stageIndex][j][1]
+ $('say').focus()
+}
+function intent(line,v){
+ const txt=' '+fold(v).replace(/[^a-z0-9]+/g,' ')+' '
+ return line.slice(2).find(a=>a[0].split('|').some(w=>txt.includes(' '+w+' ')))
+}
+function respond(){
+ const v=$('say').value.trim(),turns=scenes[sceneID][3]
+ const answer=intent(turns[stageIndex],v)
+ if(!answer){
+  $('clarify').innerHTML='¿Me lo puedes decir de otra manera? <br>Versuche eines der Beispiele oder passe es an.'
+  $('options').open=true;return
+ }
+ stageIndex++
+ const next=stageIndex<turns.length?promptLine(answer[2]):`<div class="bubble spread"><b>${answer[2]}</b>${listen(answer[2])}</div>
+ <div class="pair">${btn('Anderen Weg versuchen','render()')}${link('Nächstes Gespräch','szene/'+((sceneID+1)%scenes.length))}</div>`
+ $('reply').outerHTML='<div class="answer">'+esc(v)+'</div>'+next
+ speak(sounds.length-1)
+ $('chat').lastElementChild.scrollIntoView({block:'center'})
+}
+'use strict'
+const {lessons,field,ref,extra,words}=DB
+const $=id=>document.getElementById(id)
+const root=$('root')
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
+const norm=s=>s.toLowerCase().trim().replace(/[.,!?¿¡…:;]/g,'').replace(/\s+/g,' ')
+const fold=s=>norm(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+const shuffle=items=>{
+ const a=[...items]
+ for(let i=a.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1))
+  ;[a[i],a[j]]=[a[j],a[i]]
+ }
+ return a
+}
+const pad=n=>String(n).padStart(2,'0')
+const day=()=>{
+ const d=new Date()
+ return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000
+}
+const fmt=d=>new Date(d*86400000).toLocaleDateString('de-AT',{timeZone:'UTC',day:'numeric',month:'short'})
+const start=Date.UTC(2026,11,16)/86400000
+const deadline=start+47
+const storageKey='camino.ec.v2'
+const blank=()=>({version:2,steps:{},cards:{},fields:{},notes:{},scores:{},pace:60,rate:.87,current:0,checkpoint:{}})
+let S=blank(),stored=true
+try{Object.assign(S,JSON.parse(localStorage.getItem(storageKey)||'{}'))}catch{stored=false}
+function save(){
+ try{localStorage.setItem(storageKey,JSON.stringify(S));stored=true}
+ catch{stored=false;notice('Speichern blockiert. Sichere deinen Stand über Einstellungen.')}
+}
+let noticeTimer
+function notice(msg){
+ $('toast').textContent=msg
+ $('toast').style.display='block'
+ clearTimeout(noticeTimer)
+ noticeTimer=setTimeout(()=>$('toast').style.display='none',3600)
+}
+const paths={
+ home:'M3 11 12 3l9 8v10h-6v-7H9v7H3z',
+ map:'M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16',
+ talk:'M4 4h16v13H9l-5 4zM8 9h8m-8 4h5',
+ cards:'M6 17 2 6l12-4 1 3M8 8h13v13H8zM12 13h5m-5 4h3',
+ book:'M2 5q5-3 10 0 5-3 10 0v15q-5-3-10 0-5-3-10 0zM12 5v15',
+ tune:'M3 7h3m5 0h10M3 17h10m5 0h3M6 7a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0M13 17a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0',
+ sound:'M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14',
+ right:'M5 12h14m-6-6 6 6-6 6',back:'M19 12H5m6-6-6 6 6 6',
+ arrow:'m9 6 6 6-6 6',check:'m4 12 5 5L20 6',
+ mic:'M9 6a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5 11q0 7 7 7t7-7m-7 7v4',
+ clock:'M12 7v5l3 2M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0',
+ play:'M6 3 21 12 6 21z'
+}
+const icon=k=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[k]}"/></svg>`
+const btn=(label,fn,cl='')=>`<button class="${cl}" onclick="${fn}">${label}</button>`
+const link=(label,to,cl='primary')=>btn(label,`go('${to}')`,cl)
+const back=(name,to)=>`<div>${link(icon('back')+name,to,'plain')}</div>`
+const bar=(n,max)=>`<progress value="${n}" max="${max}" aria-label="Fortschritt"></progress>`
+const entry=(num,title,sub,fn,cl='')=>btn(`<span class="dot ${cl}">${num}</span><span class="grow">${title}<span class="sub">${sub}</span></span>${icon('arrow')}`,fn,'entry')
+const nav=[['heute','Heute','home'],['plan','Kurs','map'],['reden','Sprechen','talk'],['karten','Karten','cards'],['buch','Wissen','book']]
+const modules=[
+ ['Erste Kontakte','Begrüßen, nachfragen und ankommen','Stell dich ohne Hilfe vor und reagiere auf zwei Fragen.'],
+ ['Quito auf eigene Faust','Orientierung, Zimmer und Verkehr','Kläre am falschen Bussteig, wie du noch ans Ziel kommst.'],
+ ['Essen und einkaufen','Wünsche, Mengen und Preise','Bestelle ein Gericht und löse ein Problem mit der Rechnung.'],
+ ['Menschen kennenlernen','Freunde, Alltag und Einladungen','Erzähle von deinem Leben und stelle drei echte Rückfragen.'],
+ ['Durch die Anden','Pläne, Bedingungen und Alternativen','Organisiere einen Ausflug neu, weil sich das Wetter ändert.'],
+ ['Geschichten erzählen','Vergangenheit in drei Perspektiven','Erzähle eine Geschichte mit Hintergrund, Wendung und Schluss.'],
+ ['Wenn etwas schiefgeht','Probleme erklären und Lösungen finden','Beschreibe einen Verlust und gib die Antwort an andere weiter.'],
+ ['Ohne Drehbuch','Wünsche, Meinungen und Zukunft','Vertritt eine Meinung und führe ein fünfminütiges Gespräch.']
+]
+const titles=['Wörter & Klang','Grammatik','Satzbau','Hörverstehen','Rollenspiel','Frei sprechen']
+const times={25:[3,3,4,4,5,6],60:[8,7,10,8,12,15],90:[12,12,14,12,20,20]}
+const complete=i=>titles.every((_,j)=>S.steps[i+'-'+j])
+const firstStep=i=>Math.max(0,titles.findIndex((_,j)=>!S.steps[i+'-'+j]))
+const completed=()=>lessons.filter((_,i)=>complete(i)).length
+const nextLesson=()=>!complete(S.current)?S.current:lessons.findIndex((_,i)=>!complete(i))
+const nextField=()=>field.findIndex((_,i)=>!S.fields[i])
+const bookItems=[]
+function addCard(es,de,group){
+ const id=bookItems.findIndex(x=>x.es===es&&x.de===de)
+ if(id!==-1)return id
+ return bookItems.push({es,de,group})-1
+}
+lessons.forEach((l,i)=>{
+ l.ids=[...l.words,...l.dialog.flatMap(([a,b,c,d])=>[[a,b],[c,d]])].map(([s,g])=>addCard(s,g,'Lektion '+(i+1)))
+})
+const groups=words.map(([t,items])=>[t,items.map(([a,b])=>addCard(a,b,t))])
+const due=()=>Object.keys(S.cards).map(Number).filter(n=>S.cards[n].due<=day()).sort((a,b)=>S.cards[a].due-S.cards[b].due)
+function enroll(n){if(!S.cards[n])S.cards[n]={due:day(),level:0}}
+let sounds=[],generation=0,recording,clip,clock
+const listen=(text,label='')=>`<button class="${label?'':'icon'}" aria-label="${label||'Anhören'}" onclick="speak(${sounds.push(text)-1})">${icon('sound')}${label}</button>`
+function speak(n){
+ const noVoice=()=>notice('Kein Ton. Nutze den Lesetext oder aktiviere eine spanische Systemstimme.')
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return noVoice()
+ const synth=speechSynthesis
+ synth.cancel()
+ const u=new SpeechSynthesisUtterance(sounds[n])
+ const all=synth.getVoices()
+ const v=['es-EC','es-CO','es-MX','es-US','es'].map(l=>all.find(x=>x.lang.replace('_','-').startsWith(l))).find(Boolean)
+ if(all.length&&!v)return noVoice()
+ if(v)u.voice=v
+ u.lang=v?.lang||'es-EC'
+ u.rate=S.rate
+ u.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))noVoice()}
+ synth.speak(u)
+}
+const mic=()=>`<div id="record">${btn(icon('mic')+'Aufnehmen','capture()')}</div>`
+function endCapture(){
+ if(recording?.state==='recording')recording.stop()
+ recording?.stream.getTracks().forEach(t=>t.stop())
+ recording=null
+}
+async function capture(){
+ const place=$('record'),g=generation
+ if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)return notice('Mikrofon hier nicht verfügbar. Sprich laut und nutze den Selbstvergleich.')
+ place.textContent='Mikrofon wird angefragt …'
+ let stream
+ try{
+  stream=await navigator.mediaDevices.getUserMedia({audio:true})
+  if(g!==generation||!place.isConnected){stream.getTracks().forEach(t=>t.stop());return}
+  const rec=new MediaRecorder(stream),parts=[]
+  recording=rec
+  rec.ondataavailable=e=>parts.push(e.data)
+  rec.onstop=()=>{
+   stream.getTracks().forEach(t=>t.stop())
+   if(g!==generation||!place.isConnected)return
+   if(clip)URL.revokeObjectURL(clip)
+   clip=URL.createObjectURL(new Blob(parts,{type:rec.mimeType}))
+   place.innerHTML=`<audio controls src="${clip}"></audio>`+btn('Neu aufnehmen','capture()')+`<a href="${clip}" download="Camino-${day()}.${rec.mimeType.includes('mp4')?'m4a':'webm'}">Speichern ↓</a>`
+  }
+  rec.start()
+  place.innerHTML=btn('● Aufnahme stoppen','endCapture()','sun')
+ }catch{
+  stream?.getTracks().forEach(t=>t.stop())
+  place.innerHTML=btn('Erneut versuchen','capture()')+' Kein Mikrofonzugriff. Du kannst ohne Aufnahme weiterüben.'
+ }
+}
+function cleanup(){
+ generation++
+ endCapture()
+ if(clip)URL.revokeObjectURL(clip)
+ clip=null
+ clearInterval(clock);clock=null
+ window.speechSynthesis?.cancel()
+ sounds=[]
+}
+function go(path){
+ if(location.hash==='#'+path)render()
+ else location.hash=path
+}
 function render(){
-let i=state.i,d=data[i],a=state.answers[i]??=[],words=d[4].split(';'),key=i+'-'+n,html='',answer
-sounds=[]
-$('count').textContent=Object.values(state.answers).filter(x=>x.length===3).length+' von 8 Gesprächen'
-$('tabs').innerHTML=['Gespräch','Wortschatz','Grammatik'].map((t,j)=>`<button class="${j===mode?'on':''}" onclick="mode=${j};render()">${t}</button>`).join('')
-if(!mode){
-html='<div class=row><small>'+d[1]+'</small><small>'+Math.min(3,a.length+1)+' / 3</small></div>'
-for(let j=0;j<=a.length;j++){
-let [s,g,h,r]=d[6+j].split('=')
-html+=`<div class=bubble><div class=row><b lang=es>${s}</b>${sound(s)}</div><details><summary>Übersetzung</summary>${g}</details></div>`
-if(j<a.length)html+=`<div class="bubble me">${esc(a[j])}<details open><summary>Beispielantwort</summary><div class=row>${r}${sound(r)}</div></details></div>`
-else if(h)html+=`<small>Du bist dran</small><p>${h}</p><form class=row><input required placeholder="Auf Spanisch antworten …" aria-label="Deine Antwort"><button class=go>Weiter →</button></form><details><summary>Beispiel zum Nachsprechen</summary><div class=row>${r}${sound(r)}</div><button onclick="box.querySelector('input').value=sounds[${sounds.length-1}]">Übernehmen</button></details><footer>Geführtes Rollenspiel · Vergleiche deine Antwort selbst mit dem Beispiel. Der Dialog folgt einem festen Ablauf.</footer>`
-else html+=`<button class=go onclick="topic.value=${(i+1)%8};topic.onchange();scrollTo(0,0)">${i===7?'Zum Anfang':'Nächstes Gespräch'} →</button>`
+ cleanup()
+ const [page,x,y]=location.hash.slice(1).split('/')
+ const i=+x||0,j=+y||0
+ const section=({lektion:'plan',feld:'reden',szene:'reden',plus:'reden',check:'reden',review:'karten',verben:'buch',wissen:'buch'})[page]||page||'heute'
+ $('nav').innerHTML=nav.map(([url,label,k])=>`<a ${url===section?'class="active" aria-current="page"':''} href="#${url}">${icon(k)}${label}</a>`).join('')
+ $('prefs').innerHTML=icon('tune')
+ const routes={szene:()=>scenes[i]?scene(i):talk(),plan,reden:talk,karten:cards,buch:book,setup:setup,review:review,verben:verbs,
+  lektion:()=>lessons[i]&&titles[j]?lesson(i,j):plan(),feld:()=>field[i]?fieldPage(i):talk(),
+  plus:()=>extra[i]?extraPage(i):talk(),check:()=>modules[i]?checkPage(i):talk()}
+ root.innerHTML=(Object.hasOwn(routes,page)?routes[page]:home)()
+ if(!stored)root.insertAdjacentHTML('afterbegin','<p class="warn">Speicher blockiert. Fortschritt bitte vor dem Schließen exportieren.</p>')
+ root.focus({preventScroll:true})
+ window.scrollTo(0,0)
 }
-if(a.length)html+=` <button onclick="state.answers[${i}]=[];render()">Neu beginnen</button>`
-}else if(mode===1){
-let [s,g]=words[n].split('=');answer=s
-html=`<small>Wort ${n+1} von 4 · Mit Artikel</small><h2>${g}</h2>${field('Spanisches Wort')}<details><summary>Lösung anzeigen</summary><div class=row>${s}${sound(s)}</div></details><button onclick="n=(n+1)%4;render()">Weiter →</button><footer>${words.filter((_,k)=>state.known[i+'-'+k]).length} von 4 Wörtern richtig eingegeben</footer>`
-}else{
-let [q,r]=d[5].split('=');answer=r
-html=`<small>Grammatik im Alltag</small><h2>${d[2]}</h2><p>${d[3]}</p><div class=bubble><b>${q}</b></div>${field('Lücke ergänzen')}<details><summary>Lösung anzeigen</summary>${r}</details>`
+function home(){
+ const i=nextLesson(),k=nextField(),l=lessons[i],j=firstStep(i),d=completed()
+ const [phrase,trans]=l?l.dialog[Math.floor(j/2)].slice(2):['¡Lo logré!','Ich habe es geschafft!']
+ return `<section class="hero">${$('land').innerHTML}<div class="heroText">
+ <small class="eyebrow">Spanisch für Ecuador &nbsp; / &nbsp; ${l?'Lektion '+pad(i+1):'Freies Training'}</small>
+ <h1>${!d&&i===0?'¡Hola, Blerta!':l?l.title:'¡Vamos a hablar!'}</h1>
+ <p>${l?(i===0?'Stell dich vor, erzähl, woher du kommst, und frag dein Gegenüber zurück.':l.task):'Erzähl deine Geschichte und reagiere auf überraschende Rückfragen.'}</p>
+ ${link((l?(j||complete(i)?'Weiterlernen':'Lektion starten'):'Gespräch starten')+icon('right'),l?'lektion/'+i+'/'+j:'feld/'+Math.max(0,k))}</div></section>
+ <div class="grid"><div class="stack">
+ <section class="card stack"><div class="spread"><h2>Dein Lernplan</h2>${link(icon('clock')+S.pace+' Min.','setup','plain')}</div>
+ ${l?`<p class="muted">${l.title} · ${l.theme}</p><div class="list">${titles.map((t,r)=>entry(S.steps[i+'-'+r]?icon('check'):pad(r+1),t+' · '+times[S.pace][r]+' Min.',[l.words.length+' Wörter für heute',l.theme,'Drei Antworten selbst bilden','Eine kurze Sprachnachricht','Drei Gesprächswechsel','Deine eigene Version'][r],`go('lektion/${i}/${r}')`,S.steps[i+'-'+r]?'ok':r===j?'now':'')).join('')}</div>`:fieldList()}
+ </section></div>
+ <aside class="stack"><section class="card forest stack"><div class="spread"><small>Sag es laut</small>${listen(phrase)}</div><p class="quote" lang="es">${phrase}</p><p class="muted">${trans}</p></section>
+ <section class="card stack"><div class="spread"><h3>Dein Kursziel</h3><span class="badge">1. Feb. 2027</span></div>${bar(d,48)}
+ <div class="spread"><span>${d} von 48 Lektionen</span>${link('Kurs ansehen '+icon('arrow'),'plan','plain')}</div><p class="dim">${schedule()}</p></section>
+ <section class="card stack"><h3>${due().length?due().length+' Karten fällig':'Wiederholen'}</h3>
+ <p class="muted">${due().length?'Ruf die Antwort ab, bevor du nachsiehst.':'Wörter und Sätze aus deinen Lektionen kommen in deinen persönlichen Stapel.'}</p>
+ ${link(due().length?'Jetzt abfragen':'Karten entdecken',due().length?'review':'karten','')}</section>
+ <details class="card"><summary>So nutzt du Camino</summary>${how()}</details>
+ </aside></div>`
 }
-box.innerHTML=html+'<p id=msg role=status></p>'
-let f=box.querySelector('form')
-if(f)f.onsubmit=e=>{e.preventDefault();let v=f.querySelector('input').value.trim();if(!v)return
-if(!mode){a.push(v);render();box.lastElementChild.scrollIntoView({block:'nearest'})}
-else if(norm(v)===norm(answer)){if(mode===1){state.known[key]=true;render()}$('result').innerHTML='<div class=row>Richtig! '+answer+sound(answer)+'</div>';localStorage.camino=JSON.stringify(state)}
-else $('result').textContent='Versuch es noch einmal. Achte auch auf die Schreibweise.'}
-localStorage.camino=JSON.stringify(state)
+function schedule(){
+ const left=deadline-day()+1,remaining=48-completed()
+ if(!remaining)return 'Grundkurs geschafft. Nutze die 27 freien Gespräche für den nächsten Schritt.'
+ if(left<1)return 'Dein Zieldatum ist vorbei. Alle Lektionen bleiben frei zugänglich.'
+ return `${left} Lerntage inklusive heute. ${remaining<=left?'Eine Lektion pro Lerntag reicht.':remaining-left<=left?'Plane an '+(remaining-left)+' Tagen eine zweite Lektion ein.':'Rechnerisch '+(remaining/left).toFixed(1)+' Lektionen täglich. Priorisiere Hören und Sprechen.'}`
 }
+function how(){
+ return `<div class="stack"><p>Starte ohne Vorwissen oder überspringe Bekanntes über den Modulcheck. Pro Tag eine Lektion. Nutze die ersten Minuten jeder Phase zum Wiederholen. Bei 25 Minuten reicht ein Durchgang, bei 60 zwei, bei 90 drei mit neuen Details.</p><p>Sprich Antworten vor dem Lesen laut. Wechsle im zweiten Durchgang Rollen, Orte und Zeiten. Nutze im dritten keine Übersetzung. Höre deine Aufnahme an und verbessere genau eine Stelle.</p>
+ <p>Nach sechs Lektionen folgt ein Gespräch ohne Skript. Plane zweimal pro Woche 15–20 Minuten mit einem echten Gegenüber ein. Im Bereich Sprechen findest du Rollenkarten. Alle App-Dialoge sind vorgegeben. Ziel ist selbstständiges Reisespanisch, kein garantiertes Sprachniveau.</p>
+ <p>Ohne Stimme auf deinem Gerät? Nutze den Lesetext und lass dir die Nachricht beim nächsten Partnergespräch vorlesen.</p></div>`
+}
+function plan(){
+ const active=Math.floor(nextLesson()/6)
+ return `<div class="narrow stack"><small class="eyebrow">16. Dezember – 1. Februar</small><h1>Dein Weg nach Ecuador</h1>
+ <p>${schedule()}</p>${bar(completed(),48)}
+ <details class="card"><summary>Wie und wie lange üben?</summary>${how()}</details>
+ ${modules.map(([name,desc,challenge],m)=>{
+ const a=lessons.slice(m*6,m*6+6)
+ return `<details class="group" ${m===active?'open':''}><summary><small>Modul ${m+1} · ${fmt(start+m*6)} – ${fmt(start+m*6+5)} · ${a.filter((_,r)=>complete(m*6+r)).length}/6</small><br>${name}</summary>
+ <p class="muted">${desc}</p><div class="list">${a.map((l,r)=>{const n=m*6+r;return entry(complete(n)?icon('check'):pad(n+1),l.title,l.theme,`go('lektion/${n}/${firstStep(n)}')`,complete(n)?'ok':n===nextLesson()?'now':'')}).join('')}
+ ${entry(icon('mic'),'Modulcheck',challenge,`go('check/${m}')`,S.checkpoint[m]?'ok':'')}</div></details>`
+ }).join('')}
+ <section class="card stack"><small>2. – 28. Februar</small><h2>27 Tage frei sprechen</h2>${link('Zum Gesprächstraining','reden')}</section></div>`
+}
+const reply=(s,g)=>`<div class="spread"><div><strong lang="es">${s}</strong><span class="sub">${g}</span></div>${listen(s)}</div>`
+const hint=(label,text)=>`<details><summary>${label}</summary>${text}</details>`
+const pron=[
+ ['A E I O U','Sprich jede Silbe klar. Anders als im Englischen verschluckst du unbetonte Vokale kaum. Das spanische u klingt wie deutsches u oder französisches ou.','Ana, Elena, Lima, Quito, uno.'],
+ ['H und J','H ist stumm, j ähnelt dem deutschen ch in Bach. Vor e und i klingt auch g ähnlich wie j.','Hola, hotel, jugo, gente, girar.'],
+ ['Ñ und LL','Ñ ähnelt albanischem nj und französischem gn. In vielen Regionen klingt ll wie ein weiches deutsches j. Ecuador hat regionale Varianten.','Mañana, niño, calle, me llamo.'],
+ ['R und RR','Nutze das albanische Paar r und rr als Ausgangspunkt. Lies pero mit kurzem Kontakt der Zunge, perro mit mehreren. Am Wortanfang wird r kräftiger gesprochen.','Pero, perro, caro, carro, río.'],
+ ['C und Z','In Ecuador klingen c vor e und i sowie z meist wie ein stimmloses s. Qu vor e und i klingt k. Das u bleibt hier stumm.','Centro, cinco, zapato, queso, Quito.'],
+ ['Wo ist der Akzent?','Endet ein Wort auf Vokal, n oder s, betone meist die vorletzte Silbe, sonst die letzte. Ein Akzentzeichen hat Vorrang. Vergleiche hablo und habló.','Hablo, habló, café, fácil, español.'],
+ ['B und V','B und v stehen für denselben Laut. Zwischen Vokalen berühren sich die Lippen oft nur beinahe. Kein deutsches w erzwingen.','Vivo en Viena. Voy a volver.'],
+ ['Im Fluss','Verbinde Endkonsonanten mit dem nächsten Vokal. Hör erst den ganzen Satz. Sprich dann fast gleichzeitig mit der Stimme mit.','Vamos a ir al hotel. ¿Dónde está el autobús?']
+]
+const bridges=[
+ ['Français','Aus -tion wird häufig -ción. Vergleiche nation und nación, information und información. Achtung bei pourtant. Por tanto bedeutet folglich, für dennoch sagst du sin embargo.'],
+ ['Shqip','Wie bei flas, flet, flasim verrät die Endung oft die Person. Probiere hablo, hablas, hablamos ohne yo, tú, nosotros. Der Artikel steht im Spanischen vor dem Nomen, etwa el libro und la casa.'],
+ ['English','Vertraute Endungen helfen. Possible wird posible, important wird importante. Vorsicht bei actual (gegenwärtig), sensible (sensibel), embarazada (schwanger) und asistir a (teilnehmen an).'],
+ ['Deutsch','Nutze „mir gefällt“ als Muster für me gusta. In porque-Sätzen bleibt das Verb oft früh im Satz. Porque tengo tiempo entspricht „weil ich Zeit habe“.'],
+ ['Français','Imparfait und imperfecto helfen beim Hintergrund. Für einzelne abgeschlossene Schritte übe besonders das spanische Indefinido. Je suis partie → salí, je suis arrivée → llegué.'],
+ ['Shqip','Der Wechsel vom Wunsch zur Tätigkeit einer anderen Person ist dir vertraut. Vergleiche dua të vish mit quiero que vengas. Bei nur einem Subjekt heißt es quiero viajar.']
+]
+function lesson(i,j){
+ S.current=i;save()
+ const l=lessons[i]
+ return `<div class="narrow stack"><div class="spread">${link(icon('back')+'Kurs','plan','plain')}<small>Lektion ${pad(i+1)} · ${times[S.pace][j]} Min.</small></div>
+ <h1>${l.title}</h1>
+ <div class="stage">${titles.map((t,r)=>`<button aria-label="${t}" title="${t}" class="${j===r?'current':S.steps[i+'-'+r]?'done':''}" onclick="go('lektion/${i}/${r}')"></button>`).join('')}</div>
+ <section class="card stack"><small class="eyebrow">Schritt ${j+1} / 6 · ${titles[j]}</small>
+ ${[study,grammar,buildSentence,hearing,dialogue,free][j](i)}
+ <div class="spread noprint">${j?link('Zurück','lektion/'+i+'/'+(j-1),'plain'):'<span></span>'}
+ ${btn((j===5?'Lektion abschließen':'Weiter')+icon('right'),`finish(${i},${j})`,'primary')}</div>
+ </section>${j<5?'<p class="dim">„Weiter“ markiert diesen Schritt als bearbeitet. Du kannst jederzeit zurückkehren.</p>':''}</div>`
+}
+function finish(i,j){
+ S.steps[i+'-'+j]=true
+ const ids=lessons[i].ids
+ if(j===0)ids.slice(0,lessons[i].words.length).forEach(enroll)
+ if(j===4)ids.slice(lessons[i].words.length).forEach(enroll)
+ save()
+ if(j<5)return go('lektion/'+i+'/'+(j+1))
+ if(!complete(i))return go('lektion/'+i+'/'+firstStep(i))
+ const m=Math.floor(i/6)
+ if(lessons.slice(m*6,m*6+6).every((_,r)=>complete(m*6+r))&&!S.checkpoint[m])return go('check/'+m)
+ go('heute')
+}
+function study(i){
+ const l=lessons[i],p=pron[i%8]
+ return `<h2>${l.theme}</h2><p>Hör zu, sprich nach und ändere ein Detail. Heute schaffst du das:</p>
+ <div class="note">${reply(...l.dialog[0].slice(2))}</div>
+ <div class="list">${l.words.map(w=>'<div style="padding:10px 0">'+reply(...w)+'</div>').join('')}</div>
+ <div class="practice stack"><small>Aussprache · ${p[0]}</small><p>${p[1]}</p><div class="spread"><b>${p[2]}</b>${listen(p[2])}</div>${mic()}</div>
+ <p class="dim">Die neuen Wörter landen beim Weitergehen im Kartenstapel. Deine Aufnahme bleibt nur in dieser Ansicht.</p>`
+}
+function grammar(i){
+ const l=lessons[i],b=bridges[i%bridges.length]
+ return `<h2>${l.theme}</h2><p>${l.rule}</p>
+ <div class="note">${reply(l.dialog[1][2],l.dialog[1][3])}</div>
+ <div class="practice stack"><small>Setze die passende Form ein</small><h3>${l.test[0]}</h3>
+ ${choice(i,0)}</div>${hint('Sprachbrücke · '+b[0],'<p>'+b[1]+'</p>')}`
+}
+function choice(i,ear){
+ return `<div class="flex">${shuffle([1,2,3]).map(k=>btn(lessons[i][ear?'ear':'test'][k+(ear?2:0)],`choose(this,${k},${i},${ear})`)).join('')}</div><div id="feedback" aria-live="polite"></div>`
+}
+function choose(el,k,i,ear){
+ const l=lessons[i],r=$('feedback')
+ if(k!==1){
+  el.disabled=true
+  r.innerHTML='<p class="warn">'+(ear?'Hör noch einmal hin. Achte auch auf Verneinungen und Korrekturen.':'Versuch es noch einmal. '+l.rule)+'</p>'
+  return
+ }
+ const sol=ear?l.ear[0]:l.test[0].replace('___',l.test[1]).replace(/ *\(.*?\)/g,'')
+ el.parentNode.querySelectorAll('button').forEach(x=>x.disabled=true)
+ el.classList.add('selected')
+ r.innerHTML=`<div class="note"><b>Richtig!</b>${reply(sol,ear?l.ear[1]:'Sprich den ganzen Satz nach.')}</div>`
+}
+let tiles=[],picked=[],builtIndex=0
+function buildSentence(i,r=0){
+ const a=lessons[i].dialog[r]
+ builtIndex=r
+ tiles=shuffle(a[2].split(' '))
+ if(tiles.join(' ')===a[2])tiles.reverse()
+ picked=[]
+ return `<div id="builder" class="stack"><h2>Deine Antwort · ${r+1}/3</h2>
+ <p>Sprich zuerst frei. Tippe dann die Wörter in der Reihenfolge des Beispiels an. Antippen nimmt ein Wort zurück.</p>
+ <div class="bubble">${reply(a[0],a[1])}</div><b>${a[3]}</b>
+ <div id="assembled" class="build chips"></div>
+ <div class="chips" id="tiles">${tiles.map((s,k)=>btn(s,'pick('+k+')')).join('')}</div>
+ <div class="flex">${btn('Prüfen','verifySentence('+i+')','primary')}${listen(a[2],'Hörhilfe')}</div>
+ <div id="feedback" aria-live="polite"></div></div>`
+}
+function pick(k,undo=false){
+ if(undo)picked.splice(k,1)
+ else if(!picked.includes(k))picked.push(k)
+ $('feedback').innerHTML=''
+ $('assembled').innerHTML=picked.map((n,j)=>btn(tiles[n],`pick(${j},true)`)).join('')
+ Array.from($('tiles').children).forEach((el,j)=>el.classList.toggle('used',picked.includes(j)))
+}
+function verifySentence(i){
+ const a=lessons[i].dialog[builtIndex][2],ok=picked.map(k=>tiles[k]).join(' ')===a
+ $('feedback').innerHTML=`<div class="${ok?'note':'warn'} stack">${ok?'Genau so!':'Vergleiche mit der Musterlösung. Auch andere Wortfolgen können sinnvoll sein.'} ${reply(a,'')}${builtIndex<2?btn('Nächster Satz '+icon('arrow'),`$('builder').outerHTML=buildSentence(${i},${builtIndex+1})`):'Drei Sätze geschafft. Weiter zum Hörverstehen.'}</div>`
+}
+function hearing(i){
+ const a=lessons[i].ear
+ return `<h2>Eine Nachricht für dich</h2><p>Hör einmal für den Sinn zu, dann für das Detail. Schreib beim dritten Mal mit und vergleiche mit dem Text.</p>
+ <div class="practice stack">${listen(a[0],'Nachricht abspielen')}<h3>${a[2]}</h3>${choice(i,1)}</div>
+ <textarea id="dictation" placeholder="Diktat auf Spanisch …" aria-label="Diktat"></textarea>
+ ${btn('Diktat vergleichen','compare(lessons['+i+'].ear[0])')}
+ <div id="comparison" aria-live="polite"></div>
+ ${hint('Lesetext & Übersetzung',reply(a[0],a[1]))}`
+}
+function compare(s){
+ const v=$('dictation').value
+ const a=norm(v)===norm(s)?'Wortlaut stimmt.':fold(v)===fold(s)?'Fast. Prüfe die Akzente.':'Vergleiche deine Fassung mit dem Original.'
+ $('comparison').innerHTML=`<div class="note">${a}<p lang="es"><b>${s}</b></p></div>`
+}
+function dialogue(i){
+ return `<h2>Du bist dran</h2><p>Hör die Frage, antworte laut und vergleiche danach mit dem Beispiel. Der Dialog ist vorgegeben. Andere Antworten können genauso gut passen.</p>
+ <div id="dialog" class="stack">${turn(i,0)}</div>`
+}
+function turn(i,r){
+ const [a,b,c,d]=lessons[i].dialog[r]
+ return `<div class="bubble stack"><div class="spread"><b>${r+1}/3 · ${a}</b>${listen(a)}</div>${hint('Übersetzung','<p>'+b+'</p>')}</div>
+ <div id="attempt" class="stack">${hint('Idee für deine Antwort','<p>'+d+'</p>')}
+ <textarea id="own" aria-label="Deine Antwort" placeholder="Sprich laut oder tippe deine Antwort …"></textarea>${mic()}
+ ${btn('Beispiel anhören & vergleichen',`revealTurn(${i},${r})`)}</div>`
+}
+function revealTurn(i,r){
+ const [,,c,d]=lessons[i].dialog[r],v=$('own').value.trim()
+ if(recording)return notice('Beende zuerst die Aufnahme.')
+ $('attempt').innerHTML=`<div class="answer stack">${v?'<p>Du · '+esc(v)+'</p>':''}<small>Eine Möglichkeit</small>${reply(c,d)}${r<2?btn('Nächste Frage',`advanceTurn(this,${i},${r+1})`):'Jetzt tauscht die Rollen. Stelle selbst alle drei Fragen.'}</div>`
+ $('attempt').removeAttribute('id')
+ speak(sounds.length-1)
+}
+function advanceTurn(el,i,r){
+ el.remove()
+ $('dialog').insertAdjacentHTML('beforeend',turn(i,r))
+ $('attempt').scrollIntoView({block:'center'})
+}
+function timer(){
+ if(clock){clearInterval(clock);clock=null;$('time').textContent='Neu starten';return}
+ const t=Date.now()
+ $('time').textContent='Stopp · 0:00'
+ clock=setInterval(()=>{
+  const s=Math.floor((Date.now()-t)/1000)
+  $('time').textContent='Stopp · '+Math.floor(s/60)+':'+pad(s%60)
+ },500)
+}
+function studio(key){
+ return `<div class="practice stack"><small>Sprechstudio</small>
+ <div class="flex">${mic()}<button id="time" onclick="timer()">${icon('clock')} Zeit messen</button></div>
+ <p class="dim">Audio ist nur hier verfügbar. Für später vor dem Wechsel speichern. Bei fehlendem Mikrofon einfach laut üben.</p>
+ <label>Was fehlte dir? Notiere einen Satz fürs nächste Mal.<textarea placeholder="Meine Notiz …" oninput="S.notes['${key}']=this.value;save()">${esc(S.notes[key]||'')}</textarea></label>
+ <div class="chips">${['Noch unsicher','Mit Hilfe','Frei geschafft'].map((t,j)=>btn(t,`score(this,'${key}',${j})`,S.scores[key]===j?'selected':'')).join('')}</div></div>`
+}
+function score(el,key,n){
+ S.scores[key]=n;save()
+ Array.from(el.parentNode.children).forEach((x,j)=>x.classList.toggle('selected',j===n))
+}
+function partner(i){
+ const l=lessons[i]
+ const prompt=`Quiero practicar español de Ecuador. Mi nivel es ${i<12?'principiante absoluto':i<30?'básico':'básico, con algo de práctica'}. Haz un juego de rol conmigo. Empieza con «${l.dialog[0][0]}». Habla despacio y usa una sola pregunta corta por turno. Espera a que responda. Adapta la siguiente pregunta a mi respuesta. Puedes inspirarte en «${l.dialog[1][0]}» y «${l.dialog[2][0]}». Cambia un detalle para que tenga que improvisar. Si no entiendo, repite con otras palabras. Si digo «ayuda», dame una pista breve en alemán. Tras cinco turnos, corrige en alemán dos errores concretos, dame alternativas naturales en español y pídeme que las repita. Si no hay errores, sugiere dos maneras de sonar más natural.`
+ return hint('Auftrag für ein echtes Gespräch',`<div class="stack"><p>Zeig diese Anleitung einem Sprachpartner oder kopiere sie in einen Sprachchat deiner Wahl. Camino sendet selbst nichts.</p><textarea id="partner" readonly rows="6" lang="es">${prompt}</textarea>${btn('Anleitung kopieren','copyPartner()')}</div>`)
+}
+async function copyPartner(){
+ const field=$('partner')
+ try{await navigator.clipboard.writeText(field.value);notice('Anleitung kopiert.')}
+ catch{field.focus();field.select();notice('Text markiert. Wähle Kopieren auf deinem Gerät.')}
+}
+function free(i){
+ const l=lessons[i]
+ return `<h2>Jetzt mit eigenen Worten</h2><p class="big">${l.task}</p>
+ ${hint('Starthilfe',l.dialog.map(d=>'<p>'+d[2]+'</p>').join(''))}
+ ${studio('l'+i)}${partner(i)}<p class="dim">Hör dich an. War die Botschaft verständlich? Hast du ein eigenes Detail ergänzt? Wiederhole ohne abzulesen, bevor du abschließt.</p>`
+}
+function fieldList(){
+ return `<div class="list">${field.map(([title],i)=>entry(S.fields[i]?icon('check'):pad(i+2),title,'Februar · '+(3+Math.floor(i/4))+' Minuten',`go('feld/${i}')`,S.fields[i]?'ok':'')).join('')}</div>`
+}
+function talk(){
+ return `<div class="narrow stack"><small class="eyebrow">Habla conmigo</small><h1>Gespräche üben</h1>
+ <section class="card forest stack"><small>Ohne Vorbereitung</small><h2>Spontan antworten</h2><p>Antworte auf Spanisch, ohne den Text einzublenden. Eine Rückfrage verändert die Situation.</p>${btn('Überrasch mich '+icon('right'),"go('feld/'+Math.floor(Math.random()*27))",'sun')}</section>
+ <section class="card stack"><h2>Du entscheidest</h2><p>Sechs Dialoge mit unterschiedlichen Verläufen. Deine Wortwahl bestimmt die Reaktion.</p><div class="list">${scenes.map(([name,who,task],i)=>entry(icon('talk'),name,task,`go('szene/${i}')`)).join('')}</div></section>
+ <section class="card stack"><h2>Mit einem Gegenüber</h2><p>Bitte einen Menschen, nur die spanischen Fragen zu lesen und auf deine Antwort mit eigenen Fragen zu reagieren. Allein kannst du die Fragen abspielen. Die App wertet weder deine Aufnahme noch deine Aussprache aus.</p>
+ ${hint('Partnerbriefing auf Spanisch','<p>Háblame en español de Ecuador. Hazme una pregunta a la vez. Espera mi respuesta y pregúntame algo relacionado con lo que acabo de decir. Si me bloqueo, reformula la pregunta con palabras más sencillas. Al final, corrige dos frases mías y pídeme que las diga de nuevo.</p>')}</section>
+ <details class="group" open><summary>8 zusätzliche Reisesituationen</summary><div class="list">${extra.map(([a,b],i)=>entry(pad(i+1),a,b,`go('plus/${i}')`)).join('')}</div></details>
+ <details class="group"><summary>8 Modulchecks</summary><div class="list">${modules.map(([n,,t],m)=>entry(m+1,n,t,`go('check/${m}')`,S.checkpoint[m]?'ok':'')).join('')}</div></details>
+ <details class="group" open><summary>2. – 28. Februar · Freie Gespräche</summary>${fieldList()}</details></div>`
+}
+function fieldPage(i){
+ const [title,a,b,c,d]=field[i]
+ return `<div class="narrow stack">${back('Sprechen','reden')}<small class="eyebrow">${i+2}. Februar · ${3+Math.floor(i/4)} Minuten</small><h1>${title}</h1>
+ <section class="card stack"><p>Erst zuhören und spontan reagieren. Stelle eine eigene Rückfrage, bevor du den zweiten Teil öffnest.</p>
+ ${listen(a,'Erste Frage')}${hint('Text & Aufgabe',reply(a,b))}
+ ${btn('Nächste Frage',`$('twist').hidden=false;this.remove()`)}
+ <div class="note stack" id="twist" hidden>${listen(c,'Rückfrage hören')}${hint('Hilfe',reply(c,d))}</div>
+ ${studio('f'+i)}
+ ${btn('Gespräch abschließen',`S.fields[${i}]=true;save();go('${i===26?'reden':'feld/'+(i+1)}')`,'primary')}</section></div>`
+}
+function extraPage(i){
+ const [name,role,,rule,,,...parts]=extra[i]
+ return `<div class="narrow stack">${back('Sprechen','reden')}<small class="eyebrow">${role}</small><h1>${name}</h1>
+ <section class="card stack"><p>Decke die Antworten erst nach deinem eigenen Versuch auf. Im zweiten Durchgang spielt ihr mit veränderten Details.</p>
+ ${parts.map((p,j)=>{
+ const [q,g,t,a]=p.split('=')
+ return `<div id="p${j}" class="stack" ${j?'hidden':''}><div class="bubble">${reply(q,g)}</div>${t?`<p>${t}</p>${hint('Beispiel',reply(a,''))}${btn('Weiter',`$('p${j+1}').hidden=false;this.remove();$('p${j+1}').scrollIntoView({block:'center'})`)}`:''}</div>`
+ }).join('')}
+ ${hint('Grammatik','<p>'+rule+'</p>')}${studio('x'+i)}</section></div>`
+}
+function checkPage(m){
+ const pool=shuffle(lessons.slice(6*m,6*m+6).map(l=>shuffle(l.dialog)[0])).slice(0,3)
+ return `<div class="narrow stack">${back('Kurs','plan')}<small class="eyebrow">Modulcheck ${m+1}</small><h1>${modules[m][0]}</h1>
+ <section class="card stack"><h2>Ohne Hilfen</h2><p>Hör jede Frage einmal. Antworte jeweils in einem ganzen Satz. Bitte um Wiederholung, falls nötig.</p>
+ ${pool.map(([q,t,a,b],i)=>`<div class="stack">${listen(q,'Frage '+(i+1))}${hint('Auflösen',reply(q,t)+reply(a,b))}</div>`).join('')}
+ <h3>${modules[m][2]}</h3>${studio('m'+m)}
+ <p>Weiter, wenn du mindestens zwei Fragen direkt beantworten, eine Rückfrage stellen und die Aufgabe ohne Vorlage erledigen kannst. Sonst wiederhole das Modul oder versuche neue Fragen.</p>
+ <div class="pair">${btn('Neue Fragen','render()')}${btn('Selbstcheck bestanden',`S.checkpoint[${m}]=true;save();go('heute')`,'primary')}</div></section></div>`
+}
+let queue=[],reviewCount=0
+function cards(){
+ const count=Object.keys(S.cards).length,n=due().length
+ const next=Math.min(...Object.values(S.cards).map(c=>c.due))
+ return `<div class="narrow stack"><small class="eyebrow">Wörter & Sätze</small><h1>Aktiv erinnern</h1>
+ <section class="card stack"><h2>${n} heute fällig</h2><p>${count} im Stapel · ${bookItems.length} verfügbare Karten</p>
+ ${n?link('Wiederholen '+icon('right'),'review'):count?'<p>Nächste Wiederholung am '+fmt(next)+'.</p>'+btn('10 zufällige Karten üben','quickReview()'):link('Erste Lektion beginnen','lektion/0/0')}
+ ${hint('Wann kommt eine Karte zurück?','<p>„Nochmal“ zeigt die Karte nach den übrigen Karten wieder. „Schwer“ plant für morgen. „Gewusst“ verlängert den Abstand auf 1, 3, 7, 14, 30 und 60 Tage. Du entscheidest selbst, ob deine Antwort passt.</p>')}
+ </section>
+ <section class="card stack"><h2>Wörterbuch</h2>
+ <input aria-label="Spanisch oder Deutsch suchen" placeholder="z. B. llave, Schlüssel, Bus …" oninput="filterCards()" id="search">
+ <select aria-label="Kategorie" id="group" onchange="filterCards()"><option value="">Alle Themen</option>${groups.map(([t],i)=>`<option value="g${i}">${t}</option>`).join('')}${lessons.map((l,i)=>`<option value="l${i}">${i+1}. ${l.title}</option>`).join('')}</select>
+ <div id="results" class="stack">${resultList('','')}</div></section></div>`
+}
+function filterCards(limit){$('results').innerHTML=resultList($('search').value,$('group').value,limit)}
+function resultList(query,group,limit=25){
+ const ids=group?(group[0]==='l'?lessons[+group.slice(1)].ids:groups[+group.slice(1)][1]):bookItems.map((_,i)=>i)
+ const hits=ids.filter(i=>fold(bookItems[i].es+' '+bookItems[i].de).includes(fold(query)))
+ return `<div class="spread"><small>${hits.length} Treffer</small>${hits.length?btn('Bis zu 10 hinzufügen','addBatch(['+hits.filter(i=>!S.cards[i]).slice(0,10).join(',')+'])','plain'):''}</div>
+ <div class="list">${hits.slice(0,limit).map(i=>{
+ const x=bookItems[i]
+ return `<div class="row" style="padding:10px 0"><div class="grow">${reply(x.es,x.de)}</div><button aria-label="Karte ${S.cards[i]?'entfernen':'hinzufügen'}" onclick="toggleCard(${i},${limit})" class="icon ${S.cards[i]?'sun':''}">${S.cards[i]?icon('check'):'+'}</button></div>`
+ }).join('')}</div>${hits.length>limit?btn('Mehr anzeigen','filterCards('+(limit+25)+')'):''}`
+}
+function toggleCard(i,limit){
+ if(S.cards[i])delete S.cards[i];else enroll(i)
+ save()
+ const query=$('search').value,group=$('group').value,pos=window.scrollY
+ root.innerHTML=cards()
+ $('search').value=query;$('group').value=group
+ filterCards(limit)
+ window.scrollTo(0,pos)
+}
+function addBatch(ids){
+ if(!ids.length)return notice('Alle Treffer sind schon im Stapel.')
+ ids.forEach(enroll);save();go('review')
+}
+function quickReview(){queue=shuffle(Object.keys(S.cards).map(Number)).slice(0,10);reviewCount=0;go('review')}
+function review(){
+ if(!queue.length){queue=due().slice(0,15);reviewCount=0}
+ return `<div class="narrow stack">${back('Karten','karten')}<div id="review">${reviewBody()}</div></div>`
+}
+const interval=[1,3,7,14,30,60]
+function reviewBody(){
+ if(!queue.length)return `<div class="card stack"><h2>Runde beendet</h2><p>${reviewCount} Karten bearbeitet. ${due().length} noch fällig.</p>${due().length?btn('Nächste Runde','render()','primary'):link('Zur Übersicht','heute')}</div>`
+ const i=queue[0],x=bookItems[i],n=interval[S.cards[i].level]
+ return `<div class="card stack center"><small>${queue.length} übrig · ${x.group}</small><p>Wie sagst du das auf Spanisch?</p><h2>${x.de}</h2><input placeholder="Laut sagen oder tippen …" aria-label="Spanische Antwort" id="recall" onkeydown="if(event.key==='Enter')flip()">
+ ${btn('Auflösen','flip()','primary')}<div id="flipped" class="stack" hidden><div id="match"></div>${reply(x.es,'')}
+ <div class="flex">${btn('Nochmal','rateCard(0)')}${btn('Schwer · 1 Tag','rateCard(1)')}${btn('Gewusst · '+n+(n===1?' Tag':' Tage'),'rateCard(2)','primary')}</div></div></div>`
+}
+function flip(){
+ const v=$('recall').value,a=bookItems[queue[0]].es
+ $('match').textContent=!v?'Vergleiche deine Antwort.':norm(a)===norm(v)?'Genau!':fold(a)===fold(v)?'Prüfe die Akzente.':'Mögliche Lösung'
+ $('flipped').hidden=false
+}
+function rateCard(r){
+ const i=queue.shift(),c=S.cards[i]
+ if(!r){c.level=0;c.due=day();queue.push(i)}
+ else{
+  c.due=day()+(r===1?1:interval[c.level])
+  c.level=r===1?0:Math.min(5,c.level+1);reviewCount++
+ }
+ save();$('review').innerHTML=reviewBody()
+}
+const verbsDB={
+ ser:'soy eres es somos sois son|fui fuiste fue fuimos fuisteis fueron|era eras era éramos erais eran',
+ estar:'estoy estás está estamos estáis están|estuve estuviste estuvo estuvimos estuvisteis estuvieron|estaba estabas estaba estábamos estabais estaban',
+ ir:'voy vas va vamos vais van|fui fuiste fue fuimos fuisteis fueron|iba ibas iba íbamos ibais iban',
+ tener:'tengo tienes tiene tenemos tenéis tienen|tuve tuviste tuvo tuvimos tuvisteis tuvieron|tenía tenías tenía teníamos teníais tenían',
+ hacer:'hago haces hace hacemos hacéis hacen|hice hiciste hizo hicimos hicisteis hicieron|hacía hacías hacía hacíamos hacíais hacían',
+ poder:'puedo puedes puede podemos podéis pueden|pude pudiste pudo pudimos pudisteis pudieron|podía podías podía podíamos podíais podían',
+ querer:'quiero quieres quiere queremos queréis quieren|quise quisiste quiso quisimos quisisteis quisieron|quería querías quería queríamos queríais querían',
+ decir:'digo dices dice decimos decís dicen|dije dijiste dijo dijimos dijisteis dijeron|decía decías decía decíamos decíais decían',
+ venir:'vengo vienes viene venimos venís vienen|vine viniste vino vinimos vinisteis vinieron|venía venías venía veníamos veníais venían',
+ dar:'doy das da damos dais dan|di diste dio dimos disteis dieron|daba dabas daba dábamos dabais daban',
+ saber:'sé sabes sabe sabemos sabéis saben|supe supiste supo supimos supisteis supieron|sabía sabías sabía sabíamos sabíais sabían',
+ ver:'veo ves ve vemos veis ven|vi viste vio vimos visteis vieron|veía veías veía veíamos veíais veían',
+ salir:'salgo sales sale salimos salís salen|salí saliste salió salimos salisteis salieron|salía salías salía salíamos salíais salían'
+}
+for(const v of ['hablar','viajar','estudiar','caminar','tomar','comprar','necesitar','trabajar','escuchar','comer','aprender','beber','vivir','escribir','subir','recibir']){
+ const end=v.slice(-2)
+ const present={ar:'o as a amos áis an',er:'o es e emos éis en',ir:'o es e imos ís en'}[end]
+ const past=end==='ar'?'é aste ó amos asteis aron':'í iste ió imos isteis ieron'
+ const imperfect=end==='ar'?'aba abas aba ábamos abais aban':'ía ías ía íamos íais ían'
+ verbsDB[v]=[present,past,imperfect].map(t=>t.split(' ').map(m=>v.slice(0,-2)+m).join(' ')).join('|')
+}
+const persons=['yo','tú','él / ella / usted','nosotros','vosotros','ellos / ustedes']
+const tenses=['Presente','Indefinido','Imperfecto']
+let vT=0,vName='',vSol=''
+function verbs(){
+ return `<div class="narrow stack">${back('Wissen','buch')}<h1>Verbtraining</h1>
+ <section class="card stack"><div class="pair"><select aria-label="Zeit" onchange="vT=+this.value;newForm()">${tenses.map((t,i)=>`<option value="${i}" ${i===vT?'selected':''}>${t}</option>`).join('')}</select>
+ <select aria-label="Verb" onchange="vName=this.value;newForm()"><option value="">Gemischte Verben</option>${Object.keys(verbsDB).map(v=>`<option ${v===vName?'selected':''}>${v}</option>`).join('')}</select></div>
+ <div id="verbQ" class="stack">${verbQuestion()}</div></section><p>Für Ecuador übst du die Formen von ustedes. Vosotros steht zum Vergleich in der Tabelle.</p></div>`
+}
+function newForm(){$('verbQ').innerHTML=verbQuestion();$('verbIn').focus()}
+function verbQuestion(){
+ const v=vName||shuffle(Object.keys(verbsDB))[0],p=shuffle([0,1,2,3,5])[0]
+ const forms=verbsDB[v].split('|')[vT].split(' ')
+ vSol=forms[p]
+ return `<h2>${persons[p]} · ${v}</h2><input id="verbIn" aria-label="Verbform" placeholder="Verbform …" onkeydown="if(event.key==='Enter')verifyForm()"><div class="pair">${btn('Prüfen','verifyForm()','primary')}${btn('Weiter','newForm()')}</div>
+ <div id="verbFeedback" aria-live="polite"></div>
+ ${hint('Alle Formen',forms.map((s,i)=>`<div class="spread"><p>${persons[i]} · <b>${s}</b></p>${listen(s)}</div>`).join(''))}`
+}
+function verifyForm(){
+ const v=$('verbIn').value
+ $('verbFeedback').textContent=norm(v)===vSol?'Richtig!':fold(v)===fold(vSol)?'Achte auf den Akzent. '+vSol:'Die gesuchte Form ist '+vSol+'.'
+}
+function book(){
+ return `<div class="narrow stack"><small class="eyebrow noprint">Zum Nachschlagen</small><h1>Spanisch kompakt</h1>
+ <div class="pair noprint">${link('Verbtraining '+icon('right'),'verben')}${link('Wörterbuch','karten','')}</div>
+ <div class="noprint stack">
+ ${hint('Aussprache mit Hörbeispielen','<div class="stack">'+pron.map(([t,h,s])=>`<div class="note"><h3>${t}</h3><p>${h}</p>${reply(s,'')}</div>`).join('')+'</div>')}
+ ${hint('Deine vier Sprachbrücken','<div class="stack">'+bridges.map(([t,h])=>`<p><b>${t}</b> · ${h}</p>`).join('')+'</div>')}
+ <input id="query" placeholder="Regel oder Beispiel suchen …" aria-label="Grammatik durchsuchen" oninput="findRef()">
+ <div class="flex">${btn('Alles öffnen',"toggleRef(true)")}${btn('Einklappen',"toggleRef(false)")}${btn('Auswahl drucken',"printRef()")}</div>
+ <p class="dim">Öffne die gewünschten Kapitel, um sie gemeinsam zu drucken oder als PDF zu sichern.</p></div>
+ <div id="chapters" class="stack book">${chapters('')}</div></div>`
+}
+function chapters(q){
+ return ref.filter(s=>fold(s).includes(fold(q))).map(s=>{
+ const [t,...lines]=s.split('\n')
+ return `<details class="group" ${q?'open':''}><summary>${t}</summary>${lines.map(l=>'<p>'+l.replace(/\*\*(.*?)\*\*/g,'<b>$1</b>')+'</p>').join('')}</details>`
+ }).join('')||'Keine Treffer.'
+}
+function findRef(){$('chapters').innerHTML=chapters($('query').value)}
+function toggleRef(b){for(const x of $('chapters').children)x.open=b}
+function printRef(){
+ if(!$('chapters').querySelector('[open]'))return notice('Öffne zuerst ein Kapitel.')
+ window.print()
+}
+function setup(){
+ const saved=Object.keys(S.notes).filter(k=>S.notes[k])
+ return `<div class="narrow stack">${back('Heute','heute')}<h1>Dein Training</h1>
+ <section class="card stack"><h2>Zeit pro Lektion</h2><div class="chips">${[25,60,90].map(t=>btn(t+' Min.',`S.pace=${t};save();render()`,S.pace===t?'selected':'')).join('')}</div>
+ <label>Spanische Stimme · Tempo<select onchange="S.rate=+this.value;save()">${[[.65,'Langsam'],[.87,'Deutlich'],[1,'Normal'],[1.12,'Schnell']].map(([n,t])=>`<option value="${n}" ${n===S.rate?'selected':''}>${t}</option>`).join('')}</select></label>
+ ${listen('Hola, ¿cómo estás? ¿Nos vemos mañana en Quito?','Stimme testen')}
+ <p class="dim">Camino wählt eine spanische Systemstimme, wenn möglich aus Ecuador. Die Stimme kann einen Online-Dienst deines Geräts nutzen. Die Mikrofonaufnahme bleibt lokal.</p>${hint('So nutzt du die Lernzeit',how())}</section>
+ <section class="card stack"><h2>Deine Notizen</h2>${saved.map(k=>`<div class="note"><b>${({l:'Lektion',f:'Februaraufgabe',m:'Modul',x:'Zusatzdialog'})[k[0]]} ${+k.slice(1)+1}</b><p>${esc(S.notes[k])}</p></div>`).join('')||'Im Sprechstudio kannst du Sätze für später notieren.'}</section>
+ <section class="card stack"><h2>Fortschritt mitnehmen</h2><p>Nur in diesem Browser gespeichert. Vor Gerätewechsel oder Update als JSON exportieren. Audiodateien separat speichern.</p>
+ ${btn('Stand exportieren','download()','primary')}<label>Stand importieren<input type="file" accept=".json" onchange="restore(this.files[0])"></label>
+ ${btn('Fortschritt löschen',"if(confirm('Alle Lernstände und Notizen dieses Kurses löschen?')){S=blank();queue=[];save();go('heute')}",'plain')}</section><small>Camino · v0.2.0</small></div>`
+}
+function download(){
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}))
+ a.download='Camino-Stand.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+function validate(o){
+ const dict=x=>x&&Object.getPrototypeOf(x)===Object.prototype
+ if(!dict(o)||o.version!==2||![25,60,90].includes(o.pace)||![.65,.87,1,1.12].includes(o.rate)||!Number.isInteger(o.current)||!lessons[o.current])throw Error()
+ const ok={
+  cards:(k,v)=>/^\d+$/.test(k)&&bookItems[+k]&&dict(v)&&Number.isInteger(v.due)&&v.due>=0&&v.due<100000&&Number.isInteger(v.level)&&v.level>=0&&v.level<=5,
+  steps:(k,v)=>/^\d+-[0-5]$/.test(k)&&v===true,
+  fields:(k,v)=>/^\d+$/.test(k)&&v===true,
+  checkpoint:(k,v)=>/^[0-7]$/.test(k)&&v===true,
+  scores:(k,v)=>/^[lmfx]\d+$/.test(k)&&[0,1,2].includes(v),
+  notes:(k,v)=>/^[lmfx]\d+$/.test(k)&&typeof v==='string'
+ }
+ for(const [key,check] of Object.entries(ok)){
+  if(!dict(o[key])||!Object.entries(o[key]).every(([k,v])=>check(k,v)))throw Error()
+ }
+ return Object.fromEntries(Object.keys(blank()).map(k=>[k,o[k]]))
+}
+async function restore(file){
+ if(!file)return
+ try{
+  const fresh=validate(JSON.parse(await file.text()))
+  if(confirm('Gespeicherten Stand durch diese Datei ersetzen?')){S=fresh;queue=[];save();render();notice('Import abgeschlossen.')}
+ }catch{notice('Kein gültiger Camino-Lernstand für Version 0.2.')}
+}
+window.addEventListener('hashchange',()=>{if(location.hash!=='#review')queue=[];render()})
+window.addEventListener('pagehide',endCapture)
 render()
-</script></html>
+</script>
+</body></html>

@@ -1,0 +1,4 @@
+.openai/
+*.bundle
+*.zip
+.DS_Store
