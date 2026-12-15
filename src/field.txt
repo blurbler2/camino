@@ -1,0 +1,27 @@
+Sin inglés|Preséntate. ¿Qué te trae a Ecuador?|Stell dich vor und erkläre, was dich nach Ecuador führt.|¿Y por qué elegiste este país?|Warum gerade dieses Land?
+La maleta|¿De qué color es su maleta y qué lleva dentro?|Ein Koffer fehlt. Beschreibe Farbe und Inhalt.|Hay dos maletas parecidas. ¿Cómo reconozco la suya?|Woran erkennt man deinen Koffer?
+Una noche más|Lo siento, no hay habitaciones libres.|Du brauchst noch eine Nacht. Handle eine Alternative aus.|¿Le sirve una habitación en otro edificio?|Wäre ein anderes Gebäude in Ordnung?
+Cambio de andén|El bus sale de otra terminal. ¿Necesita indicaciones?|Frag nach dem Weg zum neuen Busbahnhof.|Solo quedan veinte minutos. ¿Qué quiere hacer?|Nur noch zwanzig Minuten. Wie entscheidest du dich?
+El menú|Se acabó el plato del día. ¿Qué le traigo?|Das Tagesgericht ist aus. Frag nach Zutaten und Preis einer Alternative.|¿Lo quiere para llevar o para comer aquí?|Zum Mitnehmen oder hier essen?
+Un favor|¿Me ayudas a preparar la cena?|Bitte beim Kochen um Anweisungen und wiederhole sie.|No tenemos tomates. ¿Qué podemos usar en su lugar?|Was nehmt ihr statt Tomaten?
+Un día entero|Cuéntame cómo fue tu primer día aquí.|Berichte vom Anreisetag mit mindestens fünf Ereignissen.|¿Y qué fue lo más difícil?|Was war am schwierigsten?
+La feria|¿Le doy tres por cinco dólares?|Verhandle Anzahl und Preis, rechne den Gesamtbetrag nach.|Solo aceptamos efectivo. ¿Tiene sencillo?|Hast du Kleingeld?
+Una sorpresa|¿Cómo celebran los cumpleaños en tu familia?|Beschreibe eine Familienfeier und stelle eine Gegenfrage.|¿Qué te gustaría hacer en tu próximo cumpleaños?|Was würdest du beim nächsten Geburtstag gern tun?
+Entre montañas|¿Qué hacemos si empieza a llover?|Plane eine Wanderung mit zwei Wettervarianten.|El sendero está cerrado. ¿Qué propones?|Der Weg ist gesperrt. Was schlägst du vor?
+En dos ruedas|¿Qué tipo de ruta prefieres y por qué?|Vergleiche eine lange und eine kurze Radtour.|Tu amiga está cansada. ¿Cómo cambias el plan?|Eine Freundin ist müde. Ändere den Plan.
+Una llamada|Se corta la llamada. ¿Puedes repetir la dirección?|Diktiere Adresse und Treffzeit in kurzen Gruppen.|Entendí quince, ¿es correcto?|Stimmt die Zahl fünfzehn?
+La invitación|¿Vienes a almorzar el domingo?|Lehne höflich ab und biete einen anderen Termin an.|¿A quién más invitamos?|Wen laden wir noch ein?
+Dos ciudades|¿En qué se parecen Quito y Viena?|Vergleiche zwei Städte anhand von drei Merkmalen.|¿Dónde preferirías vivir un año?|Wo würdest du lieber ein Jahr leben?
+De pequeña|¿Qué hacías de niña durante las vacaciones?|Erzähle von einem typischen Ferientag früher.|¿Recuerdas algo que pasó una sola vez?|Erinnerst du dich an ein einmaliges Ereignis?
+La receta|¿Me enseñas a cocinar algo de tu país?|Erkläre ein Gericht mit Mengen und Reihenfolge.|No tengo horno. ¿Hay otra forma de hacerlo?|Wie geht es ohne Backofen?
+En el trabajo|Explícame tu trabajo sin usar palabras técnicas.|Erkläre deinen Beruf an einem konkreten Beispiel.|¿Qué te gustaría cambiar de tu trabajo?|Was würdest du gern ändern?
+Un malentendido|Pensé que nos veíamos mañana, ¿no era así?|Kläre, wie ein Missverständnis über den Termin entstand.|¿Cómo lo resolvemos ahora?|Was ist jetzt die Lösung?
+La noticia|¿Qué te contó la guía sobre la excursión?|Gib in indirekter Rede Auskunft über eine Änderung.|¿Le preguntaste si nos devuelven el dinero?|Hast du nach der Erstattung gefragt?
+La palabra perdida|Describe algo que usas todos los días sin decir su nombre.|Umschreibe einen Gegenstand. Nenne Form, Material und Zweck.|¿Qué harías si lo perdieras?|Was würdest du bei Verlust tun?
+Un recuerdo|¿Qué lugar de este viaje recomendarías?|Empfiehl einen Ort mit Begründung und einem Nachteil.|¿Y si solo tuviera medio día?|Was, wenn ich nur einen halben Tag hätte?
+Una conversación difícil|Hay un problema con su reserva. ¿Cuándo la hizo?|Reklamiere sachlich und schlage zwei Lösungen vor.|Solo puedo ofrecerle un descuento. ¿Le parece bien?|Reicht dir ein Preisnachlass?
+Historias de viaje|Cuéntame algo que no salió como esperabas.|Erzähle eine Panne mit Rückblick und überraschendem Ende.|¿Qué harías de otra manera ahora?|Was würdest du heute anders machen?
+Tus idiomas|¿Qué te resulta más fácil en español y qué te cuesta?|Vergleiche zwei deiner Sprachen mit Spanisch.|¿Qué consejo me darías para aprender alemán?|Welchen Tipp gibst du mir fürs Deutschlernen?
+El debate|¿Es mejor planificar todo o improvisar un viaje?|Vertritt zwei Minuten lang eine Meinung mit Beispielen.|No estoy de acuerdo. ¿Puedes defender la otra posición?|Kannst du auch die andere Position vertreten?
+La despedida|¿Qué te llevas de nuestra amistad?|Bedanke dich und schlage ein Wiedersehen vor.|Si voy a Viena, ¿qué vamos a hacer juntos?|Was machen wir bei meinem Wienbesuch?
+Sin guion|Cuéntame quién eras antes del viaje y qué ha cambiado.|Erzähle frei über dich, die Reise und was sich verändert hat.|¿Qué sueño te queda por cumplir y cómo lo vas a hacer realidad?|Welchen Traum möchtest du dir noch erfüllen und wie?

@@ -1,0 +1,431 @@
+Ein erstes Hallo|Sich vorstellen|Soy heißt „ich bin“, eres „du bist“. Wie im Albanischen zeigt das Verb die Person. Yo darf wegfallen. In hola bleibt das h stumm, die fünf Vokale klingen klar und kurz.
+Hola, ¿cómo te llamas?|Hallo, wie heißt du?|Me llamo Blerta.|Ich heiße Blerta.
+Mucho gusto. ¿De dónde eres?|Freut mich. Woher kommst du?|Soy de Austria.|Ich komme aus Österreich.
+¿Y dónde vives?|Und wo wohnst du?|Vivo en Viena. ¿Y tú?|Ich wohne in Wien. Und du?
+hola=hallo;mucho gusto=freut mich;de=aus / von;en=in;¿dónde?=wo?
+Yo ___ de Austria.|soy|eres|es
+Hola, me llamo Ana. Soy de Ecuador y vivo en Quito.|Hallo, ich heiße Ana. Ich komme aus Ecuador und wohne in Quito.|Wo wohnt Ana?|Quito|Wien|Cuenca
+Sprich drei Sätze über dich und frag zurück. Wiederhole alles mit einer erfundenen Identität.
+
+Wenn du den Faden verlierst|Verstehen und nachfragen|No steht direkt vor der Verbgruppe. No entiendo heißt „ich verstehe nicht“. Wie frz. pouvez-vous leitet ¿Puede …? eine höfliche Bitte ein. Nach puede steht die Grundform.
+¿Habla español?|Sprechen Sie Spanisch?|Un poco. Estoy aprendiendo.|Ein bisschen. Ich lerne gerade.
+¿Entiende lo que digo?|Verstehen Sie, was ich sage?|No entiendo. ¿Puede repetirlo?|Ich verstehe nicht. Können Sie es wiederholen?
+¿Así está bien?|Ist es so gut?|Más despacio, por favor.|Langsamer, bitte.
+sí=ja;no=nein;gracias=danke;perdón=Entschuldigung;otra vez=noch einmal
+Yo no ___ lo que dice.|entiendo|entender|entiende
+Hablo un poco de inglés. ¿Puede hablar más despacio, por favor?|Ich spreche ein bisschen Englisch. Können Sie bitte langsamer sprechen?|Was sollst du ändern?|Tempo|Lautstärke|Thema
+Unterbrich ein Gespräch höflich. Bitte erst um Wiederholung und dann um langsameres Sprechen.
+
+Sprachen am Frühstückstisch|Regelmäßige Verben|Bei hablar fällt -ar weg. Setze -o für ich, -as für du, -a für er oder sie. Französisch parler hat ein stummes Ende. Hier hört man die Endungen deutlich.
+¿Qué idiomas hablas?|Welche Sprachen sprichst du?|Hablo alemán, albanés, inglés y francés.|Ich spreche Deutsch, Albanisch, Englisch und Französisch.
+¿Estudias español?|Lernst du Spanisch?|Sí, estudio todos los días.|Ja, ich lerne jeden Tag.
+¿Con quién practicas?|Mit wem übst du?|Practico con una amiga.|Ich übe mit einer Freundin.
+el idioma=die Sprache;hablar=sprechen;estudiar=lernen / studieren;con=mit;cada día=jeden Tag
+¿Tú ___ francés?|hablas|hablo|habla
+Me llamo Luis. Hablo español y estudio alemán con mi hermano.|Ich heiße Luis. Ich spreche Spanisch und lerne Deutsch mit meinem Bruder.|Welche Sprache lernt Luis?|Deutsch|Spanisch|Englisch
+Nenne deine Sprachen. Frag dein Gegenüber, was es lernt und mit wem es übt.
+
+Eins, zwei, drei …|Zahlen und Alter|Wie frz. avoir steht tener beim Alter. Tengo heißt ich habe, tienes du hast. Übe 0–10 einzeln. Für 21–29 verbindest du veinti mit der Einerzahl, ab 31 mit y.
+¿Cuántos años tienes?|Wie alt bist du?|Tengo treinta y dos años.|Ich bin zweiunddreißig.
+¿Cuál es tu número?|Wie lautet deine Nummer?|Es el cero nueve ocho, dos tres uno.|Es ist null neun acht, zwei drei eins.
+¿Me lo repites?|Wiederholst du es mir?|Claro, cero nueve ocho, dos tres uno.|Klar, null neun acht, zwei drei eins.
+cero=null;uno=eins;dos=zwei;tres=drei;cuatro=vier;cinco=fünf;seis=sechs;siete=sieben;ocho=acht;nueve=neun;diez=zehn
+Yo ___ treinta años.|tengo|soy|estoy
+Mi habitación es la doscientos cinco. Repito, dos cero cinco.|Mein Zimmer ist die 205. Ich wiederhole, zwei null fünf.|Welche Zimmernummer hörst du?|205|250|225
+Lies eine beliebige sechsstellige Zahl vor. Nenne dein tatsächliches Alter und frage nach dem Alter einer Freundin.
+
+Was steckt im Rucksack?|Artikel und Dinge|Un und una entsprechen ungefähr frz. un und une. Für bekannte Dinge sagst du el oder la. Im Plural los oder las. Das Geschlecht immer mitlernen, auch wenn Französisch abweicht.
+¿Qué llevas en la mochila?|Was hast du im Rucksack?|Llevo una botella y un libro.|Ich habe eine Flasche und ein Buch dabei.
+¿Tienes el pasaporte?|Hast du den Reisepass?|Sí, aquí está.|Ja, hier ist er.
+¿Y las llaves?|Und die Schlüssel?|Están en el bolsillo.|Sie sind in der Tasche.
+la mochila=der Rucksack;la botella=die Flasche;el libro=das Buch;la llave=der Schlüssel;el bolsillo=die Kleidertasche;el pasaporte=der Reisepass
+Llevo ___ mochila.|una|un|unos
+Tengo el libro y las llaves, pero no tengo el pasaporte.|Ich habe das Buch und die Schlüssel, aber nicht den Reisepass.|Was fehlt?|Pass|Buch|Schlüssel
+Zeige auf fünf Dinge. Nenne jedes mit Artikel und sage, welche zwei du mitnimmst.
+
+Am Flughafen|Erstes Gespräch ohne Skript|¿Cuánto tiempo? fragt nach der Dauer. Para + Infinitiv nennt den Zweck. Lerne vengo als Ganzes, es ist die unregelmäßige Ich-Form von venir. Sprechen Sie Fremde zunächst mit usted an.
+Buenos días. ¿De dónde viene?|Guten Tag. Woher kommen Sie?|Vengo de Viena.|Ich komme aus Wien.
+¿Cuál es el motivo de su viaje?|Was ist der Grund Ihrer Reise?|Vengo de vacaciones.|Ich bin im Urlaub hier.
+¿Cuánto tiempo se queda?|Wie lange bleiben Sie?|Me quedo tres semanas.|Ich bleibe drei Wochen.
+el viaje=die Reise;las vacaciones=der Urlaub;la semana=die Woche;venir=kommen;quedarse=bleiben
+___ de vacaciones. (venir, yo)|Vengo|Vienes|Venir
+Buenas tardes. Su vuelo a Quito sale de la puerta siete, no de la cinco.|Guten Tag. Ihr Flug nach Quito geht von Gate sieben, nicht fünf.|Zu welchem Gate gehst du?|7|5|2
+Stell dich 45 Sekunden lang vor. Nenne Herkunft, Sprachen, Reisegrund und Dauer. Bitte einmal um Wiederholung.
+
+Das Taxi nach Quito|Richtung und Ziel|A zeigt die Richtung. A + el verschmilzt zu al, wie französisch à + le zu au. Vor la bleibt a stehen. Voy a la plaza, aber voy al hotel. Ir ist unregelmäßig.
+Buenas tardes, ¿a dónde le llevo?|Guten Tag, wohin darf ich Sie fahren?|Al centro histórico, por favor.|In die Altstadt, bitte.
+¿A qué parte del centro?|Wohin genau im Zentrum?|Voy a la Plaza Grande.|Ich fahre zur Plaza Grande.
+¿Tiene prisa?|Haben Sie es eilig?|No, ¿cuánto cuesta más o menos?|Nein, wie viel kostet es ungefähr?
+el centro=das Zentrum;la plaza=der Platz;la calle=die Straße;la carrera=die Taxifahrt;la prisa=die Eile
+Voy ___ hotel.|al|a el|a la
+Hay mucho tráfico. Vamos por otra calle y llegamos en veinte minutos.|Es ist viel Verkehr. Wir nehmen eine andere Straße und kommen in zwanzig Minuten an.|Wann kommt ihr an?|In 20 Minuten|In 12 Minuten|In 30 Minuten
+Bestelle ein Taxi für zwei Personen. Ändere das Ziel von einem Hotel zu einem Platz und frage nach dem Preis.
+
+Ein Zimmer finden|Hay oder está|Hay wie frz. il y a führt etwas ein. Mit está suchst du etwas Bestimmtes, mit están mehrere Dinge. Es geht darum, ob etwas existiert oder wo es liegt.
+¿Tiene una reserva?|Haben Sie reserviert?|No, ¿hay una habitación libre?|Nein, ist ein Zimmer frei?
+¿Para cuántas noches?|Für wie viele Nächte?|Para dos noches, por favor.|Für zwei Nächte, bitte.
+Aquí tiene la llave.|Hier ist der Schlüssel.|Gracias. ¿Dónde está el ascensor?|Danke. Wo ist der Aufzug?
+la habitación=das Zimmer;la reserva=die Reservierung;la noche=die Nacht;libre=frei;el ascensor=der Aufzug
+¿Dónde ___ las habitaciones?|están|está|hay
+Hay una habitación en el primer piso, pero el ascensor no funciona.|Es gibt ein Zimmer im ersten Stock, aber der Aufzug funktioniert nicht.|Was funktioniert nicht?|Aufzug|Tür|Dusche
+Frag nach einem Zimmer für drei Nächte, dann nach der Lage des Zimmers und dem Aufzug.
+
+Einmal um den Block|Wegbeschreibungen|Lerne ganze Ortsgruppen. Al lado de heißt neben, enfrente de gegenüber. De + el wird zu del. Siga und gire sind höfliche Anweisungen. Hör zuerst auf die Richtung.
+¿Qué busca?|Was suchen Sie?|Busco una farmacia.|Ich suche eine Apotheke.
+¿Ve la iglesia?|Sehen Sie die Kirche?|Sí, ¿sigo todo recto?|Ja, gehe ich geradeaus weiter?
+Gire a la derecha ahí.|Biegen Sie dort rechts ab.|¿Está al lado del banco?|Ist sie neben der Bank?
+a la izquierda=nach links;a la derecha=nach rechts;la esquina=die Ecke;la cuadra=der Straßenblock;la farmacia=die Apotheke;el banco=die Bank
+Está al lado ___ banco.|del|de el|al
+Siga dos cuadras y gire a la izquierda. La farmacia está enfrente de la iglesia.|Gehen Sie zwei Blocks weiter und biegen Sie links ab. Die Apotheke liegt gegenüber der Kirche.|Wohin nach zwei Blocks?|Links|Rechts|Geradeaus
+Beschreibe den Weg vom Hotel zur Apotheke in drei Schritten. Lass dir die letzte Richtung bestätigen.
+
+Wie spät ist es?|Uhrzeiten|Es la una, aber son las dos. Ein Termin beginnt a la una oder a las dos. Y media bedeutet eine halbe Stunde nach der vollen Stunde. Las ocho y media ist also halb neun.
+¿Qué hora es?|Wie spät ist es?|Son las ocho y media.|Es ist halb neun.
+¿A qué hora abre el museo?|Wann öffnet das Museum?|Abre a las nueve.|Es öffnet um neun.
+¿Vamos ahora o más tarde?|Gehen wir jetzt oder später?|Mejor en quince minutos.|Lieber in fünfzehn Minuten.
+ahora=jetzt;luego=später;temprano=früh;tarde=spät;el cuarto=das Viertel;el minuto=die Minute
+El museo abre a ___ una.|la|las|los
+Son las diez menos cuarto. La visita empieza a las diez y cuarto.|Es ist Viertel vor zehn. Die Besichtigung beginnt um Viertel nach zehn.|Wann beginnt die Besichtigung?|10 Uhr 15|9 Uhr 45|10 Uhr 45
+Sag die aktuelle Uhrzeit. Schlage drei Treffzeiten vor, darunter eine mit Viertel nach und eine mit halb.
+
+Am Busbahnhof|Fragewörter|Qué fragt nach einer Sache, cuándo nach Zeit, dónde nach Ort und cuánto nach Menge. Cuántos und cuántas passen sich an. Fragewörter tragen auch in indirekten Fragen einen Akzent.
+¿Para dónde viaja?|Wohin reisen Sie?|A Latacunga. ¿A qué hora sale el bus?|Nach Latacunga. Wann fährt der Bus?
+¿Cuántos pasajes necesita?|Wie viele Fahrkarten brauchen Sie?|Dos, por favor. ¿De qué andén sale?|Zwei, bitte. Von welchem Bussteig fährt er ab?
+Del cinco. ¿Lleva equipaje?|Von Nummer fünf. Haben Sie Gepäck?|Solo llevo una mochila pequeña.|Ich habe nur einen kleinen Rucksack dabei.
+el pasaje=die Fahrkarte;el andén=der Bussteig;el equipaje=das Gepäck;salir=abfahren;la parada=die Haltestelle
+¿Cuántos ___ necesita?|pasajes|pasaje|mochilas
+El bus de las once está lleno. Hay puestos en el de las doce y media.|Der Bus um elf ist voll. Um halb eins gibt es Plätze.|Wann kannst du fahren?|12 Uhr 30|11 Uhr|12 Uhr
+Kauf eine Fahrkarte für morgen. Erkundige dich nach Abfahrtszeit, Bussteig und Gepäck.
+
+Eine Haltestelle zu weit|Höflich um Hilfe bitten|Poder ändert den Stamm. Puedo für ich, puede für Sie, podemos für wir. Die zweite Tätigkeit bleibt in der Grundform. Me vor puede zeigt, wem geholfen wird.
+¿Necesita ayuda?|Brauchen Sie Hilfe?|Sí, ¿me puede ayudar?|Ja, können Sie mir helfen?
+¿Dónde quiere bajarse?|Wo möchten Sie aussteigen?|En el mercado. ¿Ya pasamos por ahí?|Am Markt. Sind wir schon daran vorbeigefahren?
+Sí, hace un momento.|Ja, gerade eben.|¿Puedo bajar en la próxima parada?|Kann ich an der nächsten Haltestelle aussteigen?
+bajar=aussteigen;subir=einsteigen;la ayuda=die Hilfe;el mercado=der Markt;la próxima parada=die nächste Haltestelle
+¿Me puede ___?|ayudar|ayuda|ayudo
+Bájese en la próxima parada. Para volver, tome el bus al otro lado de la calle.|Steigen Sie an der nächsten Haltestelle aus. Für die Rückfahrt nehmen Sie den Bus auf der anderen Straßenseite.|Wo fährt der Bus zurück?|Gegenüber|An derselben Stelle|Im Zentrum
+Du bist im falschen Bus. Erkläre dein Ziel, frage nach dem Ausstieg und wiederhole die Wegbeschreibung in eigenen Worten.
+
+Frühstück in der Altstadt|Bestellen mit dar|Dar bedeutet geben. Doy heißt ich gebe, da bedeutet er oder sie gibt bzw. Sie geben. ¿Me da …, por favor? ist eine nützliche Bestellform. Steigere von einem Getränk zur ganzen Bestellung.
+¿Qué le sirvo?|Was darf es sein?|¿Me da un café con leche, por favor?|Einen Milchkaffee, bitte.
+¿Cómo quiere los huevos?|Wie möchten Sie die Eier?|Revueltos, por favor.|Als Rührei, bitte.
+¿Algo más?|Sonst noch etwas?|Sí, un jugo de mora sin azúcar.|Ja, einen Brombeersaft ohne Zucker.
+el desayuno=das Frühstück;el pan=das Brot;el huevo=das Ei;la leche=die Milch;el jugo=der Saft;sin=ohne
+¿Me ___ un café? (dar, usted)|da|das|doy
+El desayuno incluye pan, fruta y café. El jugo se paga aparte.|Zum Frühstück gehören Brot, Obst und Kaffee. Der Saft kostet extra.|Was kostet extra?|Saft|Obst|Kaffee
+Bestelle für zwei Personen. Eine möchte Kaffee ohne Milch, die andere Saft ohne Zucker.
+
+Was schmeckt dir?|Gustar|Gustar funktioniert wie deutsches gefallen und frz. plaire. Das, was gefällt, bestimmt die Verbform. Me gusta el café, me gustan las frutas. Bei einer Tätigkeit bleibt gusta.
+¿Te gusta la comida ecuatoriana?|Magst du das ecuadorianische Essen?|Sí, me gusta mucho.|Ja, sehr.
+¿Y qué te gusta más?|Und was magst du am liebsten?|Me encantan las empanadas.|Ich liebe Empanadas.
+¿Quieres probar el ají?|Möchtest du die Chilisauce probieren?|Solo un poquito, gracias.|Nur ein bisschen, danke.
+la comida=das Essen;el ají=die Chili / Chilisauce;probar=probieren;picante=scharf;dulce=süß;salado=salzig
+Me ___ las empanadas.|gustan|gusta|gusto
+A mí me gusta el ají, pero a mi hermana no le gusta nada picante.|Ich mag Chili, aber meine Schwester mag gar nichts Scharfes.|Wer mag kein scharfes Essen?|Die Schwester|Die Sprecherin|Beide
+Nenne ein Gericht und zwei Zutaten, die dir schmecken, und eine Tätigkeit, die du magst. Frage zurück.
+
+Mittagsmenü mit Rückfragen|Verneinung und Zutaten|No vor dem Verb verneint. Nach no kannst du nada und ningún ergänzen. No como nada de carne heißt ich esse überhaupt kein Fleisch. Lleva fragt hier nach Zutaten.
+¿Ya sabe qué va a pedir?|Wissen Sie schon, was Sie bestellen werden?|¿Qué lleva la sopa?|Was ist in der Suppe?
+Lleva pollo y papas.|Sie enthält Huhn und Kartoffeln.|No como carne. ¿Hay otra opción?|Ich esse kein Fleisch. Gibt es eine andere Möglichkeit?
+Tenemos arroz con verduras.|Wir haben Reis mit Gemüse.|Perfecto. Eso, por favor.|Perfekt. Das bitte.
+el almuerzo=das Mittagessen;el pollo=das Huhn;la carne=das Fleisch;las papas=die Kartoffeln;el arroz=der Reis;las verduras=das Gemüse
+No como ___ de carne.|nada|nadie|nunca de
+Hoy tenemos sopa de pescado o ensalada. La ensalada viene con queso.|Heute gibt es Fischsuppe oder Salat. Zum Salat gibt es Käse.|Was ist beim Salat dabei?|Käse|Fisch|Huhn
+Frag nach Zutaten, schließe eine aus und bestelle eine Alternative. Wechsel danach die Rolle.
+
+Am Obststand|Mengen und Preise|Cuesta für eine Einheit, cuestan für mehrere. Bei una libra de moras zählt die Einheit. Medio oder media stimmt mit dem Nomen überein. In Ecuador hörst du oft ¿A cómo está …?
+¿Qué le doy?|Was darf ich Ihnen geben?|¿A cómo está la libra de mora?|Was kostet das Pfund Brombeeren?
+A dos dólares. ¿Cuánto le pongo?|Zwei Dollar. Wie viel darf es sein?|Media libra, por favor.|Ein halbes Pfund, bitte.
+¿Le doy una funda?|Soll ich Ihnen eine Tüte geben?|No, gracias. Ya tengo una.|Nein, danke. Ich habe schon eine.
+la libra=das Pfund;la mora=die Brombeere;la funda=die Tüte;el kilo=das Kilo;la fruta=das Obst;el precio=der Preis
+¿Cuánto ___ dos kilos?|cuestan|cuesta|cuesto
+Un kilo cuesta tres dólares. Dos kilos se los dejo en cinco.|Ein Kilo kostet drei Dollar. Zwei Kilo gebe ich Ihnen für fünf.|Was zahlst du für zwei Kilo?|5 Dollar|3 Dollar|6 Dollar
+Kaufe drei Obstsorten in verschiedenen Mengen. Frag nach einem anderen Preis und dem Gesamtbetrag.
+
+Das passt mir gut|Farben und Größen|Viele Adjektive passen ihre Endung an. Rojo, roja, rojos, rojas. Verde bleibt im Singular für beide Geschlechter gleich. Anders als im Deutschen steht die Farbe meist hinter dem Nomen.
+¿Busca algo en especial?|Suchen Sie etwas Bestimmtes?|Busco una chaqueta negra.|Ich suche eine schwarze Jacke.
+¿Qué talla usa?|Welche Größe tragen Sie?|La mediana. ¿Me la puedo probar?|Medium. Kann ich sie anprobieren?
+¿Cómo le queda?|Wie passt sie Ihnen?|Me queda un poco grande.|Sie ist mir ein bisschen zu groß.
+la chaqueta=die Jacke;la talla=die Größe;pequeño=klein;grande=groß;negro=schwarz;rojo=rot;verde=grün
+Quiero dos chaquetas ___. (rot)|rojas|rojos|roja
+La azul solo queda en talla grande. La negra sí la tenemos en mediana.|Die blaue gibt es nur noch in groß. Die schwarze haben wir in Medium.|Welche Jacke gibt es in Medium?|Schwarz|Blau|Beide
+Beschreibe deine Kleidung mit Farbe und Größe. Bitte um eine andere Größe und begründe warum.
+
+Die Rechnung stimmt nicht|Vergleichen und korrigieren|Más … que heißt mehr als. Für eine korrigierte Alternative nutzt du no … sino …, ähnlich dem deutschen sondern. Para mí und para usted unterscheiden die Rechnungen.
+¿Todo bien con la cuenta?|Stimmt alles mit der Rechnung?|Creo que hay un error.|Ich glaube, es gibt einen Fehler.
+¿Qué pasó?|Was ist passiert?|Pedí un café, no dos.|Ich habe einen Kaffee bestellt, nicht zwei.
+Tiene razón. ¿Cómo desea pagar?|Sie haben recht. Wie möchten Sie bezahlen?|En efectivo. ¿Tiene cambio para veinte?|Bar. Können Sie auf zwanzig herausgeben?
+la cuenta=die Rechnung;el vuelto=das Wechselgeld;la tarjeta=die Karte;el efectivo=das Bargeld;el error=der Fehler;pagar=bezahlen
+No son dos cafés, ___ uno.|sino|pero que|porque
+Disculpe, ya corregí la cuenta. Son catorce dólares y aquí tiene seis de vuelto.|Entschuldigung, ich habe die Rechnung korrigiert. Es sind vierzehn Dollar und hier sind sechs zurück.|Wie viel bekommst du zurück?|6 Dollar|14 Dollar|20 Dollar
+Spiele den ganzen Restaurantbesuch in 90 Sekunden. Bestelle, stelle eine Rückfrage, korrigiere einen Fehler und bezahle.
+
+Bei Freunden ankommen|Ser und estar|Ser beschreibt unter anderem Herkunft und Identität, estar den aktuellen Zustand oder Standort. Soy tranquila – ich bin ein ruhiger Mensch. Estoy tranquila – ich bin gerade gelassen. Wie frz. être kann beides „sein“ heißen.
+¡Qué gusto verte! ¿Cómo estás?|Schön, dich zu sehen! Wie geht’s?|Estoy un poco cansada, pero feliz.|Ich bin etwas müde, aber glücklich.
+¿Es tu primera vez aquí?|Bist du zum ersten Mal hier?|Sí, es mi primera vez en Ecuador.|Ja, zum ersten Mal in Ecuador.
+¿Quieres descansar?|Möchtest du dich ausruhen?|Luego, gracias. ¿Te ayudo en algo?|Später, danke. Kann ich dir helfen?
+cansada=müde (weiblich);feliz=glücklich;descansar=sich ausruhen;la primera vez=das erste Mal;la casa=das Haus
+Hoy ___ cansada.|estoy|soy|tengo
+Soy de Cuenca, pero esta semana estoy en casa de mis abuelos en Quito.|Ich komme aus Cuenca, aber diese Woche bin ich bei meinen Großeltern in Quito.|Wo ist die Person gerade?|Quito|Cuenca|Wien
+Beschreibe, wie du normalerweise bist, wie du dich heute fühlst und wo du gerade bist. Biete Hilfe an.
+
+Fotos aus Wien|Familie und Besitz|Mi und tu werden vor mehreren Dingen zu mis und tus. Su kann Ihr, sein oder ihr bedeuten. Mit de + Name machst du es eindeutig. Anders als bei frz. mon und ma spielt das Geschlecht bei mi keine Rolle.
+¿Quiénes son los de la foto?|Wer sind die Leute auf dem Foto?|Son mis padres y mi hermana.|Das sind meine Eltern und meine Schwester.
+¿Viven cerca de ti?|Wohnen sie in deiner Nähe?|Mi hermana sí. Mis padres viven lejos.|Meine Schwester schon. Meine Eltern wohnen weit weg.
+¿Y este perro de quién es?|Und wem gehört dieser Hund?|Es de una amiga mía.|Er gehört einer Freundin von mir.
+los padres=die Eltern;la hermana=die Schwester;el hermano=der Bruder;la pareja=der Partner / die Partnerin;cerca=nah;lejos=weit weg
+Son ___ padres. (meine)|mis|mi|míos
+Mi hermano vive lejos. Mi prima y yo vivimos en la misma calle.|Mein Bruder wohnt weit weg. Meine Cousine und ich wohnen in derselben Straße.|Wer wohnt in der Nähe?|Die Cousine|Der Bruder|Niemand
+Nimm ein Foto und stell drei Menschen vor. Sag, wo sie wohnen und wie du sie kennst.
+
+Wovon lebst du?|Verben auf -er und -ir|Wie bei vivir und comer ist die Ich-Form auf -o, die Du-Form auf -es. Bei wir hörst du den Unterschied. Vivimos, comemos. Trabajar en nennt die Branche, de den Beruf.
+¿A qué te dedicas?|Was machst du beruflich?|Trabajo en informática.|Ich arbeite in der IT.
+¿Y qué haces exactamente?|Und was machst du genau?|Desarrollo aplicaciones y escribo código.|Ich entwickle Apps und schreibe Code.
+¿Trabajas desde casa?|Arbeitest du von zu Hause?|A veces. También voy a la oficina.|Manchmal. Ich fahre auch ins Büro.
+el trabajo=die Arbeit;la oficina=das Büro;escribir=schreiben;aprender=lernen;el equipo=das Team;a veces=manchmal
+Nosotros ___ en Viena. (vivir)|vivimos|vivemos|viven
+Trabajo en una escuela. Mis compañeros y yo comemos juntos los viernes.|Ich arbeite an einer Schule. Freitags essen meine Kollegen und ich zusammen.|Wann essen alle zusammen?|Freitags|Jeden Tag|Montags
+Erkläre deinen Beruf ohne Fachbegriffe. Frag eine andere Person, was sie macht und was ihr daran gefällt.
+
+Ein ganz normaler Tag|Reflexive Verben|Wie frz. je me lève nutzt du me levanto. Für du wird es te levantas, für wir nos levantamos. Nach dem Aufstehen folgt después, vor dem Schlafengehen antes de dormir.
+¿A qué hora te levantas?|Wann stehst du auf?|Me levanto a las siete.|Ich stehe um sieben auf.
+¿Qué haces después?|Was machst du danach?|Me ducho y preparo el desayuno.|Ich dusche und mache Frühstück.
+¿Te acuestas temprano?|Gehst du früh ins Bett?|No, me acuesto bastante tarde.|Nein, ziemlich spät.
+levantarse=aufstehen;ducharse=duschen;acostarse=ins Bett gehen;después=danach;antes=vorher;siempre=immer
+¿A qué hora ___ levantas?|te|me|se
+Los domingos me levanto tarde. Antes de desayunar, salgo a caminar.|Sonntags stehe ich spät auf. Vor dem Frühstück gehe ich spazieren.|Was passiert vor dem Frühstück?|Spazieren gehen|Kochen|Arbeiten
+Beschreibe deinen Alltag in fünf Schritten. Ändere ihn für einen Sonntag im Urlaub.
+
+Ein freier Nachmittag|Stammwechsel|Bei querer wird e zu ie, bei poder o zu ue. Die wir-Form behält oft den ursprünglichen Vokal. Quiero, quieres, queremos. Puedo, puedes, podemos. Nach beiden folgt die Grundform.
+¿Quieres salir esta tarde?|Willst du heute Nachmittag ausgehen?|Sí, ¿qué podemos hacer?|Ja, was können wir machen?
+¿Prefieres ir al cine o al parque?|Willst du lieber ins Kino oder in den Park?|Prefiero ir al parque.|Ich gehe lieber in den Park.
+¿Puedes a las cuatro?|Kannst du um vier?|A las cuatro no puedo. ¿A las cinco?|Um vier kann ich nicht. Um fünf?
+querer=wollen;poder=können;preferir=bevorzugen;el parque=der Park;el cine=das Kino;esta tarde=heute Nachmittag
+Nosotros ___ ir al parque. (querer)|queremos|quieremos|quieren
+No puedo el sábado por la mañana. ¿Qué tal el domingo después de almorzar?|Samstagvormittag kann ich nicht. Wie wäre Sonntag nach dem Mittagessen?|Welcher Ersatztermin wird vorgeschlagen?|Sonntagnachmittag|Samstagvormittag|Sonntagmorgen
+Lehne einen Vorschlag freundlich ab. Biete zwei Alternativen an und einige dich mit deinem Gegenüber auf eine Zeit.
+
+Am Familientisch|Gespräche weiterführen|Porque leitet eine Begründung ein. ¿Por qué? fragt nach ihr. Verbinde einen Gedanken mit pero und stell eine echte Anschlussfrage. Kurze Reaktionen wie ¿En serio? geben dir Zeit.
+¿Qué te gusta hacer en tu tiempo libre?|Was machst du gern in deiner Freizeit?|Me gusta salir en bici porque me relaja.|Ich fahre gern Rad, weil es mich entspannt.
+¿Sales incluso cuando llueve?|Fährst du sogar, wenn es regnet?|A veces, pero prefiero el sol.|Manchmal, aber ich mag Sonne lieber.
+Aquí salimos los domingos.|Hier fahren wir sonntags.|¡Qué chévere! ¿Por dónde van?|Wie cool! Wo fahrt ihr entlang?
+el tiempo libre=die Freizeit;la bici=das Fahrrad;la lluvia=der Regen;el sol=die Sonne;¿en serio?=wirklich;¿por qué?=warum
+Voy en bici ___ me gusta.|porque|por qué|pero que
+A mi padre le encanta caminar, pero yo prefiero nadar porque me relaja.|Mein Vater wandert sehr gern, aber ich schwimme lieber, weil es mich entspannt.|Was bevorzugt die sprechende Person?|Schwimmen|Wandern|Radfahren
+Sprich zwei Minuten über Alltag, Beruf und Hobbys. Stell drei Rückfragen. Reagiere auf eine unerwartete Gemeinsamkeit.
+
+Morgen zum Cotopaxi|Pläne mit ir a|Wie frz. aller + Infinitiv, aber mit a dazwischen. Voy a salir, vas a salir, vamos a salir. Im Gespräch meint vamos a oft auch einen Vorschlag.
+¿Qué van a hacer mañana?|Was macht ihr morgen?|Vamos a caminar hasta la laguna.|Wir wollen bis zur Lagune wandern.
+¿Van a salir temprano?|Geht ihr früh los?|Sí, vamos a salir a las seis.|Ja, um sechs.
+¿Y tú qué vas a llevar?|Und was nimmst du mit?|Voy a llevar agua y algo de comer.|Ich nehme Wasser und etwas zu essen mit.
+mañana=morgen;la mañana=der Vormittag;la laguna=der Bergsee;el sendero=der Wanderweg;hasta=bis;caminar=gehen / wandern
+Vamos ___ salir temprano.|a|en|de
+Mañana vamos a visitar la laguna, pero primero vamos a pasar por la casa de Ana.|Morgen besuchen wir die Lagune, aber zuerst fahren wir bei Ana vorbei.|Wohin geht es zuerst?|Zu Ana|Zur Lagune|Ins Dorf
+Plane eine kleine Wanderung. Sag, wann ihr startet, wohin ihr geht und was jede Person mitnimmt.
+
+Nebel über den Anden|Wetter und Bedingungen|Hace frío, hay niebla, está nublado und llueve sind verschiedene Muster. Nach si für eine realistische Bedingung steht Präsens. Si llueve, volvemos. Si ohne Akzent heißt falls, sí heißt ja.
+¿Qué tiempo hace arriba?|Wie ist das Wetter oben?|Hace frío y hay mucha niebla.|Es ist kalt und sehr neblig.
+¿Qué hacemos si llueve?|Was machen wir, wenn es regnet?|Si llueve, volvemos al pueblo.|Wenn es regnet, kehren wir ins Dorf zurück.
+¿Y si sale el sol?|Und wenn die Sonne herauskommt?|Entonces seguimos un poco más.|Dann gehen wir noch ein Stück weiter.
+la niebla=der Nebel;el viento=der Wind;el pueblo=das Dorf;nublado=bewölkt;llover=regnen;volver=zurückkehren
+Si ___, volvemos. (llover)|llueve|lloverá|llover
+Por la mañana hace sol, pero por la tarde puede llover. Mejor salimos temprano.|Vormittags scheint die Sonne, aber nachmittags kann es regnen. Wir starten besser früh.|Wann könnte es regnen?|Nachmittags|Vormittags|Nur nachts
+Beschreibe das Wetter vor deinem Fenster. Gib einen Plan für Sonne und einen für Regen an.
+
+Ein Rad in Baños|Direkte Objektpronomen|Wie frz. je la prends steht la vor dem konjugierten Verb. Bei zwei Verben hast du oft die Wahl zwischen la puedo probar und puedo probarla. La ersetzt hier la bicicleta, lo wäre etwa el casco.
+¿Qué tipo de bicicleta busca?|Was für ein Fahrrad suchen Sie?|Busco una bicicleta de montaña.|Ich suche ein Mountainbike.
+¿Quiere probar esta?|Möchten Sie dieses ausprobieren?|Sí, ¿puedo probarla aquí?|Ja, kann ich es hier ausprobieren?
+¿Necesita un casco?|Brauchen Sie einen Helm?|Sí, ¿lo tienen en otra talla?|Ja, haben Sie ihn in einer anderen Größe?
+el casco=der Helm;la bicicleta=das Fahrrad;los frenos=die Bremsen;alquilar=mieten;devolver=zurückgeben;la montaña=der Berg
+La bici es roja. Quiero probar___.|la|lo|le
+La bicicleta cuesta doce dólares al día. El casco está incluido, pero el candado cuesta dos dólares más.|Das Rad kostet zwölf Dollar täglich. Der Helm ist dabei, das Schloss kostet zwei Dollar extra.|Was kostet extra?|Schloss|Helm|Probefahrt
+Miete ein Rad. Frage nach Helm, Schloss und Rückgabe. Ersetze zwei Gegenstände durch Pronomen.
+
+Wie lange noch?|Dauer und Verpflichtung|Tener que + Infinitiv bindet die Pflicht an eine Person. Hay que + Infinitiv meint man muss. Desde hace beschreibt eine andauernde Zeitspanne, wie frz. depuis. Hace dos horas allein kann vor zwei Stunden heißen.
+¿Cuánto falta para llegar?|Wie lange dauert es noch bis zum Ziel?|Tenemos que caminar media hora más.|Wir müssen noch eine halbe Stunde gehen.
+¿Hay que cruzar el río?|Muss man den Fluss überqueren?|Sí, hay que pasar por el puente.|Ja, man muss über die Brücke.
+¿Desde cuándo están aquí?|Seit wann seid ihr hier?|Estamos aquí desde hace dos días.|Wir sind seit zwei Tagen hier.
+el puente=die Brücke;el río=der Fluss;cruzar=überqueren;faltar=fehlen;desde=seit;la hora=die Stunde
+Tenemos ___ cruzar el río.|que|a|de que
+Llevamos dos horas caminando y todavía falta una hora para llegar al puente.|Wir gehen seit zwei Stunden und bis zur Brücke dauert es noch eine Stunde.|Wie lange noch bis zur Brücke?|Eine Stunde|Zwei Stunden|Drei Stunden
+Sag, wie lange du schon unterwegs bist, wie lange du noch brauchst und was du vor der Rückfahrt erledigen musst.
+
+Anruf aus Tena|Gerade im Gange|Estar + Gerundium entspricht oft englisch be doing. -ar wird zu -ando, -er und -ir zu -iendo. Estoy comiendo. Einige ändern den Stamm, etwa dormir → durmiendo. Für Gewohnheiten reicht Präsens.
+¿Dónde estás ahora?|Wo bist du gerade?|Estoy esperando el bus.|Ich warte auf den Bus.
+¿Estás viajando sola?|Reist du allein?|No, estoy con unos amigos.|Nein, ich bin mit Freunden unterwegs.
+¿Me estás escuchando?|Hörst du mir zu?|Sí, pero se corta la llamada.|Ja, aber die Verbindung bricht immer wieder ab.
+esperar=warten;escuchar=zuhören;la llamada=der Anruf;la señal=der Empfang;el celular=das Handy;ahora mismo=jetzt gerade
+Estoy ___ el bus. (esperar)|esperando|esperar|espero
+Estamos llegando a Tena. No te escucho bien, así que te mando un mensaje.|Wir kommen gerade in Tena an. Ich höre dich schlecht, deshalb schreibe ich dir eine Nachricht.|Wie geht es weiter?|Per Nachricht|Per Video|Per Brief
+Hinterlasse eine Sprachnachricht. Erkläre, wo du bist, was gerade passiert und wann du dich wieder meldest.
+
+Treffen neu organisieren|Por und para|Por kann Grund oder Weg ausdrücken, para Zweck, Ziel oder Empfänger. Por la lluvia – wegen des Regens. Para ver el río – um den Fluss zu sehen. Anders als frz. pour deckt keines allein alle Fälle ab.
+¿Por qué cambiamos de plan?|Warum ändern wir den Plan?|Por la lluvia. El camino está cerrado.|Wegen des Regens. Der Weg ist gesperrt.
+¿Para cuándo es la reserva?|Für wann ist die Reservierung?|Para mañana a las diez.|Für morgen um zehn.
+¿Por dónde vamos entonces?|Wo gehen wir dann entlang?|Por el centro, para tomar un café.|Durchs Zentrum, um Kaffee zu trinken.
+el camino=der Weg;cerrado=geschlossen;abierto=offen;cambiar=ändern;el plan=der Plan;entonces=dann
+Cambiamos de plan ___ la lluvia. (wegen)|por|para|desde
+La salida para mañana sigue en pie. Hoy no salimos por el mal tiempo.|Der Ausflug für morgen findet weiterhin statt. Heute gehen wir wegen des schlechten Wetters nicht los.|Was bleibt bestehen?|Der Ausflug morgen|Der Ausflug heute|Beide Ausflüge
+Erkläre eine Planänderung, begründe sie und vereinbare ein neues Treffen. Nenne Ort, Zeit und einen Plan B.
+
+Was gestern geschah|Abgeschlossene Vergangenheit|Für abgeschlossene Ereignisse lernst du zuerst die Ich-Form. Hablar → hablé, comer → comí, salir → salí. Betone die letzte Silbe. Anders als frz. passé composé brauchst du hier kein Hilfsverb.
+¿Qué hiciste ayer?|Was hast du gestern gemacht?|Visité el mercado y compré fruta.|Ich besuchte den Markt und kaufte Obst.
+¿Dónde almorzaste?|Wo hast du zu Mittag gegessen?|Comí en un restaurante pequeño.|Ich aß in einem kleinen Restaurant.
+¿A qué hora regresaste?|Um wie viel Uhr bist du zurückgekommen?|Regresé a casa a las ocho.|Ich kam um acht nach Hause.
+ayer=gestern;anoche=gestern Abend;comprar=kaufen;visitar=besuchen;regresar=zurückkommen;comer=essen
+Ayer ___ fruta. (comprar, yo)|compré|compro|compró
+Ayer compré un regalo y después llamé a mi madre. Por la noche descansé.|Gestern kaufte ich ein Geschenk und rief danach meine Mutter an. Abends ruhte ich mich aus.|Was folgte direkt auf den Einkauf?|Ein Anruf|Eine Pause|Ein Besuch
+Erzähle von gestern in fünf abgeschlossenen Handlungen. Verknüpfe sie mit primero, después und al final.
+
+Ein Ausflug mit Umwegen|Unregelmäßiges Indefinido|Fui heißt ich ging oder ich war. Das Ziel nach a verrät Bewegung. Lerne in Paaren: fui / fuimos, hice / hicimos, tuve / tuvimos, pude / pudimos. Diese Formen haben keinen Akzent.
+¿Adónde fueron el domingo?|Wo wart ihr am Sonntag?|Fuimos a Quilotoa.|Wir fuhren nach Quilotoa.
+¿Pudieron bajar a la laguna?|Konntet ihr zur Lagune hinuntergehen?|No, no tuvimos tiempo.|Nein, wir hatten keine Zeit.
+¿Qué hicieron entonces?|Was habt ihr dann gemacht?|Hicimos fotos desde arriba.|Wir machten von oben Fotos.
+ir=gehen / fahren;hacer=machen;tener=haben;arriba=oben;abajo=unten;el domingo=der Sonntag
+Ayer ___ a Quilotoa. (ir, nosotros)|fuimos|vamos|fueron
+El sábado fui al mercado sola. El domingo fuimos todos juntos a la laguna.|Samstag war ich allein am Markt. Sonntag fuhren wir alle gemeinsam zur Lagune.|Wann war die Gruppe zusammen?|Sonntag|Samstag|An beiden Tagen
+Erzähle einmal aus deiner Sicht und einmal für die ganze Gruppe. Verwende ir, hacer und tener in der Vergangenheit.
+
+Als ich klein war|Imperfecto für Gewohnheiten|Wie im frz. imparfait steht der Hintergrund im Vordergrund. Bei -ar nimm -aba, sonst -ía. Hablaba, comía, vivía. Ser wird era, ir wird iba und ver wird veía. Yo und die dritte Person sind gleich.
+¿Dónde vivías de niña?|Wo hast du als Kind gewohnt?|Vivía en una ciudad pequeña.|Ich wohnte in einer kleinen Stadt.
+¿Cómo ibas a la escuela?|Wie kamst du zur Schule?|Iba en bici casi todos los días.|Ich fuhr fast jeden Tag mit dem Rad.
+¿Y qué hacías en verano?|Und was hast du im Sommer gemacht?|Jugaba con mis amigos.|Ich spielte mit meinen Freunden.
+de niña=als Mädchen;la escuela=die Schule;el verano=der Sommer;jugar=spielen;antes=früher;casi=fast
+Cuando era niña, ___ en bici. (ir, yo)|iba|voy|iré
+Antes vivía al lado de la escuela y siempre iba a pie. Ahora vivo lejos.|Früher wohnte ich neben der Schule und ging immer zu Fuß. Jetzt wohne ich weit weg.|Wie kam die Person früher zur Schule?|Zu Fuß|Mit dem Rad|Mit dem Bus
+Beschreibe eine frühere Gewohnheit und vergleiche sie mit heute. Frag jemanden nach einer Kindheitserinnerung.
+
+Plötzlich war alles anders|Zwei Vergangenheiten|Imperfecto setzt die Szene, Indefinido erzählt das Ereignis. Caminaba cuando empezó a llover. Frag dich wie im Französischen, ob du den Hintergrund beschreibst oder die Geschichte voranbringst.
+¿Qué pasó en el camino?|Was ist unterwegs passiert?|Caminábamos cuando empezó a llover.|Wir waren unterwegs, als es zu regnen anfing.
+¿Llevaban paraguas?|Hattet ihr Regenschirme dabei?|No, pero encontramos una cafetería.|Nein, aber wir fanden ein Café.
+¿Qué hicieron allí?|Was habt ihr dort gemacht?|Tomamos café mientras llovía.|Wir tranken Kaffee, während es regnete.
+mientras=während;cuando=als / wenn;de repente=plötzlich;empezar=anfangen;encontrar=finden;el paraguas=der Regenschirm
+Mientras dormía, ___ el teléfono. (sonar, einmal)|sonó|sonaba siempre|suena
+Estaba leyendo en el bus cuando vi un volcán. Saqué el celular para tomar una foto.|Ich las gerade im Bus, als ich einen Vulkan sah. Ich holte das Handy für ein Foto heraus.|Was tat die Person vor dem Blick auf den Vulkan?|Lesen|Telefonieren|Schlafen
+Erfinde eine kleine Panne. Beschreibe zuerst das Wetter und deine Tätigkeit, dann zwei Ereignisse und das Ende.
+
+Warst du schon mal dort?|Erfahrungen mit haber|He, has, ha, hemos, han + Partizip. -ar wird -ado, -er und -ir werden -ido. Ver → visto, hacer → hecho. Anders als frz. je suis allée steht auch bei Bewegung haber. In Ecuador hörst du für Erfahrungen auch Indefinido.
+¿Has estado en la Amazonía?|Warst du schon im Amazonasgebiet?|No, nunca he estado allí.|Nein, ich war noch nie dort.
+¿Has visto algún tucán?|Hast du schon einen Tukan gesehen?|Sí, he visto uno en Mindo.|Ja, ich habe in Mindo einen gesehen.
+¿Ya has hecho una excursión nocturna?|Hast du schon eine Nachtwanderung gemacht?|Todavía no, pero me encantaría.|Noch nicht, aber ich würde sehr gern.
+ya=schon;todavía no=noch nicht;nunca=nie;alguna vez=jemals;la excursión=der Ausflug;ver=sehen
+Nunca he ___ un tucán. (ver)|visto|vido|vi
+Ya he probado el ceviche, pero todavía no he probado el locro de papa.|Ceviche habe ich schon probiert, aber die Kartoffelsuppe Locro de papa noch nicht.|Was möchte die Person vielleicht noch probieren?|Locro|Ceviche|Beides zum ersten Mal
+Frag dreimal „Hast du schon mal …?“. Antworte einmal mit nie, einmal mit schon und einmal mit noch nicht.
+
+Ein Abend voller Geschichten|Vorvergangenheit|Había + Partizip beschreibt, was vor einem anderen vergangenen Ereignis bereits geschehen war. Wie frz. plus-que-parfait. Als wir ankamen ist die Zeitmarke, davor war etwas passiert.
+¿Por qué llegaron tarde?|Warum seid ihr spät gekommen?|Cuando llegamos, el bus ya había salido.|Als wir ankamen, war der Bus schon abgefahren.
+¿Ya habían comprado los pasajes?|Hattet ihr die Fahrkarten schon gekauft?|Sí, los habíamos comprado el día anterior.|Ja, wir hatten sie am Vortag gekauft.
+¿Y cómo volvieron?|Und wie kamt ihr zurück?|Al final, un amigo nos llevó.|Am Ende nahm uns ein Freund mit.
+llegar=ankommen;el día anterior=der Vortag;al final=am Ende;tarde=zu spät;llevar=mitnehmen;por suerte=zum Glück
+El bus ya ___ salido. (Pluscuamperfecto)|había|habían|he
+Cuando llegué, Ana ya había pedido la comida. Comimos juntas y luego fuimos al cine.|Als ich ankam, hatte Ana schon Essen bestellt. Wir aßen zusammen und gingen danach ins Kino.|Was geschah zuerst?|Ana bestellte|Ich kam an|Wir gingen ins Kino
+Erzähle zwei Minuten lang eine Reisegeschichte. Verwende Hintergrund, ein plötzliches Ereignis, einen Rückblick und eine Pointe.
+
+Mein Handy ist weg|Unbeabsichtigte Ereignisse|Se me perdió el celular heißt sinngemäß „mir ist das Handy abhandengekommen“. Me zeigt die betroffene Person, das verlorene Ding bestimmt das Verb. Se me perdieron las llaves.
+¿En qué puedo ayudarle?|Womit kann ich Ihnen helfen?|Se me perdió el celular.|Ich habe mein Handy verloren.
+¿Cómo es?|Wie sieht es aus?|Es negro y tiene una funda azul.|Es ist schwarz und hat eine blaue Hülle.
+¿Dónde lo vio por última vez?|Wo haben Sie es zuletzt gesehen?|Creo que lo dejé en el taxi.|Ich glaube, ich habe es im Taxi liegen lassen.
+perder=verlieren;dejar=liegen lassen;la funda=die Hülle;la última vez=das letzte Mal;azul=blau;buscar=suchen
+Se me ___ las llaves.|perdieron|perdió|perdí
+Encontramos una mochila verde debajo de la mesa. Dentro había un libro, pero ningún teléfono.|Wir fanden einen grünen Rucksack unter dem Tisch. Darin war ein Buch, aber kein Telefon.|Wo lag der Rucksack?|Unter dem Tisch|Im Taxi|Auf dem Tisch
+Melde einen verlorenen Gegenstand. Beschreibe Farbe, Größe, Inhalt und den Ort, an dem du ihn zuletzt gesehen hast.
+
+In der Apotheke|Schmerzen beschreiben|Wie bei gustar bestimmt der betroffene Körperteil die Verbform. Me duele la cabeza, me duelen los pies. Spanisch nimmt hier den Artikel statt eines Possessivworts. Für Dauer nutze desde oder desde hace.
+¿Qué le pasa?|Was fehlt Ihnen?|Me duele la cabeza.|Ich habe Kopfschmerzen.
+¿Desde cuándo?|Seit wann?|Desde ayer por la tarde.|Seit gestern Nachmittag.
+¿Necesita que llame a alguien?|Soll ich jemanden anrufen?|Sí, ¿puede llamar a un médico?|Ja, können Sie einen Arzt rufen?
+la cabeza=der Kopf;el estómago=der Magen;el pie=der Fuß;la mano=die Hand;el médico=der Arzt;la alergia=die Allergie
+Me ___ los pies.|duelen|duele|duelo
+Me duele la mano desde esta mañana. Necesito hablar con una médica.|Seit heute Morgen tut mir die Hand weh. Ich muss mit einer Ärztin sprechen.|Seit wann bestehen die Beschwerden?|Heute Morgen|Gestern Abend|Vor einer Woche
+Beschreibe in einem Rollenspiel zwei Beschwerden und ihre Dauer. Bitte jemanden, dir eine Arztpraxis zu zeigen.
+
+An der Rezeption reklamieren|Konditional für Bitten|Infinitiv + ía, ías, ía, íamos, ían. Me gustaría bedeutet ich hätte gern. Poder hat den verkürzten Stamm podr-. ¿Podría …? funktioniert ähnlich wie frz. pourriez-vous.
+¿Cómo le va con la habitación?|Wie kommen Sie mit dem Zimmer zurecht?|La ducha no funciona.|Die Dusche funktioniert nicht.
+¿Quiere que mandemos a alguien?|Sollen wir jemanden schicken?|Sí, ¿podrían venir ahora?|Ja, könnten Sie jetzt kommen?
+¿Y si no se puede arreglar hoy?|Und wenn man es heute nicht reparieren kann?|Me gustaría cambiar de habitación.|Ich würde gern das Zimmer wechseln.
+la ducha=die Dusche;el baño=das Badezimmer;arreglar=reparieren;el ruido=der Lärm;la toalla=das Handtuch;funcionar=funktionieren
+¿___ ayudarme? (poder, usted, Konditional)|Podría|Puede|Podrías
+Hoy no podemos arreglar la ducha. Si quiere, le ofrecemos otra habitación sin costo adicional.|Heute können wir die Dusche nicht reparieren. Auf Wunsch bieten wir Ihnen kostenlos ein anderes Zimmer an.|Was wird angeboten?|Ein kostenloser Zimmerwechsel|Ein Preisnachlass|Eine Reparatur heute
+Reklamiere ein Problem ruhig, bitte um eine konkrete Lösung und verhandle eine Alternative für den Fall, dass es nicht klappt.
+
+Ein Paket für Ana|Zwei Objektpronomen|Empfänger vor Gegenstand, anders als frz. je le lui donne. Le oder les wird vor lo, la, los, las zu se. Doy el paquete a Ana → Se lo doy. Zur Verdeutlichung ergänze a Ana.
+¿Para quién es este paquete?|Für wen ist dieses Paket?|Es para Ana. ¿Se lo puede dar?|Es ist für Ana. Können Sie es ihr geben?
+¿Le dejo también una nota?|Soll ich ihr auch eine Notiz hinterlassen?|Sí, se la dejo aquí.|Ja, ich lasse sie Ihnen hier.
+¿Quiere una copia?|Möchten Sie eine Kopie?|Sí, ¿me la puede enviar por correo?|Ja, können Sie sie mir per E-Mail schicken?
+el paquete=das Paket;la nota=die Notiz;la copia=die Kopie;enviar=schicken;el correo=die Post / E-Mail;dar=geben
+Doy las llaves a Ana. Se ___ doy.|las|los|la
+Te mando la foto ahora. A Pablo se la voy a mandar mañana porque hoy no tiene señal.|Dir schicke ich das Foto jetzt. Pablo schicke ich es morgen, weil er heute keinen Empfang hat.|Wann bekommt Pablo das Foto?|Morgen|Jetzt|Gestern
+Bitte darum, eine Nachricht und einen Schlüssel weiterzugeben. Ersetze anschließend die beiden Dinge durch Pronomen.
+
+Zeig mir, wie das geht|Imperativ|Bei tú meist dritte Person Singular, etwa mira. Negativ no mires. Höflich mire oder no mire. Pronomen hinten bei positiver Aufforderung, davor bei negativer. Dime und no me digas.
+¿Te enseño a preparar el café?|Soll ich dir zeigen, wie man den Kaffee macht?|Sí, explícame el primer paso.|Ja, erklär mir den ersten Schritt.
+Pon el agua aquí.|Gib das Wasser hier hinein.|¿Cuánta agua pongo?|Wie viel Wasser gebe ich hinein?
+Una taza. No pongas más.|Eine Tasse. Gib nicht mehr hinein.|Listo. Dime qué hago ahora.|Erledigt. Sag mir, was ich jetzt mache.
+poner=stellen / geben;explicar=erklären;el paso=der Schritt;la taza=die Tasse;el agua=das Wasser;listo=fertig
+No ___ más agua. (poner, tú)|pongas|pon|pones
+Primero lava la fruta, después córtala y al final añade un poco de limón.|Wasche zuerst das Obst, schneide es dann und füge am Ende etwas Limette hinzu.|Was kommt zuletzt?|Limette dazugeben|Obst waschen|Obst schneiden
+Erkläre ein einfaches Rezept mit drei Aufforderungen und einem Hinweis, was man vermeiden soll.
+
+Was hat sie gesagt?|Indirekte Rede|Mit dijo que gibst du eine Aussage wieder, mit preguntó si eine Ja-Nein-Frage. Häufig wird Präsens zu Imperfecto. Für eine weiterhin gültige Aussage kann auch Präsens stehen. Fragewörter behalten ihren Akzent.
+¿Qué dijo la guía?|Was hat die Reiseleiterin gesagt?|Dijo que la entrada estaba cerrada.|Sie sagte, der Eingang sei geschlossen.
+¿Preguntaste si había otra entrada?|Hast du gefragt, ob es einen anderen Eingang gibt?|Sí, me dijo que había una al norte.|Ja, sie sagte, es gebe einen im Norden.
+¿Y a qué hora abre?|Und um wie viel Uhr öffnet er?|No sé. Voy a preguntarle.|Ich weiß es nicht. Ich werde sie fragen.
+decir=sagen;preguntar=fragen;contestar=antworten;la entrada=der Eingang;el norte=der Norden;la guía=die Reiseleiterin
+Me preguntó ___ tenía tiempo. (ob)|si|sí|que
+El conductor dijo que el bus salía a las dos. Luego llamó para decir que salía a las tres.|Der Fahrer sagte, der Bus fahre um zwei. Dann rief er an und sagte, er fahre um drei.|Welche Zeit gilt jetzt?|Drei Uhr|Zwei Uhr|Halb drei
+Hör die Nachricht erneut. Gib sie einer Freundin weiter, erinnere an die Änderung und kläre eine offene Frage.
+
+Ich hoffe, du kommst|Subjuntivo für Wünsche|Wie frz. je veux que tu viennes. Bei gleichem Subjekt quiero ir, bei Wechsel quiero que vengas. Von der yo-Form ohne -o geht es bei -ar auf -e und sonst auf -a. Vengo → venga, vengas. Tener → tenga.
+¿Qué quieres hacer el sábado?|Was willst du am Samstag machen?|Quiero que vengas a cenar.|Ich möchte, dass du zum Abendessen kommst.
+¿Quieres que lleve algo?|Soll ich etwas mitbringen?|Sí, trae algo de tomar.|Ja, bring etwas zu trinken mit.
+¿Puedo invitar a mi hermana?|Kann ich meine Schwester einladen?|¡Claro! Espero que pueda venir.|Klar! Ich hoffe, sie kann kommen.
+esperar=hoffen;invitar=einladen;cenar=zu Abend essen;traer=bringen;algo=etwas;la cena=das Abendessen
+Quiero que tú ___ a cenar. (venir)|vengas|vienes|venir
+Espero que no llueva el sábado. Quiero que todos podamos comer en el jardín.|Ich hoffe, dass es am Samstag nicht regnet. Ich möchte, dass wir alle im Garten essen können.|Was ist der Wunsch?|Draußen essen|Im Haus bleiben|Den Termin ändern
+Lade zwei Personen ein. Sag, was du selbst tun willst, was sie mitbringen sollen und was du dir erhoffst.
+
+Wenn du ankommst|Zeit und Zukunft|Cuando + Subjuntivo für etwas, das noch bevorsteht. Cuando llegues, avísame. Für Routinen cuando llegas. Futur mit Grundform + é, ás, á, emos, án. Im Gespräch funktioniert oft auch Präsens.
+¿Cuándo me vas a llamar?|Wann wirst du mich anrufen?|Te llamaré cuando llegue.|Ich rufe dich an, wenn ich ankomme.
+¿Y si no hay señal?|Und wenn es keinen Empfang gibt?|Te escribo en cuanto tenga internet.|Ich schreibe dir, sobald ich Internet habe.
+¿Vas a volver pronto?|Kommst du bald zurück?|Sí, volveré la próxima semana.|Ja, ich werde nächste Woche zurückkommen.
+pronto=bald;en cuanto=sobald;avisar=Bescheid geben;llamar=anrufen;la próxima semana=nächste Woche;el futuro=die Zukunft
+Te llamaré cuando ___. (llegar, yo)|llegue|llego|llegaré
+Cuando llegues a la terminal, mándame un mensaje. Iré a buscarte en diez minutos.|Schick mir eine Nachricht, wenn du am Terminal ankommst. Ich hole dich in zehn Minuten ab.|Was sollst du zuerst tun?|Schreiben|Ein Taxi nehmen|Anrufen
+Vereinbare eine Abholung. Was machst du nach der Ankunft? Was passiert, falls die andere Person zu spät kommt?
+
+Eine andere Meinung|Zustimmen und zweifeln|Creo que + Indikativ zeigt deine Einschätzung. No creo que und dudo que leiten meist Subjuntivo ein. Es → sea, hay → haya. Nutze entiendo, pero … für einen freundlichen Einwand.
+¿Crees que vale la pena ir hoy?|Glaubst du, dass es sich heute lohnt?|Creo que mañana es mejor.|Ich glaube, morgen ist besser.
+¿Por qué? Hoy hay menos gente.|Warum? Heute sind weniger Leute da.|Puede ser, pero no creo que haya tiempo.|Mag sein, aber ich glaube nicht, dass die Zeit reicht.
+Entonces, ¿lo dejamos para mañana?|Also verschieben wir es auf morgen?|Sí, me parece bien.|Ja, das finde ich gut.
+creer=glauben;opinar=meinen;estar de acuerdo=einverstanden sein;valer la pena=sich lohnen;la gente=die Leute;quizás=vielleicht
+No creo que ___ tiempo. (haber)|haya|hay|haber
+Entiendo tu punto, pero prefiero viajar de día porque quiero ver el paisaje.|Ich verstehe deinen Standpunkt, aber ich reise lieber tagsüber, weil ich die Landschaft sehen will.|Warum tagsüber reisen?|Wegen der Aussicht|Wegen des Preises|Wegen der Dauer
+Vergleiche Bus und Mietwagen. Verteidige erst die eine, dann die andere Option. Formuliere einen höflichen Einwand.
+
+Wenn ich mehr Zeit hätte|Hypothesen|Si tuviera tiempo, viajaría más. Nach si steht im hypothetischen Satz der Imperfecto de subjuntivo, im Ergebnis das Konditional. Nimm die ellos-Form im Indefinido und ersetze -ron durch -ra. Tuvieron → tuviera.
+¿Qué harías si tuvieras otra semana?|Was würdest du mit einer weiteren Woche machen?|Si tuviera más tiempo, iría a la costa.|Hätte ich mehr Zeit, würde ich an die Küste fahren.
+¿Y si pudieras vivir aquí?|Und wenn du hier leben könntest?|Viviría en una ciudad pequeña.|Ich würde in einer kleinen Stadt leben.
+¿Por qué allí?|Warum dort?|Porque me gustaría estar cerca del mar.|Weil ich gern am Meer wäre.
+la costa=die Küste;el mar=das Meer;el sueño=der Traum;elegir=wählen;quedarse=bleiben;viajar=reisen
+Si ___ más tiempo, viajaría. (tener, yo)|tuviera|tendría|tendré
+Si pudiera elegir, pasaría un mes en Cuenca. Me encanta caminar por sus calles.|Wenn ich wählen könnte, würde ich einen Monat in Cuenca verbringen. Ich liebe Spaziergänge durch die Straßen.|Wie lange würde die Person bleiben?|Einen Monat|Eine Woche|Ein Jahr
+Erkläre deine ideale Reise mit zwei hypothetischen Bedingungen. Stell die Frage zurück und reagiere spontan.
+
+Das Wort fehlt mir|Umschreiben mit Relativsätzen|Mit que verbindest du ein bekanntes Nomen mit einer Beschreibung. Für einen unbekannten gesuchten Gegenstand steht oft Subjuntivo. Busco algo que sirva para … Mit donde beschreibst du Orte. Lerne es una cosa que … als Rettung.
+¿Qué estás buscando?|Was suchst du gerade?|No sé cómo se dice en español.|Ich weiß nicht, wie das auf Spanisch heißt.
+¿Para qué sirve?|Wozu dient es?|Es una cosa que sirve para cargar el celular.|Es ist etwas, womit man das Handy auflädt.
+¿Un cargador?|Ein Ladegerät?|¡Eso! ¿Sabes dónde puedo comprar uno?|Genau! Weißt du, wo ich eines kaufen kann?
+la cosa=die Sache;servir para=dienen zu;cargar=aufladen;el cargador=das Ladegerät;parecerse a=ähneln;la palabra=das Wort
+Es una cosa ___ sirve para escribir.|que|donde|quién
+Es un lugar donde la gente compra fruta y verduras. Hay muchos puestos y se puede preguntar el precio.|Es ist ein Ort, an dem man Obst und Gemüse kauft. Es gibt viele Stände und man kann nach Preisen fragen.|Welcher Ort ist gemeint?|Markt|Apotheke|Bushaltestelle
+Umschreibe Regenschirm, Schlüssel und Apotheke, ohne die Wörter selbst zu sagen. Lass dir anschließend den spanischen Namen bestätigen.
+
+Hasta pronto, Ecuador|Freies Abschlussgespräch|Verbinde Zeiten nach Funktion. Antes für den Hintergrund, un día fürs Ereignis, ahora für heute und la próxima vez für später. Zum Abschluss passt gracias por + Infinitiv. Plane nur Stichwörter und lass Gesprächspausen zu.
+¿Qué fue lo que más te gustó del viaje?|Was hat dir an der Reise am besten gefallen?|Lo mejor fue conocer a tu familia.|Am schönsten war es, deine Familie kennenzulernen.
+¿Hubo algún momento difícil?|Gab es einen schwierigen Moment?|Al principio me costaba hablar, pero seguí practicando.|Am Anfang fiel mir das Sprechen schwer, aber ich übte weiter.
+¿Cuándo vuelves?|Wann kommst du wieder?|Ojalá pueda volver pronto. Gracias por recibirme.|Hoffentlich komme ich bald wieder. Danke für die Gastfreundschaft.
+lo mejor=das Beste;al principio=am Anfang;seguir=weitermachen;ojalá=hoffentlich;recibir=empfangen;hasta pronto=bis bald
+Gracias por ___ en tu casa. (recibir + me)|recibirme|me recibir|recibí
+Me encantó tenerte aquí. Cuando vuelvas, avísame con tiempo para que podamos viajar juntas.|Es war schön, dich hier zu haben. Gib mir vor deiner Rückkehr rechtzeitig Bescheid, damit wir zusammen reisen können.|Warum sollst du früh Bescheid geben?|Um zusammen zu verreisen|Um ein Paket zu holen|Um einen Kurs zu buchen
+Sprich fünf Minuten frei. Stell dich vor, erzähle eine Panne, vergleiche zwei Orte und mache einen Zukunftsplan. Beantworte drei spontane Rückfragen.
