@@ -111,3 +111,6 @@ audio{max-width:100%}
  main.wrap{width:100%;padding:0}.card,details.group{padding:0;border:0;break-inside:avoid}
  details:not([open]){display:none}body{font-size:11pt;background:white}h1{font-size:19pt!important}
 }
+.newsPanel{background:#fff1d2;border-color:#efdbb4}
+.source{font-weight:650;text-decoration:underline;text-underline-offset:4px;font-size:15px}
+mark{color:#143e38;background:#ffe4a6;border-radius:4px;padding:0 3px}

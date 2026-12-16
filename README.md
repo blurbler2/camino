@@ -1,10 +1,10 @@
 # Camino · Spanisch für Ecuador
 
-v0.2.0 · Ein selbstständiger Reisekurs mit deutscher Erklärungssprache. Ohne Anzeigen, Tracker, Konto, API-Schlüssel, externe Skripte oder kostenpflichtige Funktionen. Die App ist für eine Lernende in Wien mit Vorkenntnissen in Französisch, Albanisch und Englisch geschrieben.
+v0.3.0 · Ein selbstständiger Reisekurs mit deutscher Erklärungssprache. Ohne Anzeigen, Tracker, Konto, API-Schlüssel, externe Skripte oder kostenpflichtige Funktionen. Die App ist für eine Lernende in Wien mit Vorkenntnissen in Französisch, Albanisch und Englisch geschrieben.
 
 ## Direkt starten
 
-Öffne docs/index.html in einem aktuellen Browser. Die Datei enthält die komplette App mit allen Daten und Grafiken. Die separate Ausgabe Camino-v0.2.0.html ist eine identische Kopie. Auf Smartphones kann die Dateivorschau JavaScript blockieren. Öffne die Datei im Browser oder nutze eine HTTPS-Seite. Für die Entwicklung eignet sich ein lokaler Server.
+Öffne docs/index.html in einem aktuellen Browser. Die Datei enthält die komplette App mit allen Daten und Grafiken. Die separate Ausgabe Camino-v0.3.0.html ist eine identische Kopie. Auf Smartphones kann die Dateivorschau JavaScript blockieren. Öffne die Datei im Browser oder nutze eine HTTPS-Seite. Für die Entwicklung eignet sich ein lokaler Server.
 
     python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 
@@ -18,7 +18,7 @@ v0.2.0 · Ein selbstständiger Reisekurs mit deutscher Erklärungssprache. Ohne 
 - In Schritt 6 jeder Lektion gibt es einen spanischen Auftrag für einen Sprachpartner oder einen selbst gewählten Sprachchat. Er basiert auf den aktuellen Fragen. Plane zweimal pro Woche Zeit für einen spontanen Austausch ein. Die App verbindet sich nicht mit anderen Personen oder Diensten für Gespräche.
 - Vom 2. bis 28. Februar täglich eine der 27 freien Sprechaufgaben. Beginne mit drei Minuten und steigere bis neun Minuten. Erste Frage anhören, spontan antworten, eigene Frage stellen, dann erst die zweite Frage öffnen.
 - Unter Sprechen finden sich auch sechs Dialoge mit Verzweigungen und acht ergänzende Rollenspiele. Im verzweigten Modus entscheiden Schlüsselwörter über die Antwort. Verneinungen, Mehrdeutigkeiten und neue Formulierungen können zu unpassenden Reaktionen führen. In den geführten Dialogen vergleichst du dich selbst mit Beispielen.
-- Unter Karten findest du 906 deutsch-spanische Paare aus Wörtern, Wendungen, Fragen und Antworten. Wörter werden nach Schritt 1 und Dialoge nach Schritt 5 vorgemerkt. Wähle weitere Themen selbst aus. Nochmal zeigt eine Karte am Ende der Runde. Schwer bringt sie am nächsten Tag zurück. Gewusst erhöht den Abstand über 1, 3, 7, 14, 30 und 60 Tage. Neue Runden umfassen bis zu 15 fällige Karten. Die Einstufung ist manuell.
+- Unter Karten findest du 906 Kurskarten und 208 zusätzliche Pressebegriffe aus Wörtern, Wendungen, Fragen und Antworten. Wörter werden nach Schritt 1 und Dialoge nach Schritt 5 vorgemerkt. Wähle weitere Themen selbst aus. Nochmal zeigt eine Karte am Ende der Runde. Schwer bringt sie am nächsten Tag zurück. Gewusst erhöht den Abstand über 1, 3, 7, 14, 30 und 60 Tage. Neue Runden umfassen bis zu 15 fällige Karten. Die Einstufung ist manuell.
 - Wissen enthält drei Spickzettel und 17 weitere Kapitel mit Suchfunktion, acht Aussprachehilfen, Sprachvergleiche und einen Trainer für 29 Verben in drei Zeiten. Zum Drucken die gewünschten Kapitel öffnen und Auswahl drucken wählen.
 - Die Übungen sind didaktische Beispiele. Preise, Fahrpläne und Orte sind keine aktuellen Reiseauskünfte. Der Kurs garantiert keine Sprachstufe. Vor allem spontanes Sprechen braucht Rückmeldung von außen.
 
@@ -28,9 +28,45 @@ Die Vorlesefunktion nutzt Web Speech mit Priorität für es-EC, dann weitere spa
 
 Einstellungen → Stand exportieren speichert Lernstand, Notizen und Karten als JSON ohne Audio. Import ersetzt nach Bestätigung den lokalen Stand. Export vor Gerätewechsel oder Update empfohlen. Speichername camino.ec.v2. Alte v0.1.0-Daten werden weder gelöscht noch übernommen. Texteingaben im Rollenspiel sind flüchtig. Keine Synchronisierung zwischen Geräten.
 
+## GitHub Pages und tägliche Nachrichten
+
+1. Erstelle ein leeres GitHub-Repository mit dem Standardbranch `main`. Falls du die App öffentlich machst, beachte die persönlichen Beispiele mit Vornamen, Wohnort und Sprachen im Kurs und in der Historie. Lernstände und Aufnahmen sind nicht Teil des Projekts.
+2. Lade das Projekt mit dem Git-Bundle hoch, wie im nächsten Abschnitt beschrieben. Die versteckte Datei `.github/workflows/pages.yml` gehört ins Repository.
+3. Wähle im Repository unter **Settings → Pages → Build and deployment → Source** die Option **GitHub Actions**. Die alte Einstellung „Deploy from a branch“ würde nur die eingecheckte Ausgabe anzeigen.
+4. Öffne **Actions → Camino Pages → Run workflow**, wähle `main` und starte den Lauf. Falls beim ersten Push Pages noch deaktiviert war, ist dieser Schritt besonders wichtig. Im Job `deploy` erscheint die URL der Site. Öffne dort **Heute → Zur Ausgabe** oder hänge `#noticias` an die Startadresse an.
+
+Der Workflow läuft außerdem täglich um 05:17 UTC und nach einem Push auf main. Pull Requests prüfen den lokalen Stand ohne Netzwerkabruf der Feeds und ohne Deployment. Nur der Deploy-Job erhält Schreibzugriff auf Pages. Keine eigenen Secrets, keine Git-Schreibrechte und keine Datenbank erforderlich. Der Workflow lädt den geprüften Ordner docs als Pages-Artefakt hoch. Es gibt keine täglichen Git-Commits. Die ZIP-Datei, die heruntergeladene HTML-Datei und die Quellen im Repository behalten deshalb ihren jeweiligen Stand.
+
+### So funktioniert Noticias
+
+Öffne in den Modulen 6 bis 8 die Nachrichtenübung. Alternativ kannst du jede Ausgabe auf allen drei Stufen über Heute oder Karten aufrufen.
+
+| Modul | Übung |
+| --- | --- |
+| 6 · Lektionen 31–36 | Bedeutung im Kontext wählen und die Nachricht in einem Satz wiedergeben |
+| 7 · Lektionen 37–42 | Tatsächliche Wortform in die Überschrift einsetzen und den Inhalt wiedergeben |
+| 8 · Lektionen 43–48 | Grundform mit Artikel bzw. Infinitiv nennen, Quelle lesen und Stellung beziehen |
+
+Die Ausgabe enthält kurze Titelausschnitte und Links zu [El Universo](https://www.eluniverso.com/rss/) und [EL PAÍS](https://elpais.com/info/rss/). Einzelne Artikel können kostenpflichtig sein. Die Feeds umfassen Ecuador, Mexiko, Kolumbien, Chile, Argentinien, Spanien und überregionale Themen. Die Regionalausgabe kann auch über andere Länder berichten.
+
+`scripts/news.py` liest RSS mit Python 3.11+ und filtert Artikel der letzten fünf Tage. Pro Feed werden bis zu zwei Meldungen mit jeweils bis zu drei unterschiedlichen Lernbegriffen ausgewählt. Die Auswahl bevorzugt junge und regionale Beiträge. Doppelte URLs, Titel und bereits verwendete Begriffe werden übersprungen. Nur kurze Ausschnitte mit maximal zwölf Wörtern werden übernommen. `src/edition.json` ist der lokale Stand. `node build.mjs` bettet ihn in die statische App ein. Die App ruft selbst keine Feeds ab.
+
+Die Übersetzungen stammen aus `src/news-words.txt`. Nur dort erfasste Wörter und Varianten werden erkannt. Das System übersetzt keine unbekannten Wörter und kann Mehrdeutigkeiten übersehen. Neue Einträge unten anfügen, damit Karten-IDs stabil bleiben. Das Format ist Thema|Grundform|Deutsch|Variante1,Variante2. Bei Änderungen der Gesamtzahl die Tests anpassen. Die 906 bisherigen Karten behalten ihre IDs. Die Auswahl unter **Karten → Noticias · Aktuelle Ausgabe** wechselt automatisch. Persönlich gespeicherte Karten und Lernintervalle bleiben bestehen.
+
+Bei Ausfall einzelner Feeds meldet die CI eine Warnung. Sind weniger als drei passende Meldungen aus mindestens zwei Ausgaben verfügbar, schlägt der manuelle oder zeitgesteuerte Lauf vor dem Deployment fehl. Die bisherige Site bleibt online. Beim Code-Push darf in diesem Fall die mitgelieferte Ausgabe verwendet werden. Die App markiert Ausgaben nach 48 Stunden als Archivstand.
+
+Nachrichten lokal aktualisieren und testen, im Projektordner mit Python und Node.js ohne zusätzliche Pakete:
+
+    python3 scripts/news.py
+    python3 -m unittest discover -s scripts -p 'test_*.py'
+    node build.mjs
+    node test.mjs
+
+[GitHub-Dokumentation zu Pages mit Actions](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+
 ## Git und erster Push
 
-Im ZIP sind sowohl die fertigen Dateien als auch ein vollständiges Git-Bundle mit Historie, Branch main und beiden Tags. Vor Änderungen im entpackten Verzeichnis ausführen.
+Im ZIP sind sowohl die fertigen Dateien als auch ein vollständiges Git-Bundle mit Historie, Branch main und allen drei Tags. Vor Änderungen im entpackten Verzeichnis ausführen.
 
     git clone camino.bundle camino-dev
     cd camino-dev
@@ -43,10 +79,10 @@ Arbeite im neuen Ordner camino-dev weiter. Die Dateien daneben sind eine Momenta
     git push -u origin main
     git push origin --tags
 
-Alternativ HTTPS mit https://github.com/DEINNAME/camino.git verwenden. Falls v0.1.0 bereits in deinem Repository liegt, im vorhandenen Projekt mit sauberem Arbeitsbaum die Historie aus dem Bundle holen.
+Alternativ HTTPS mit https://github.com/DEINNAME/camino.git verwenden. Falls v0.1.0 oder v0.2.0 bereits in deinem Repository liegt, im vorhandenen Projekt mit sauberem Arbeitsbaum die Historie aus dem Bundle holen.
 
     git fetch /absoluter/pfad/camino.bundle main --tags
-    git merge --ff-only v0.2.0
+    git merge --ff-only v0.3.0
 
 ## Entwicklung und Tests
 
@@ -63,7 +99,3 @@ Node.js 20 oder neuer. Keine npm-Installation nötig.
 - src/field.txt für die 27 Zusatzaufgaben, src/words.txt für Themenwortschatz, src/extra.txt für Zusatzdialoge, src/reference.txt für das Handbuch
 - build.mjs liest die Quellen und erzeugt docs/index.html sowie einen Verweis unter docs/grammatik.html. Nach Änderungen stets neu bauen. Nur vertrauenswürdige redaktionelle Inhalte einfügen. Für eine andere Kurslänge die festen Datumsgrenzen, Modulgröße und Tests anpassen. Karten-IDs beruhen auf der Reihenfolge. Bei Umsortierung oder Einfügungen eine Datenmigration einplanen.
 - test.mjs führt die gebaute Anwendung mit Node und simulierten Browserobjekten aus. Es prüft Daten, Ansichten, Verzweigungen, Wiederholungslogik, Eingabeprüfung und Speicherung. Mikrofon, Druck und tatsächliche Sprachwiedergabe separat auf dem Zielgerät prüfen.
-
-## Optional veröffentlichen
-
-Für GitHub Pages im Repository unter Settings → Pages → Deploy from a branch den Branch main und /docs wählen. Veröffentliche nur, wenn du den Inhalt einschließlich der persönlichen Beispiele und gegebenenfalls die Repository-Historie teilen möchtest. Die App ist als lokale Datei nutzbar. Es wurde bei dieser Auslieferung kein externer Push ausgeführt.

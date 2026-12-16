@@ -10,13 +10,49 @@ const context={
  location:{hash:''},
  localStorage:{getItem:k=>storage[k],setItem:(k,v)=>storage[k]=v},
  window:{addEventListener(){},scrollTo(){}},
- clearInterval,assert,console
+ URL,clearInterval,assert,console
 }
 runInNewContext(source+`
 assert.equal(lessons.length,48)
+assert.equal(newsWords.length,208)
+assert.equal(newsWords[0].id,906)
+assert.ok(headlines.length>=3)
+assert.equal(new Set(liveIds).size,liveIds.length)
+assert.equal(new Set(headlines.map(h=>h.url)).size,headlines.length)
+assert.ok(!lesson(29,0).includes('newsPanel'))
+assert.ok(lesson(30,0).includes('newsPanel'))
+assert.ok(lesson(47,5).includes('Modul 8'))
+for(const [i,a] of headlines.entries()){
+ assert.ok(a.hits.length>=1&&a.hits.length<=3)
+ assert.ok(sourceLink(a).includes('rel="noopener noreferrer"'))
+ assert.ok(!sourceLink({...a,url:'https://example.com/'}))
+ for(let stage=0;stage<3;stage++){
+  const out=article(i,stage)
+  assert.ok(!out.includes('undefined'))
+  for(const match of out.matchAll(/onclick="([^"]+)"/g))new Function(match[1])
+  for(const [k,h] of a.hits.entries()){
+   assert.ok(a.title.includes(h.form))
+   newsExercise(i,stage,k)
+   $('newsInput').value=stage===1?h.form:newsWords[h.id].es
+   answerNews(i,stage,k,h.id,{})
+   assert.ok($('newsTask').innerHTML.includes('¡Muy bien!'))
+  }
+ }
+}
+assert.ok(!fragment({title:'<img> Gobierno'},{form:'Gobierno'},0).includes('<img>'))
+const old=blank()
+old.cards[905]={due:day(),level:4}
+assert.equal(validate(old).cards[905].level,4)
+saveNews(0,{})
+const firstNews=liveIds[0]
+S.cards[firstNews].level=3
+saveNews(0,{})
+assert.equal(validate(S).cards[firstNews].level,3)
+S=blank()
+console.log('Noticias OK',headlines.length,'articles and',liveIds.length,'terms')
 assert.equal(field.length,27)
 assert.equal(ref.length,20)
-assert.equal(bookItems.length,906)
+assert.equal(bookItems.length,906+208)
 assert.equal(deadline,Date.UTC(2027,1,1)/86400000)
 for(const page of [home(),plan(),talk(),book(),setup(),cards(),verbs()]){
  assert.ok(page.includes('<h1>'))
