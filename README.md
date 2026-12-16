@@ -112,3 +112,14 @@ Node.js 20 oder neuer. Keine npm-Installation nötig.
 - src/listening.js für Hörlabor, Verständnisfragen, Diktatvergleich und Fortschritt. Nach Änderungen an der Gesamtzahl die Tests anpassen; der Stand enthält derzeit 1.162 Karten.
 - build.mjs liest die Quellen und erzeugt docs/index.html sowie einen Verweis unter docs/grammatik.html. Nach Änderungen stets neu bauen. Nur vertrauenswürdige redaktionelle Inhalte einfügen. Für eine andere Kurslänge die festen Datumsgrenzen, Modulgröße und Tests anpassen. Karten-IDs beruhen auf der Reihenfolge. Bei Umsortierung oder Einfügungen eine Datenmigration einplanen.
 - test.mjs führt die gebaute Anwendung mit Node und simulierten Browserobjekten aus. Es prüft Daten, Ansichten, Verzweigungen, Wiederholungslogik, Hörlabor und Diktatvergleich, Eingabeprüfung und Speicherung. Mikrofon, Druck und tatsächliche Sprachwiedergabe separat auf dem Zielgerät prüfen.
+
+## KI-Hinweis
+
+Code, Lektionen, Dialoge, Übungen, Übersetzungen und Hörtexte dieses Projekts wurden überwiegend mit Unterstützung generativer KI erstellt. Solche Inhalte können sachlich falsch, unvollständig oder sprachlich unnatürlich sein. Prüfe sie vor dem Lernen; für Prüfungen und verbindliche Auskünfte gilt die Rückmeldung einer Lehrkraft. Die App enthält zur Laufzeit keine KI-Funktionen und sendet keine Eingaben an KI-Dienste. Die Vorlesefunktion nutzt synthetische Systemstimmen des Geräts, siehe Audio und Daten. Nachrichtenübersetzungen stammen aus dem lokalen Glossar, Titelausschnitte aus den verlinkten RSS-Quellen. Derselbe Hinweis steht in der App unter Einstellungen.
+
+## Lizenz
+
+- Quellcode: MIT, siehe `LICENSE`.
+- Lerninhalte (Lektionen, Dialoge, Übungen, Hörtexte, Übersetzungen, Handbuch, Grafiken): CC BY-SA 4.0, siehe `LICENSE-CONTENT` und <https://creativecommons.org/licenses/by-sa/4.0/deed.de>.
+- Nachrichtenausschnitte und Links aus den RSS-Feeds (`src/edition.json`, `docs/index.html`) sind nicht Teil der Lizenz und verbleiben bei den jeweiligen Verlagen.
+- Die Lizenzen berühren keine Persönlichkeitsrechte oder Datenschutzpflichten. Vor einem öffentlichen Repository persönliche Beispiele mit Vornamen, Wohnort und Sprachen im Kurs und in der Historie anonymisieren.

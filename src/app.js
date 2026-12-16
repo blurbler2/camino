@@ -570,7 +570,9 @@ function setup(){
  <section class="card stack"><h2>Deine Notizen</h2>${saved.map(k=>`<div class="note"><b>${({l:'Lektion',f:'Februaraufgabe',m:'Modul',x:'Zusatzdialog',n:'Noticias',h:'Hörstück'})[k[0]]} ${k[0]==='n'?k.slice(7,9)+'.'+k.slice(5,7)+'.'+k.slice(1,5):+k.slice(1)+1}</b><p>${esc(S.notes[k])}</p></div>`).join('')||'Im Sprechstudio kannst du Sätze für später notieren.'}</section>
  <section class="card stack"><h2>Fortschritt mitnehmen</h2><p>Nur in diesem Browser gespeichert. Vor Gerätewechsel oder Update als JSON exportieren. Audiodateien separat speichern.</p>
  ${btn('Stand exportieren','download()','primary')}<label>Stand importieren<input type="file" accept=".json" onchange="restore(this.files[0])"></label>
- ${btn('Fortschritt löschen',"if(confirm('Alle Lernstände und Notizen dieses Kurses löschen?')){S=blank();queue=[];save();go('heute')}",'plain')}</section><small>Camino · v0.4.0</small></div>`
+ ${btn('Fortschritt löschen',"if(confirm('Alle Lernstände und Notizen dieses Kurses löschen?')){S=blank();queue=[];save();go('heute')}",'plain')}</section>
+ <section class="card stack"><h2>Über Camino</h2><p class="dim">Code und Lerninhalte wurden überwiegend mit Unterstützung generativer KI erstellt. Inhalte können Fehler enthalten; prüfe sie vor dem Lernen. Die App enthält keine KI-Funktionen und sendet keine Eingaben an KI-Dienste. Die Vorlesestimme ist synthetisch.</p>
+ <p class="dim">Lizenz: Code unter MIT, Lerninhalte unter <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Siehe LICENSE und LICENSE-CONTENT im Repository. Nachrichtenausschnitte gehören den jeweiligen Verlagen.</p></section><small>Camino · v0.4.0</small></div>`
 }
 function download(){
  const a=document.createElement('a')
