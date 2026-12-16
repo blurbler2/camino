@@ -1,0 +1,208 @@
+Politik|el gobierno|die Regierung|gobierno,gobiernos
+Politik|la oposición|die Opposition|oposición
+Politik|el congreso|der Kongress|congreso
+Politik|la asamblea|die Versammlung|asamblea,asambleas
+Politik|el parlamento|das Parlament|parlamento,parlamentos
+Politik|el diputado|der Abgeordnete|diputado,diputados
+Politik|la diputada|die Abgeordnete|diputada,diputadas
+Politik|la presidencia|das Präsidentenamt|presidencia
+Politik|el presidente|der Präsident|presidente,presidentes
+Politik|la presidenta|die Präsidentin|presidenta,presidentas
+Politik|el ministerio|das Ministerium|ministerio,ministerios
+Politik|el alcalde|der Bürgermeister|alcalde,alcaldes
+Politik|las elecciones|die Wahlen|elecciones
+Politik|la campaña|die Kampagne|campaña,campañas
+Politik|la encuesta|die Umfrage|encuesta,encuestas
+Politik|el voto|die Stimme bei einer Wahl|voto,votos
+Politik|la mayoría|die Mehrheit|mayoría,mayorías
+Politik|el debate|die Debatte|debate,debates
+Politik|la reforma|die Reform|reforma,reformas
+Politik|la ley|das Gesetz|ley,leyes
+Politik|el decreto|die Verordnung|decreto,decretos
+Politik|el acuerdo|die Vereinbarung|acuerdo,acuerdos
+Politik|la cumbre|der Gipfel / das Gipfeltreffen|cumbre,cumbres
+Politik|la negociación|die Verhandlung|negociación,negociaciones
+Politik|la frontera|die Grenze|frontera,fronteras
+Politik|el embajador|der Botschafter|embajador,embajadores
+Politik|el liderazgo|die Führung|liderazgo
+Politik|la alianza|das Bündnis|alianza,alianzas
+Politik|la propuesta|der Vorschlag|propuesta,propuestas
+Politik|el informe|der Bericht|informe,informes
+Politik|la medida|die Maßnahme|medida,medidas
+Politik|el mandato|die Amtszeit / der Auftrag|mandato,mandatos
+Politik|la renuncia|der Rücktritt / Verzicht|renuncia,renuncias
+Politik|la sesión|die Sitzung|sesión,sesiones
+Politik|la paz|der Frieden|paz
+Politik|la democracia|die Demokratie|democracia,democracias
+Wirtschaft|la economía|die Wirtschaft|economía,economías
+Wirtschaft|la inflación|die Inflation|inflación
+Wirtschaft|la recesión|die Rezession|recesión
+Wirtschaft|la tasa de interés|der Zinssatz|tasa de interés,tasas de interés
+Wirtschaft|el banco central|die Zentralbank|banco central,bancos centrales
+Wirtschaft|el crecimiento|das Wachstum|crecimiento
+Wirtschaft|el aumento|der Anstieg|aumento,aumentos
+Wirtschaft|la subida|der Anstieg / die Erhöhung|subida,subidas
+Wirtschaft|la caída|der Rückgang / Sturz|caída,caídas
+Wirtschaft|la deuda|die Schulden / Schuld|deuda,deudas
+Wirtschaft|el presupuesto|das Budget|presupuesto,presupuestos
+Wirtschaft|la inversión|die Investition|inversión,inversiones
+Wirtschaft|el impuesto|die Steuer|impuesto,impuestos
+Wirtschaft|la tarifa|der Tarif / die Gebühr|tarifa,tarifas
+Wirtschaft|el arancel|der Zoll / Einfuhrzoll|arancel,aranceles
+Wirtschaft|el empleo|die Beschäftigung|empleo,empleos
+Wirtschaft|el desempleo|die Arbeitslosigkeit|desempleo
+Wirtschaft|el salario mínimo|der Mindestlohn|salario mínimo,salarios mínimos
+Wirtschaft|el sueldo|das Gehalt|sueldo,sueldos
+Wirtschaft|la pensión|die Pension / Rente|pensión,pensiones
+Wirtschaft|la huelga|der Streik|huelga,huelgas
+Wirtschaft|la empresa|das Unternehmen|empresa,empresas
+Wirtschaft|la industria|die Industrie|industria,industrias
+Wirtschaft|el comercio|der Handel|comercio
+Wirtschaft|el petróleo|das Erdöl|petróleo
+Wirtschaft|la minería|der Bergbau|minería
+Wirtschaft|la exportación|die Ausfuhr|exportación,exportaciones
+Wirtschaft|las ganancias|die Gewinne|ganancias
+Wirtschaft|la pérdida|der Verlust|pérdida,pérdidas
+Wirtschaft|el gasto|die Ausgabe / der Aufwand|gasto,gastos
+Wirtschaft|los ingresos|die Einnahmen|ingresos
+Wirtschaft|la producción|die Produktion|producción
+Wirtschaft|la escasez|die Knappheit|escasez
+Wirtschaft|el consumo|der Konsum / Verbrauch|consumo
+Wirtschaft|la negociación comercial|die Handelsverhandlung|negociación comercial,negociaciones comerciales
+Gesellschaft|la vivienda|der Wohnraum / die Wohnung|vivienda,viviendas
+Gesellschaft|el alquiler|die Miete|alquiler,alquileres
+Gesellschaft|la desigualdad|die Ungleichheit|desigualdad,desigualdades
+Gesellschaft|la pobreza|die Armut|pobreza
+Gesellschaft|la educación|die Bildung|educación
+Gesellschaft|la enseñanza|der Unterricht|enseñanza
+Gesellschaft|la salud|die Gesundheit|salud
+Gesellschaft|la población|die Bevölkerung|población,poblaciones
+Gesellschaft|la comunidad|die Gemeinschaft|comunidad,comunidades
+Gesellschaft|la migración|die Migration|migración
+Gesellschaft|la ciudadanía|die Bürgerschaft|ciudadanía
+Gesellschaft|el apoyo|die Unterstützung|apoyo
+Gesellschaft|la protesta|der Protest|protesta,protestas
+Gesellschaft|la manifestación|die Demonstration|manifestación,manifestaciones
+Gesellschaft|el transporte|der Verkehr / Transport|transporte
+Gesellschaft|la carretera|die Überlandstraße|carretera,carreteras
+Gesellschaft|el cierre|die Schließung / der Abschluss|cierre,cierres
+Gesellschaft|el retraso|die Verspätung|retraso,retrasos
+Gesellschaft|el turismo|der Tourismus|turismo
+Gesellschaft|la temporada|die Saison|temporada,temporadas
+Gesellschaft|la seguridad|die Sicherheit|seguridad
+Gesellschaft|las autoridades|die Behörden|autoridades
+Gesellschaft|la prioridad|die Priorität|prioridad,prioridades
+Gesellschaft|el desafío|die Herausforderung|desafío,desafíos
+Gesellschaft|el riesgo|das Risiko|riesgo,riesgos
+Gesellschaft|la crisis|die Krise|crisis
+Gesellschaft|el impacto|die Auswirkung / der Aufprall|impacto,impactos
+Justiz|la justicia|die Justiz / Gerechtigkeit|justicia
+Justiz|la investigación|die Untersuchung / Forschung|investigación,investigaciones
+Justiz|la fiscalía|die Staatsanwaltschaft|fiscalía,fiscalías
+Justiz|el tribunal|das Gericht|tribunal,tribunales
+Justiz|el juez|der Richter|juez,jueces
+Justiz|la jueza|die Richterin|jueza,juezas
+Justiz|la sentencia|das Urteil|sentencia,sentencias
+Justiz|la denuncia|die Anzeige / Beschwerde|denuncia,denuncias
+Justiz|la audiencia|die Anhörung / das Publikum|audiencia,audiencias
+Justiz|la apelación|die Berufung vor Gericht|apelación,apelaciones
+Justiz|la corrupción|die Korruption|corrupción
+Justiz|la sanción|die Sanktion|sanción,sanciones
+Justiz|los derechos humanos|die Menschenrechte|derechos humanos
+Justiz|el delito|die Straftat|delito,delitos
+Justiz|la prisión|das Gefängnis / die Haft|prisión,prisiones
+Justiz|la prueba|der Beweis / Test|prueba,pruebas
+Umwelt|la sequía|die Dürre|sequía,sequías
+Umwelt|el incendio forestal|der Waldbrand|incendio forestal,incendios forestales
+Umwelt|el incendio|der Brand|incendio,incendios
+Umwelt|la inundación|die Überschwemmung|inundación,inundaciones
+Umwelt|el cambio climático|der Klimawandel|cambio climático
+Umwelt|el medio ambiente|die Umwelt|medio ambiente,medioambiente
+Umwelt|la contaminación|die Verschmutzung|contaminación
+Umwelt|la emergencia|der Notfall|emergencia,emergencias
+Umwelt|el fenómeno|das Phänomen|fenómeno,fenómenos
+Umwelt|la tormenta|das Unwetter|tormenta,tormentas
+Umwelt|la alerta|die Warnung|alerta,alertas
+Umwelt|la ola de calor|die Hitzewelle|ola de calor,olas de calor
+Umwelt|el pronóstico|die Prognose|pronóstico,pronósticos
+Umwelt|el sismo|das Erdbeben|sismo,sismos
+Umwelt|la energía|die Energie|energía,energías
+Umwelt|el apagón|der Stromausfall|apagón,apagones
+Umwelt|el recurso|die Ressource / das Rechtsmittel|recurso,recursos
+Umwelt|el bombero|der Feuerwehrmann|bombero,bomberos
+Umwelt|el daño|der Schaden|daño,daños
+Umwelt|el rescate|die Rettung|rescate,rescates
+Kultur|el estreno|die Premiere|estreno,estrenos
+Kultur|la película|der Film|película,películas
+Kultur|el premio|der Preis / die Auszeichnung|premio,premios
+Kultur|la exposición|die Ausstellung|exposición,exposiciones
+Kultur|el festival|das Festival|festival,festivales
+Kultur|el concierto|das Konzert|concierto,conciertos
+Kultur|el patrimonio|das Kulturerbe / Vermögen|patrimonio
+Kultur|la obra|das Werk / Bauwerk|obra,obras
+Kultur|el descubrimiento|die Entdeckung|descubrimiento,descubrimientos
+Kultur|la ciencia|die Wissenschaft|ciencia,ciencias
+Kultur|la tecnología|die Technologie|tecnología,tecnologías
+Kultur|la inteligencia artificial|die künstliche Intelligenz|inteligencia artificial
+Kultur|el avance|der Fortschritt|avance,avances
+Kultur|las redes sociales|die sozialen Netzwerke|redes sociales
+Kultur|la victoria|der Sieg|victoria,victorias
+Kultur|la derrota|die Niederlage|derrota,derrotas
+Kultur|el campeonato|die Meisterschaft|campeonato,campeonatos
+Kultur|la selección|die Auswahl / Nationalmannschaft|selección,selecciones
+Verben|anunciar|ankündigen|anunciar,anuncia,anuncian,anunció,anunciaron,anunciará,anunciado
+Verben|aprobar|genehmigen / beschließen|aprobar,aprueba,aprueban,aprobó,aprobaron,aprobado,aprobada
+Verben|rechazar|ablehnen|rechazar,rechaza,rechazan,rechazó,rechazaron,rechazado
+Verben|exigir|fordern|exigir,exige,exigen,exigió,exigieron
+Verben|advertir|warnen / hinweisen|advertir,advierte,advierten,advirtió,advirtieron
+Verben|afectar|betreffen / beeinträchtigen|afectar,afecta,afectan,afectó,afectará,afectados,afectadas
+Verben|aumentar|steigen / erhöhen|aumentar,aumenta,aumentan,aumentó,aumentaron,aumentará
+Verben|disminuir|sinken / verringern|disminuir,disminuye,disminuyen,disminuyó
+Verben|reducir|senken / verringern|reducir,reduce,reducen,redujo,redujeron,reducirá
+Verben|subir|steigen / anheben|sube,suben,subió,subirá,subirán,subieron
+Verben|alcanzar|erreichen|alcanzar,alcanza,alcanzan,alcanzó,alcanzaron,alcanzará
+Verben|superar|übertreffen / überwinden|superar,supera,superan,superó,superará
+Verben|confirmar|bestätigen|confirmar,confirma,confirman,confirmó,confirmaron,confirmado
+Verben|convocar|einberufen / aufrufen|convocar,convoca,convocan,convocó,convocaron,convocado
+Verben|ratificar|bekräftigen / ratifizieren|ratificar,ratifica,ratifican,ratificó,ratificado
+Verben|aplazar|verschieben|aplazar,aplaza,aplazan,aplazó,aplazado,aplazada
+Verben|suspender|aussetzen / absagen|suspender,suspende,suspenden,suspendió,suspendido,suspendida
+Verben|declarar|erklären|declarar,declara,declaran,declaró,declarado,declarada
+Verben|acordar|vereinbaren|acordar,acuerda,acuerdan,acordó,acordaron,acordado
+Verben|negociar|verhandeln|negociar,negocia,negocian,negoció
+Verben|debatir|debattieren|debatir,debaten,debatió,debatirá,debatirán
+Verben|enfrentar|sich stellen / konfrontieren|enfrentar,enfrenta,enfrentan,enfrentará
+Verben|plantear|vorbringen / vorschlagen|plantear,plantea,plantean,planteó
+Verben|impulsar|fördern / vorantreiben|impulsar,impulsa,impulsan,impulsó,impulsará
+Verben|denunciar|anzeigen / anprangern|denunciar,denuncian,denunció,denunciaron
+Verben|investigar|untersuchen|investigar,investiga,investigan,investigó
+Verben|mantener|aufrechterhalten|mantener,mantiene,mantienen,mantuvo,mantendrá
+Verben|proteger|schützen|proteger,protege,protegen,protegido
+Verben|permitir|ermöglichen / erlauben|permitir,permite,permiten,permitió,permitirá
+Verben|prever|erwarten / vorhersehen|prever,prevé,prevén,previsto,prevista
+Verben|abordar|sich befassen mit|abordar,aborda,abordan,abordó,abordará
+Verben|destacar|hervorheben|destacar,destaca,destacan,destacó
+Verben|respaldar|unterstützen|respaldar,respalda,respaldan,respaldó
+Verben|registrar|verzeichnen / registrieren|registrar,registra,registran,registró,registraron
+Verben|reclamar|einfordern / reklamieren|reclamar,reclama,reclaman,reclamó
+Verben|acusar|beschuldigen|acusar,acusa,acusan,acusó,acusado,acusada
+Verben|descartar|ausschließen / verwerfen|descartar,descarta,descartan,descartó
+Verben|recuperar|zurückgewinnen|recuperar,recupera,recuperan,recuperó
+Verben|lograr|erreichen / schaffen|lograr,logra,logran,logró,lograron
+Verben|firmar|unterzeichnen|firmar,firma,firmó,firmaron,firmará
+Redewendungen|a pesar de|trotz|a pesar de,a pesar del
+Redewendungen|a raíz de|infolge von|a raíz de,a raíz del
+Redewendungen|a partir de|ab / von … an|a partir de,a partir del
+Redewendungen|en busca de|auf der Suche nach|en busca de,en busca del
+Redewendungen|a favor de|zugunsten von|a favor de,a favor del
+Redewendungen|en contra de|gegen|en contra de,en contra del
+Redewendungen|frente a|angesichts / gegenüber|frente a,frente al
+Redewendungen|en medio de|mitten in|en medio de,en medio del
+Redewendungen|debido a|aufgrund von|debido a,debido al
+Redewendungen|por primera vez|zum ersten Mal|por primera vez
+Redewendungen|en torno a|rund um / ungefähr|en torno a,en torno al
+Redewendungen|a lo largo de|im Verlauf von|a lo largo de,a lo largo del
+Redewendungen|de acuerdo con|laut / gemäß|de acuerdo con
+Redewendungen|por parte de|seitens|por parte de,por parte del
+Redewendungen|dejar en suspenso|vorerst offenlassen|deja en suspenso,dejan en suspenso,dejó en suspenso
+Redewendungen|poner en marcha|in Gang setzen|poner en marcha,pone en marcha,ponen en marcha,puso en marcha

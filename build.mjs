@@ -10,12 +10,14 @@ const words=lines('words').map(line=>{const [t,s]=line.split('|');return [t,pair
 const extra=lines('extra').map(l=>l.split('|'))
 const field=lines('field').map(l=>l.split('|'))
 const ref=read('reference.txt').split('\n\n')
-const db={lessons,words,extra,field,ref}
+const newsWords=lines('news-words').map(line=>line.split('|').slice(0,3))
+const edition=JSON.parse(read('edition.json'))
+const db={lessons,words,extra,field,ref,newsWords,edition}
 const page=read('template.html')
  .replace('@STYLE@',()=>read('style.css'))
  .replace('@DATA@',()=>JSON.stringify(db).replaceAll('<','\\u003c'))
  .replace('@ART@',()=>read('quito.svg'))
- .replace('@APP@',()=>read('scenes.js')+'\n'+read('app.js'))
+ .replace('@APP@',()=>read('scenes.js')+'\n'+read('app.js').replace('/* NEWS */',()=>read('news.js')))
 mkdirSync('docs',{recursive:true})
 writeFileSync('docs/index.html',page+'\n')
 writeFileSync('docs/grammatik.html','<!doctype html><meta charset=utf-8><meta http-equiv=refresh content="0;url=index.html#buch"><a href="index.html#buch">Zum Handbuch</a>\n')

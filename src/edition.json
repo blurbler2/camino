@@ -1,0 +1,264 @@
+{
+  "generated": "2026-12-16T18:53:35+00:00",
+  "feeds": 8,
+  "stories": [
+    {
+      "url": "https://eluniverso.com/politica/ejecutivo/gobierno-declara-como-prioridad-nacional-la-atencion-de-la-emergencia-por-eventos-asociados-al-fenomeno-de-el-nino-nota/",
+      "title": "Gobierno declara como prioridad nacional la atención de la emergencia por eventos …",
+      "region": "Ecuador",
+      "source": "El Universo",
+      "date": "2026-12-15T19:21:38+00:00",
+      "hits": [
+        {
+          "id": 0,
+          "form": "Gobierno"
+        },
+        {
+          "id": 169,
+          "form": "declara"
+        },
+        {
+          "id": 93,
+          "form": "prioridad"
+        }
+      ]
+    },
+    {
+      "url": "https://elpais.com/mexico/2026-12-16/ciudad-de-mexico-aprueba-la-ley-que-liga-el-aumento-del-alquiler-al-de-la-inflacion-aunque-cambie-el-inquilino-del-inmueble.html",
+      "title": "Ciudad de México aprueba la ley que liga el aumento del alquiler …",
+      "region": "México",
+      "source": "EL PAÍS",
+      "date": "2026-12-16T14:49:46+00:00",
+      "hits": [
+        {
+          "id": 153,
+          "form": "aprueba"
+        },
+        {
+          "id": 19,
+          "form": "ley"
+        },
+        {
+          "id": 42,
+          "form": "aumento"
+        }
+      ]
+    },
+    {
+      "url": "https://elpais.com/america-colombia/2026-12-16/salario-minimo-en-colombia-2027-cuanto-sube-el-monto-y-como-afecta-a-los-precios-y-tarifas.html",
+      "title": "Salario mínimo en Colombia 2027: cuánto sube el monto y cómo afecta …",
+      "region": "Colombia",
+      "source": "EL PAÍS",
+      "date": "2026-12-16T15:07:45+00:00",
+      "hits": [
+        {
+          "id": 53,
+          "form": "Salario mínimo"
+        },
+        {
+          "id": 161,
+          "form": "sube"
+        },
+        {
+          "id": 157,
+          "form": "afecta"
+        }
+      ]
+    },
+    {
+      "url": "https://elpais.com/chile/2026-12-16/el-banco-central-ratifica-el-escenario-de-recesion-en-chile-con-una-caida-del-05-de-crecimiento-economico-para-el-cierre-de-2026.html",
+      "title": "El Banco Central ratifica el escenario de recesión en Chile con una …",
+      "region": "Chile",
+      "source": "EL PAÍS",
+      "date": "2026-12-16T12:54:07+00:00",
+      "hits": [
+        {
+          "id": 40,
+          "form": "Banco Central"
+        },
+        {
+          "id": 166,
+          "form": "ratifica"
+        },
+        {
+          "id": 38,
+          "form": "recesión"
+        }
+      ]
+    },
+    {
+      "url": "https://elpais.com/argentina/2026-12-15/argentina-registra-en-noviembre-una-inflacion-del-15-y-se-encamina-a-cerrar-el-ano-en-torno-al-30.html",
+      "title": "Argentina registra en noviembre una inflación del 1,5% y se encamina a …",
+      "region": "Argentina",
+      "source": "EL PAÍS",
+      "date": "2026-12-15T21:23:57+00:00",
+      "hits": [
+        {
+          "id": 185,
+          "form": "registra"
+        },
+        {
+          "id": 37,
+          "form": "inflación"
+        }
+      ]
+    },
+    {
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-16/los-alcaldes-del-psoe-en-la-femp-piden-que-el-congreso-para-escoger-al-sucesor-de-sanchez-sea-despues-de-las-elecciones-de-mayo.html",
+      "title": "Los alcaldes del PSOE en la FEMP piden que el congreso para …",
+      "region": "España",
+      "source": "EL PAÍS",
+      "date": "2026-12-16T17:37:57+00:00",
+      "hits": [
+        {
+          "id": 11,
+          "form": "alcaldes"
+        },
+        {
+          "id": 2,
+          "form": "congreso"
+        }
+      ]
+    },
+    {
+      "url": "https://elpais.com/america/2026-12-16/el-gobierno-de-laura-fernandez-desafia-a-la-justicia-en-costa-rica-al-imponer-su-presupuesto-de-2027.html",
+      "title": "… Fernández desafía a la Justicia en Costa Rica al imponer su presupuesto …",
+      "region": "América",
+      "source": "EL PAÍS",
+      "date": "2026-12-16T15:00:40+00:00",
+      "hits": [
+        {
+          "id": 98,
+          "form": "Justicia"
+        },
+        {
+          "id": 46,
+          "form": "presupuesto"
+        }
+      ]
+    },
+    {
+      "url": "https://eluniverso.com/politica/expedientes/caso-goleada-audiencia-de-apelacion-a-prision-preventiva-de-ocho-procesados-se-aplaza-nota/",
+      "title": "Caso Goleada: audiencia de apelación a prisión preventiva de ocho procesados se …",
+      "region": "Ecuador",
+      "source": "El Universo",
+      "date": "2026-12-15T15:26:45+00:00",
+      "hits": [
+        {
+          "id": 106,
+          "form": "audiencia"
+        },
+        {
+          "id": 107,
+          "form": "apelación"
+        },
+        {
+          "id": 112,
+          "form": "prisión"
+        }
+      ]
+    },
+    {
+      "url": "https://elpais.com/mexico/2026-12-16/sheinbaum-insiste-en-seguir-trabajando-por-un-acuerdo-comercial-con-estados-unidos-tras-la-cumbre-del-g-20.html",
+      "title": "… seguir trabajando por un acuerdo comercial con Estados Unidos tras la cumbre …",
+      "region": "México",
+      "source": "EL PAÍS",
+      "date": "2026-12-16T15:09:41+00:00",
+      "hits": [
+        {
+          "id": 21,
+          "form": "acuerdo"
+        },
+        {
+          "id": 22,
+          "form": "cumbre"
+        }
+      ]
+    },
+    {
+      "url": "https://elpais.com/america-colombia/2026-12-16/el-gobierno-convoca-sesiones-extraordinarias-al-congreso-para-debatir-la-reforma-tributaria.html",
+      "title": "El Gobierno convoca al Congreso a sesiones extraordinarias para debatir la reforma …",
+      "region": "Colombia",
+      "source": "EL PAÍS",
+      "date": "2026-12-16T13:30:22+00:00",
+      "hits": [
+        {
+          "id": 165,
+          "form": "convoca"
+        },
+        {
+          "id": 33,
+          "form": "sesiones"
+        },
+        {
+          "id": 172,
+          "form": "debatir"
+        }
+      ]
+    },
+    {
+      "url": "https://elpais.com/chile/2026-12-15/nominada-a-los-premios-goya-hangar-rojo-la-pelicula-chilena-sobre-el-dilema-entre-la-obediencia-y-la-conciencia-en-medio-del-golpe-de-pinochet.html",
+      "title": "Nominada a los Premios Goya ‘Hangar rojo’, la película chilena sobre el …",
+      "region": "Chile",
+      "source": "EL PAÍS",
+      "date": "2026-12-15T18:37:15+00:00",
+      "hits": [
+        {
+          "id": 136,
+          "form": "Premios"
+        },
+        {
+          "id": 135,
+          "form": "película"
+        }
+      ]
+    },
+    {
+      "url": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-respalda-con-una-solida-mayoria-el-nombramiento-de-hernandez-de-cos-para-la-presidencia-del-bce.html",
+      "title": "El Parlamento Europeo respalda con una sólida mayoría el nombramiento de Hernández …",
+      "region": "Argentina",
+      "source": "EL PAÍS",
+      "date": "2026-12-15T12:22:59+00:00",
+      "hits": [
+        {
+          "id": 4,
+          "form": "Parlamento"
+        },
+        {
+          "id": 184,
+          "form": "respalda"
+        },
+        {
+          "id": 16,
+          "form": "mayoría"
+        }
+      ]
+    },
+    {
+      "url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
+      "title": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de …",
+      "region": "España",
+      "source": "EL PAÍS",
+      "date": "2026-12-16T17:24:07+00:00",
+      "hits": [
+        {
+          "id": 100,
+          "form": "Fiscalía"
+        }
+      ]
+    },
+    {
+      "url": "https://elpais.com/america/2026-12-16/el-caso-de-daniel-alves-impulsa-en-brasil-protocolos-contra-el-acoso-en-bares-y-locales-nocturnos.html",
+      "title": "… ‘caso de Daniel Alves’ impulsa en Brasil protocolos contra el acoso en …",
+      "region": "América",
+      "source": "EL PAÍS",
+      "date": "2026-12-16T16:31:27+00:00",
+      "hits": [
+        {
+          "id": 175,
+          "form": "impulsa"
+        }
+      ]
+    }
+  ]
+}
