@@ -113,4 +113,10 @@ audio{max-width:100%}
 }
 .newsPanel{background:#fff1d2;border-color:#efdbb4}
 .source{font-weight:650;text-decoration:underline;text-underline-offset:4px;font-size:15px}
-mark{color:#143e38;background:#ffe4a6;border-radius:4px;padding:0 3px}
+ mark{color:#143e38;background:#ffe4a6;border-radius:4px;padding:0 3px}
+.diff{font-size:19px;line-height:1.8;font-weight:650}
+.diff span{padding:1px 3px;border-radius:5px}
+.diff-ok{color:var(--green)}
+.diff-accent{background:#fff0d6;text-decoration:underline wavy #b86a12;text-underline-offset:3px}
+.diff-missing{background:#fde3da;color:#8b2f1c;text-decoration:underline}
+.diff-extra{background:#ececec;color:#6b6b6b;text-decoration:line-through}

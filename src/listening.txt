@@ -1,0 +1,167 @@
+Anruf aus Quito|1|Achte auf Uhrzeit und Gate.
+Hola, soy Ana. Te llamo desde Quito. Mi vuelo llega mañana a las nueve. ¿Puedes esperarme en la puerta siete?
+Hallo, ich bin Ana. Ich rufe dich aus Quito an. Mein Flug kommt morgen um neun an. Kannst du mich an Gate sieben abholen?
+Mi vuelo llega mañana a las nueve.
+Wann kommt Anas Flug an?|morgen um neun|heute um sieben|morgen um sieben;Wo soll der Angerufene warten?|an Gate sieben|am Eingang des Hotels|an der Bushaltestelle
+vuelo=Flug;puerta=Gate
+
+Im Hotel|1|Notiere Zimmernummer und Stock.
+Buenas tardes, bienvenida al Hotel Sol. Su habitación es la doscientos cinco, en el segundo piso. El desayuno empieza a las siete en la planta baja.
+Guten Tag, willkommen im Hotel Sol. Ihr Zimmer ist 205 im zweiten Stock. Das Frühstück beginnt um sieben im Erdgeschoss.
+Su habitación es la doscientos cinco.
+Welche Zimmernummer hat die Person?|205|250|215;Wann beginnt das Frühstück?|um sieben|um zwei|um acht
+habitación=Zimmer;desayuno=Frühstück
+
+Im Café|1|Höre Preise und Getränke.
+Hola, ¿qué le gusta tomar? Hoy tenemos café, jugo de mora y pan fresco. El desayuno incluye café y pan, pero el jugo cuesta un dólar más.
+Hallo, was möchten Sie trinken? Heute haben wir Kaffee, Brombeersaft und frisches Brot. Das Frühstück umfasst Kaffee und Brot, aber der Saft kostet einen Dollar mehr.
+El jugo cuesta un dólar más.
+Was ist im Frühstück enthalten?|Kaffee und Brot|Kaffee und Saft|nur Saft;Was kostet extra?|der Saft|das Brot|der Kaffee
+mora=Brombeere;jugo=Saft
+
+Weg zur Apotheke|2|Folge den Richtungsangaben.
+Mire, la farmacia está en la próxima esquina. Siga dos cuadras y gire a la izquierda. La farmacia está enfrente de la iglesia, al lado de una panadería.
+Sehen Sie, die Apotheke ist an der nächsten Ecke. Gehen Sie zwei Blocks weiter und biegen Sie links ab. Die Apotheke liegt gegenüber der Kirche, neben einer Bäckerei.
+La farmacia está enfrente de la iglesia.
+An welcher Ecke ist die Apotheke?|an der nächsten Ecke|an der übernächsten Ecke|hinter der Kirche;Neben welchem Geschäft liegt die Apotheke?|neben einer Bäckerei|neben einem Markt|neben einem Hotel
+esquina=Ecke;panadería=Bäckerei
+
+Der Bus nach Otavalo|2|Merke dir Uhrzeit und Bahnsteig.
+Atención, pasajeros. El bus de las once a Otavalo sale del andén dos. El de las doce y media sale del andén cinco. Por favor, tengan listo el pasaje.
+Achtung, Fahrgäste. Der Bus um elf nach Otavalo fährt von Bahnsteig zwei. Der Bus um halb eins fährt von Bahnsteig fünf. Bitte halten Sie die Fahrkarte bereit.
+El bus de las once a Otavalo sale del andén dos.
+Von welchem Bahnsteig fährt der Bus um elf?|von Bahnsteig zwei|von Bahnsteig fünf|von Bahnsteig zwölf;Was sollen die Fahrgäste bereithalten?|die Fahrkarte|den Reisepass|das Gepäck
+andén=Bahnsteig;pasajero=Fahrgast
+
+An der Küste ankommen|2|Verwechsle „menos“ nicht mit „más“.
+Son las ocho y cuarto. El bus a la costa sale a las nueve menos diez. Si llega tarde, espere en la sala grande, junto a la ventanilla.
+Es ist Viertel nach acht. Der Bus an die Küste fährt um zehn vor neun. Wenn Sie zu spät kommen, warten Sie in der großen Halle am Schalter.
+El bus a la costa sale a las nueve menos diez.
+Wann fährt der Bus ab?|um 8 Uhr 50|um 8 Uhr 15|um 9 Uhr 10;Wo soll man warten?|in der großen Halle am Schalter|draußen vor dem Bahnhof|in der kleinen Cafeteria
+sala=Halle;ventanilla=Schalter
+
+Auf dem Markt|3|Höre Mengen und Preise.
+Las moras están a dos dólares la libra. El kilo de tomates cuesta tres dólares. Si lleva dos kilos, se lo dejo en cinco.
+Die Brombeeren kosten zwei Dollar pro Pfund. Das Kilo Tomaten kostet drei Dollar. Wenn Sie zwei Kilo nehmen, gebe ich sie Ihnen für fünf.
+El kilo de tomates cuesta tres dólares.
+Was kostet ein Kilo Tomaten?|drei Dollar|zwei Dollar|fünf Dollar;Was kostet der Doppelkauf von zwei Kilo?|fünf Dollar|sechs Dollar|vier Dollar
+libra=Pfund;tomate=Tomate
+
+Das Mittagsmenü|3|Achte auf Speisen und Getränke.
+El menú del día incluye sopa, arroz y ensalada. Puede elegir entre pollo y pescado. El plato cuesta cuatro dólares y no incluye bebida.
+Das Tagesmenü umfasst Suppe, Reis und Salat. Sie können zwischen Huhn und Fisch wählen. Das Gericht kostet vier Dollar und enthält kein Getränk.
+El menú del día incluye sopa, arroz y ensalada.
+Was kann man als Hauptgericht wählen?|Huhn oder Fisch|Rind oder Schwein|nur Gemüse;Ist ein Getränk inbegriffen?|nein|ja, ein Kaffee|ja, ein Saft
+ensalada=Salat;bebida=Getränk
+
+Eine Jacke kaufen|3|Merke dir Farbe und Größe.
+La chaqueta negra está en talla mediana. La azul solo queda en talla grande. Si quiere, puedo buscar otro color en la tienda de la esquina.
+Die schwarze Jacke gibt es in Größe M. Die blaue gibt es nur noch in Größe L. Wenn Sie möchten, kann ich in dem Laden an der Ecke nach einer anderen Farbe suchen.
+La chaqueta negra está en talla mediana.
+Welche Jacke gibt es in Größe M?|die schwarze|die blaue|beide;Wohin geht die Verkäuferin eventuell?|in den Laden an der Ecke|zu einer anderen Kundin|ins Lager der Bank
+chaqueta=Jacke;talla=Größe
+
+Ein Sonntag zu Hause|4|Ordne die Tageszeiten zu.
+Los domingos me levanto tarde y desayuno con mi familia. Después salgo a caminar por el parque. Por la noche preparo la comida y leo un poco.
+Sonntags stehe ich spät auf und frühstücke mit meiner Familie. Danach gehe ich im Park spazieren. Abends koche ich und lese ein wenig.
+Los domingos me levanto tarde.
+Wann kocht die Person?|abends|morgens|mittags;Was macht die Person nach dem Frühstück?|im Park spazieren|im Büro arbeiten|einkaufen im Markt
+parque=Park;familia=Familie
+
+Eine Einladung|4|Höre Wochentag und Anzahl.
+Hola, ¿qué haces el sábado? Tengo dos entradas para un concierto en el centro. Si quieres, comemos primero en mi casa y luego vamos juntos.
+Hallo, was machst du am Samstag? Ich habe zwei Karten für ein Konzert im Zentrum. Wenn du magst, essen wir zuerst bei mir und gehen dann zusammen hin.
+Tengo dos entradas para un concierto.
+Was schlägt die Person vor?|zuerst bei ihr zu essen und dann zum Konzert zu gehen|direkt ins Restaurant zu gehen|am Sonntag ins Kino zu gehen;Wie viele Karten hat die Person?|zwei|drei|eine
+entrada=Eintrittskarte;concierto=Konzert
+
+Meine Familie in Cuenca|4|Notiere Beruf und Familienmitglied.
+Vivo con mis abuelos en Cuenca. Mi madre trabaja en un hospital y mi hermano estudia música. Todos los viernes cenamos juntos en casa.
+Ich wohne mit meinen Großeltern in Cuenca. Meine Mutter arbeitet in einem Krankenhaus und mein Bruder studiert Musik. Jeden Freitag essen wir gemeinsam zu Hause zu Abend.
+Mi madre trabaja en un hospital.
+Wo wohnt die sprechende Person?|bei den Großeltern in Cuenca|bei der Mutter in Quito|allein in der Schule;Was macht der Bruder?|er studiert Musik|er arbeitet im Krankenhaus|er kocht jeden Freitag
+abuelos=Großeltern;hospital=Krankenhaus
+
+Ausflug zum See|5|Achte auf Uhrzeit und Reiseutensilien.
+Mañana vamos a visitar el lago. Salimos a las seis de la mañana porque hace mucho calor al mediodía. Lleven agua, protector solar y una chaqueta para la tarde.
+Morgen besuchen wir den See. Wir brechen um sechs Uhr morgens auf, weil es mittags sehr heiß ist. Nehmen Sie Wasser, Sonnencreme und eine Jacke für den Nachmittag mit.
+Salimos a las seis de la mañana.
+Warum starten sie früh?|weil es mittags sehr heiß ist|weil der Bus früh kommt|weil es nachts regnet;Was soll man mitnehmen?|Wasser, Sonnencreme und eine Jacke|nur Sonnencreme|einen Regenschirm und Stiefel
+lago=See;protector solar=Sonnencreme
+
+Wetter in den Anden|5|Unterscheide „por la mañana“ und „por la tarde“.
+Por la mañana el cielo está despejado, pero por la tarde puede llover. Si hay niebla, no subimos a la montaña. Vamos a decidir después del desayuno.
+Morgens ist der Himmel klar, aber nachmittags kann es regnen. Wenn es Nebel gibt, steigen wir nicht auf den Berg. Wir entscheiden nach dem Frühstück.
+Por la tarde puede llover.
+Was ist morgens zu erwarten?|ein klarer Himmel|starker Regen|dichter Nebel;Wann fällt die Entscheidung?|nach dem Frühstück|am Abend|vor dem Schlafengehen
+niebla=Nebel;cielo=Himmel
+
+Ein Rad in Baños|5|Höre Preise und Rückgabezeit.
+La bicicleta cuesta doce dólares por día. El casco está incluido y el candado cuesta dos dólares más. Devuélvala antes de las seis en la misma oficina.
+Das Fahrrad kostet zwölf Dollar pro Tag. Der Helm ist inbegriffen und das Schloss kostet zwei Dollar extra. Geben Sie es vor sechs Uhr in derselben Büroeinheit zurück.
+El casco está incluido.
+Was kostet extra?|das Schloss|der Helm|die Rückgabe;Bis wann muss man das Rad zurückgeben?|vor sechs Uhr|vor zwölf Uhr|bis zwei Uhr
+casco=Helm;candado=Schloss
+
+Gestern im Zentrum|6|Ordne die Ereignisse in der Vergangenheit.
+Ayer fui al centro con mi hermana. Visitamos una iglesia antigua y compramos artesanías en la plaza. Después comimos empanadas y volvimos a casa en bus.
+Gestern ging ich mit meiner Schwester ins Zentrum. Wir besuchten eine alte Kirche und kauften auf dem Platz Kunsthandwerk. Danach aßen wir Empanadas und fuhren mit dem Bus nach Hause.
+Visitamos una iglesia antigua.
+Was kauften sie auf dem Platz?|Kunsthandwerk|Kaffee|Kleidung;Wie fuhren sie nach Hause?|mit dem Bus|mit dem Taxi|zu Fuß
+artesanía=Kunsthandwerk;empanada=Empanada
+
+Kindheit am Fluss|6|Achte auf Gewohnheiten mit Imperfecto.
+Cuando era niño, vivía cerca del río y siempre jugaba al fútbol con mis vecinos. En verano íbamos a la casa de mis tíos en el campo.
+Als ich ein Kind war, wohnte ich in der Nähe des Flusses und spielte immer mit meinen Nachbarn Fußball. Im Sommer fuhren wir zum Haus meiner Verwandten auf dem Land.
+Cuando era niño, vivía cerca del río.
+Mit wem spielte die Person Fußball?|mit den Nachbarn|mit den Lehrern|mit den Cousins;Wohin fuhren sie im Sommer?|aufs Land zu Verwandten|ans Meer in ein Hotel|in die Schule der Stadt
+río=Fluss;verano=Sommer
+
+Regen am Strand|6|Erkenne Hintergrund und plötzliches Ereignis.
+Estábamos en la playa cuando empezó a llover. Corrimos al hotel y, al llegar, vimos que habíamos olvidado las toallas.
+Wir waren am Strand, als es zu regnen begann. Wir rannten ins Hotel und sahen beim Ankommen, dass wir die Handtücher vergessen hatten.
+Estábamos en la playa cuando empezó a llover.
+Was begann am Strand?|es begann zu regnen|ein Gewitter mit Schnee|ein Picknick;Was hatten sie vergessen?|die Handtücher|die Sonnencreme|die Schlüssel
+playa=Strand;toalla=Handtuch
+
+Das verlorene Handy|7|Achte auf „se me perdió“ und den Ort.
+Buenas tardes, se me perdió el celular esta mañana. Lo usé por última vez en el mercado. Si alguien lo encuentra, por favor llame a este número.
+Guten Tag, mir ist heute Morgen das Handy abhandengekommen. Ich habe es zuletzt auf dem Markt benutzt. Wenn es jemand findet, rufen Sie bitte diese Nummer an.
+Se me perdió el celular esta mañana.
+Wo wurde das Handy zuletzt benutzt?|auf dem Markt|im Hotel|im Bus;Was soll der Finder tun?|diese Nummer anrufen|das Handy ins Hotel bringen|zur Polizei gehen
+celular=Handy;mercado=Markt
+
+In der Apotheke|7|Notiere Körperteile und Zeitangaben.
+Me duele la cabeza y la garganta desde ayer. No tengo fiebre, pero quiero algo para la tos. ¿Necesito una receta?
+Mir tun seit gestern der Kopf und der Hals weh. Ich habe kein Fieber, aber ich möchte etwas gegen den Husten. Brauche ich ein Rezept?
+Me duele la cabeza y la garganta.
+Seit wann hat die Person Schmerzen?|seit gestern|seit einer Woche|seit heute Abend;Hat die Person Fieber?|nein|ja, hohes Fieber|nur leichtes Fieber
+garganta=Hals;tos=Husten
+
+Reklamation an der Rezeption|7|Höre die Bitte an der Rezeption.
+Buenas tardes, la ducha de la habitación no funciona. ¿Podría cambiarme a otro cuarto o enviar a alguien para arreglarla? Le agradezco la ayuda.
+Guten Tag, die Dusche im Zimmer funktioniert nicht. Könnten Sie mir ein anderes Zimmer geben oder jemanden schicken, um sie zu reparieren? Ich danke Ihnen für die Hilfe.
+La ducha de la habitación no funciona.
+Was funktioniert im Zimmer nicht?|die Dusche|das Licht|die Heizung;Was bittet die Person an der Rezeption?|um einen Zimmerwechsel oder eine Reparatur|um eine kostenlose Mahlzeit|um einen späteren Check-out
+ducha=Dusche;cambiar=wechseln
+
+Meinung über Quito|8|Unterscheide Meinung und Einwand.
+Creo que Quito es una ciudad muy interesante, aunque el tráfico es complicado. Entiendo que la gente prefiera vivir cerca del centro, pero no creo que sea barato.
+Ich glaube, Quito ist eine sehr interessante Stadt, obwohl der Verkehr kompliziert ist. Ich verstehe, dass die Leute lieber in der Nähe des Zentrums wohnen, aber ich glaube nicht, dass es günstig ist.
+Creo que Quito es una ciudad muy interesante.
+Wie findet die Person den Verkehr?|kompliziert|sehr ruhig|billig;Was glaubt die Person über das Wohnen im Zentrum?|es ist nicht günstig|es ist sehr günstig|niemand möchte dort wohnen
+ciudad=Stadt;tráfico=Verkehr
+
+Plan für heute Abend|8|Achte auf „cuando“ mit Subjuntivo.
+Cuando llegue a casa, voy a estudiar español media hora. Espero que mi hermana me ayude con la pronunciación y que practiquemos juntas.
+Wenn ich zu Hause ankomme, werde ich eine halbe Stunde Spanisch lernen. Ich hoffe, dass meine Schwester mir bei der Aussprache hilft und wir zusammen üben.
+Cuando llegue a casa, voy a estudiar español.
+Was möchte die Person nach der Ankunft tun?|eine halbe Stunde Spanisch lernen|sofort schlafen|mit der Schwester kochen;Wobei soll die Schwester helfen?|bei der Aussprache|bei den Hausaufgaben|beim Einkaufen
+pronunciación=Aussprache;media hora=halbe Stunde
+
+Reiseträume|8|Höre die Bedingung mit „si tuviera“.
+Si tuviera más tiempo, viajaría por toda la costa de Ecuador. Me gustaría conocer pequeños pueblos de pescadores y aprender de su comida.
+Wenn ich mehr Zeit hätte, würde ich die ganze Küste Ecuadors bereisen. Ich würde gern kleine Fischerdörfer kennenlernen und von ihrer Küche lernen.
+Si tuviera más tiempo, viajaría por toda la costa.
+Was würde die Person mit mehr Zeit tun?|die Küste Ecuadors bereisen|in Quito bleiben|nach Europa fliegen;Was möchte die Person in den Dörfern kennenlernen?|die Küche der Fischer|neue Hotels|Musikschulen
+pueblo=Dorf;pescador=Fischer

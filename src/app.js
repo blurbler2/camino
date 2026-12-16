@@ -22,7 +22,7 @@ const fmt=d=>new Date(d*86400000).toLocaleDateString('de-AT',{timeZone:'UTC',day
 const start=Date.UTC(2026,11,16)/86400000
 const deadline=start+47
 const storageKey='camino.ec.v2'
-const blank=()=>({version:2,steps:{},cards:{},fields:{},notes:{},scores:{},pace:60,rate:.87,current:0,checkpoint:{}})
+const blank=()=>({version:2,steps:{},cards:{},fields:{},notes:{},scores:{},pace:60,rate:.87,current:0,checkpoint:{},listening:{}})
 let S=blank(),stored=true
 try{Object.assign(S,JSON.parse(localStorage.getItem(storageKey)||'{}'))}catch{stored=false}
 function save(){
@@ -45,7 +45,8 @@ const paths={
  tune:'M3 7h3m5 0h10M3 17h10m5 0h3M6 7a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0M13 17a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0',
  sound:'M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14',
  right:'M5 12h14m-6-6 6 6-6 6',back:'M19 12H5m6-6-6 6 6 6',
- arrow:'m9 6 6 6-6 6',check:'m4 12 5 5L20 6',
+ arrow:'m9 6 6 6-6 6', check:'m4 12 5 5L20 6',
+ hear:'M4 14v-2a8 8 0 0 1 16 0v2M4 14a2 2 0 0 1 2-2h1v6H6a2 2 0 0 1-2-2zm16 0a2 2 0 0 0-2-2h-1v6h1a2 2 0 0 0 2-2z',
  mic:'M9 6a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5 11q0 7 7 7t7-7m-7 7v4',
  clock:'M12 7v5l3 2M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0',
  play:'M6 3 21 12 6 21z'
@@ -56,7 +57,7 @@ const link=(label,to,cl='primary')=>btn(label,`go('${to}')`,cl)
 const back=(name,to)=>`<div>${link(icon('back')+name,to,'plain')}</div>`
 const bar=(n,max)=>`<progress value="${n}" max="${max}" aria-label="Fortschritt"></progress>`
 const entry=(num,title,sub,fn,cl='')=>btn(`<span class="dot ${cl}">${num}</span><span class="grow">${title}<span class="sub">${sub}</span></span>${icon('arrow')}`,fn,'entry')
-const nav=[['heute','Heute','home'],['plan','Kurs','map'],['reden','Sprechen','talk'],['karten','Karten','cards'],['buch','Wissen','book']]
+const nav=[['heute','Heute','home'],['plan','Kurs','map'],['escucha','Hören','hear'],['reden','Sprechen','talk'],['karten','Karten','cards'],['buch','Wissen','book']]
 const modules=[
  ['Erste Kontakte','Begrüßen, nachfragen und ankommen','Stell dich ohne Hilfe vor und reagiere auf zwei Fragen.'],
  ['Quito auf eigene Faust','Orientierung, Zimmer und Verkehr','Kläre am falschen Bussteig, wie du noch ans Ziel kommst.'],
@@ -85,11 +86,12 @@ lessons.forEach((l,i)=>{
 })
 const groups=words.map(([t,items])=>[t,items.map(([a,b])=>addCard(a,b,t))])
 /* NEWS */
+/* LISTENING */
 const due=()=>Object.keys(S.cards).map(Number).filter(n=>S.cards[n].due<=day()).sort((a,b)=>S.cards[a].due-S.cards[b].due)
 function enroll(n){if(!S.cards[n])S.cards[n]={due:day(),level:0}}
 let sounds=[],generation=0,recording,clip,clock
 const listen=(text,label='')=>`<button class="${label?'':'icon'}" aria-label="${label||'Anhören'}" onclick="speak(${sounds.push(text)-1})">${icon('sound')}${label}</button>`
-function speak(n){
+function speak(n,slow=false){
  const noVoice=()=>notice('Kein Ton. Nutze den Lesetext oder aktiviere eine spanische Systemstimme.')
  if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return noVoice()
  const synth=speechSynthesis
@@ -100,7 +102,7 @@ function speak(n){
  if(all.length&&!v)return noVoice()
  if(v)u.voice=v
  u.lang=v?.lang||'es-EC'
- u.rate=S.rate
+ u.rate=slow?Math.max(.5,S.rate*.72):S.rate
  u.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))noVoice()}
  synth.speak(u)
 }
@@ -152,10 +154,10 @@ function render(){
  cleanup()
  const [page,x,y]=location.hash.slice(1).split('/')
  const i=+x||0,j=+y||0
- const section=({noticias:'plan',artikel:'plan',lektion:'plan',feld:'reden',szene:'reden',plus:'reden',check:'reden',review:'karten',verben:'buch',wissen:'buch'})[page]||page||'heute'
+ const section=({noticias:'plan',artikel:'plan',lektion:'plan',feld:'reden',szene:'reden',plus:'reden',check:'reden',review:'karten',verben:'buch',wissen:'buch',escucha:'escucha'})[page]||page||'heute'
  $('nav').innerHTML=nav.map(([url,label,k])=>`<a ${url===section?'class="active" aria-current="page"':''} href="#${url}">${icon(k)}${label}</a>`).join('')
  $('prefs').innerHTML=icon('tune')
- const routes={noticias:()=>newsPage(i),artikel:()=>article(i,j),szene:()=>scenes[i]?scene(i):talk(),plan,reden:talk,karten:cards,buch:book,setup:setup,review:review,verben:verbs,
+ const routes={noticias:()=>newsPage(i),artikel:()=>article(i,j),escucha:()=>listeningPage(x,y),szene:()=>scenes[i]?scene(i):talk(),plan,reden:talk,karten:cards,buch:book,setup:setup,review:review,verben:verbs,
   lektion:()=>lessons[i]&&titles[j]?lesson(i,j):plan(),feld:()=>field[i]?fieldPage(i):talk(),
   plus:()=>extra[i]?extraPage(i):talk(),check:()=>modules[i]?checkPage(i):talk()}
  root.innerHTML=(Object.hasOwn(routes,page)?routes[page]:home)()
@@ -179,6 +181,7 @@ function home(){
  <section class="card stack"><div class="spread"><h3>Dein Kursziel</h3><span class="badge">1. Feb. 2027</span></div>${bar(d,48)}
  <div class="spread"><span>${d} von 48 Lektionen</span>${link('Kurs ansehen '+icon('arrow'),'plan','plain')}</div><p class="dim">${schedule()}</p></section>
  ${newsTeaser()}
+ ${listenTeaser()}
  <section class="card stack"><h3>${due().length?due().length+' Karten fällig':'Wiederholen'}</h3>
  <p class="muted">${due().length?'Ruf die Antwort ab, bevor du nachsiehst.':'Wörter und Sätze aus deinen Lektionen kommen in deinen persönlichen Stapel.'}</p>
  ${link(due().length?'Jetzt abfragen':'Karten entdecken',due().length?'review':'karten','')}</section>
@@ -204,7 +207,7 @@ function plan(){
  ${modules.map(([name,desc,challenge],m)=>{
  const a=lessons.slice(m*6,m*6+6)
  return `<details class="group" ${m===active?'open':''}><summary><small>Modul ${m+1} · ${fmt(start+m*6)} – ${fmt(start+m*6+5)} · ${a.filter((_,r)=>complete(m*6+r)).length}/6</small><br>${name}</summary>
- <p class="muted">${desc}</p>${m>=5?link("Noticias · "+newsLevels[m-5][0],"noticias/"+(m-5),"plain"):""}<div class="list">${a.map((l,r)=>{const n=m*6+r;return entry(complete(n)?icon('check'):pad(n+1),l.title,l.theme,`go('lektion/${n}/${firstStep(n)}')`,complete(n)?'ok':n===nextLesson()?'now':'')}).join('')}
+ <p class="muted">${desc}</p><div class="flex">${m>=5?link("Noticias · "+newsLevels[m-5][0],"noticias/"+(m-5),"plain"):""}${link('Hörlabor · Modul '+(m+1),'escucha/m'+m,'plain')}</div><div class="list">${a.map((l,r)=>{const n=m*6+r;return entry(complete(n)?icon('check'):pad(n+1),l.title,l.theme,`go('lektion/${n}/${firstStep(n)}')`,complete(n)?'ok':n===nextLesson()?'now':'')}).join('')}
  ${entry(icon('mic'),'Modulcheck',challenge,`go('check/${m}')`,S.checkpoint[m]?'ok':'')}</div></details>`
  }).join('')}
  <section class="card stack"><small>2. – 28. Februar</small><h2>27 Tage frei sprechen</h2>${link('Zum Gesprächstraining','reden')}</section></div>`
@@ -316,7 +319,8 @@ function hearing(i){
  <textarea id="dictation" placeholder="Diktat auf Spanisch …" aria-label="Diktat"></textarea>
  ${btn('Diktat vergleichen','compare(lessons['+i+'].ear[0])')}
  <div id="comparison" aria-live="polite"></div>
- ${hint('Lesetext & Übersetzung',reply(a[0],a[1]))}`
+ ${hint('Lesetext & Übersetzung',reply(a[0],a[1]))}
+ <p class="dim">Noch mehr Hörtexte und Diktate findest du im Hörlabor.</p>${link('Zum Hörlabor','escucha/m'+Math.floor(i/6),'plain')}`
 }
 function compare(s){
  const v=$('dictation').value
@@ -563,10 +567,10 @@ function setup(){
  <label>Spanische Stimme · Tempo<select onchange="S.rate=+this.value;save()">${[[.65,'Langsam'],[.87,'Deutlich'],[1,'Normal'],[1.12,'Schnell']].map(([n,t])=>`<option value="${n}" ${n===S.rate?'selected':''}>${t}</option>`).join('')}</select></label>
  ${listen('Hola, ¿cómo estás? ¿Nos vemos mañana en Quito?','Stimme testen')}
  <p class="dim">Camino wählt eine spanische Systemstimme, wenn möglich aus Ecuador. Die Stimme kann einen Online-Dienst deines Geräts nutzen. Die Mikrofonaufnahme bleibt lokal.</p>${hint('So nutzt du die Lernzeit',how())}</section>
- <section class="card stack"><h2>Deine Notizen</h2>${saved.map(k=>`<div class="note"><b>${({l:'Lektion',f:'Februaraufgabe',m:'Modul',x:'Zusatzdialog',n:'Noticias'})[k[0]]} ${k[0]==='n'?k.slice(7,9)+'.'+k.slice(5,7)+'.'+k.slice(1,5):+k.slice(1)+1}</b><p>${esc(S.notes[k])}</p></div>`).join('')||'Im Sprechstudio kannst du Sätze für später notieren.'}</section>
+ <section class="card stack"><h2>Deine Notizen</h2>${saved.map(k=>`<div class="note"><b>${({l:'Lektion',f:'Februaraufgabe',m:'Modul',x:'Zusatzdialog',n:'Noticias',h:'Hörstück'})[k[0]]} ${k[0]==='n'?k.slice(7,9)+'.'+k.slice(5,7)+'.'+k.slice(1,5):+k.slice(1)+1}</b><p>${esc(S.notes[k])}</p></div>`).join('')||'Im Sprechstudio kannst du Sätze für später notieren.'}</section>
  <section class="card stack"><h2>Fortschritt mitnehmen</h2><p>Nur in diesem Browser gespeichert. Vor Gerätewechsel oder Update als JSON exportieren. Audiodateien separat speichern.</p>
  ${btn('Stand exportieren','download()','primary')}<label>Stand importieren<input type="file" accept=".json" onchange="restore(this.files[0])"></label>
- ${btn('Fortschritt löschen',"if(confirm('Alle Lernstände und Notizen dieses Kurses löschen?')){S=blank();queue=[];save();go('heute')}",'plain')}</section><small>Camino · v0.3.0</small></div>`
+ ${btn('Fortschritt löschen',"if(confirm('Alle Lernstände und Notizen dieses Kurses löschen?')){S=blank();queue=[];save();go('heute')}",'plain')}</section><small>Camino · v0.4.0</small></div>`
 }
 function download(){
  const a=document.createElement('a')
@@ -581,20 +585,24 @@ function validate(o){
   steps:(k,v)=>/^\d+-[0-5]$/.test(k)&&v===true,
   fields:(k,v)=>/^\d+$/.test(k)&&v===true,
   checkpoint:(k,v)=>/^[0-7]$/.test(k)&&v===true,
-  scores:(k,v)=>/^[lmfxn]\d+$/.test(k)&&[0,1,2].includes(v),
-  notes:(k,v)=>/^[lmfxn]\d+$/.test(k)&&typeof v==='string'
+  scores:(k,v)=>/^[lmfxnh]\d+$/.test(k)&&[0,1,2].includes(v),
+  notes:(k,v)=>/^[lmfxnh]\d+$/.test(k)&&typeof v==='string',
+  listening:(k,v)=>/^\d+$/.test(k)&&listening[+k]&&dict(v)&&Number.isInteger(v.q)&&v.q>=0&&v.q<=3&&Number.isInteger(v.d)&&v.d>=0&&v.d<=100&&typeof v.done==='boolean'
  }
  for(const [key,check] of Object.entries(ok)){
+  if(key==='listening'&&o[key]===undefined)continue
   if(!dict(o[key])||!Object.entries(o[key]).every(([k,v])=>check(k,v)))throw Error()
  }
- return Object.fromEntries(Object.keys(blank()).map(k=>[k,o[k]]))
+ const out=Object.fromEntries(Object.keys(blank()).map(k=>[k,o[k]]))
+ out.listening=o.listening||{}
+ return out
 }
 async function restore(file){
  if(!file)return
  try{
   const fresh=validate(JSON.parse(await file.text()))
   if(confirm('Gespeicherten Stand durch diese Datei ersetzen?')){S=fresh;queue=[];save();render();notice('Import abgeschlossen.')}
- }catch{notice('Kein gültiger Camino-Lernstand für Version 0.2.')}
+ }catch{notice('Kein gültiger Camino-Lernstand.')}
 }
 window.addEventListener('hashchange',()=>{if(location.hash!=='#review')queue=[];render()})
 window.addEventListener('pagehide',endCapture)
